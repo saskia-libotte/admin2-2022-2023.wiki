@@ -49,3 +49,14 @@ Nous avons choisi mutt parce qu'il est facile et rapide d'envoyer et de lire des
 -	Chiffrement du mail lors de l’envoi et de sa réception.
 -	Mettre en place un filtre anti-spam (SpamAssassin).
 -	Tester l’envoi et la bonne réception d’un mail en local et en externe.
+
+# Bibliographie
+- https://fr.wikipedia.org/wiki/User_agent
+- https://en.wikipedia.org/wiki/Mail_retrieval_agent
+- https://fr.wikipedia.org/wiki/Dovecot
+- https://fr.wikipedia.org/wiki/Fetchmail
+- https://en.wikipedia.org/wiki/Getmail
+- https://fr.wikipedia.org/wiki/Alpine_(logiciel)
+- https://fr.wikipedia.org/wiki/Mutt
+- https://fr.wikipedia.org/wiki/Postfix
+- https://fr.wikipedia.org/wiki/Cyrus_(logiciel)
