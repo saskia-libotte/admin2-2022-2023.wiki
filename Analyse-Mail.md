@@ -1,1 +1,51 @@
-#
+La société Woodytoys possède deux adresses mail de références. <br>
+<br>
+•	L’adresse mail du secrétariat: [contact@tl2-2.ephec-ti.be](mailto:contact@tl2-2.ephec-ti.be)<br>
+•	L’adresse mail des commerciaux: [b2b@tl2-2.ephec-ti.be](mailto:b2b@tl2-2.ephec-ti.be)<br>
+<br>
+En plus de ces deux adresses mail, chaque employé se voit attribuer une adresse mail professionnelle: [nom.prenom@woodytoys.be](mailto:nom.prenom@woodytoys.be)
+
+# Eléments à mettre en place
+-	Permettre d'envoyer des e-mails à un serveur à partir d'un poste client situé dans l'entreprise  grâce à un système d'envoi d'e-mails à distance.  Ainsi que du domicile ou en déplacement. Le serveur doit donc être accessible de l'extérieur.
+
+-	Stocker les courriers sur un serveur mail.
+
+-	Pouvoir consulter ses mails a distance qui sont stocké sur le serveur à partir d’un poste client au sein de l’entreprise, ainsi que de chez eux ou en déplacement. Par conséquent, le serveur doit également être accessible de l'extérieur pour visualiser les e-mails.
+
+-	Chiffrer la lecture et l'envoi des e-mails 
+
+# Solutions possibles
+### MTA (Mail Transfer Agent)
+-	Qmail : Il permet de mettre en place un service SMTP permettant l’envoi de courriels
+-	Sendmail : Descendant du logiciel ARPANET Delivermail, Sendmail est un programme très flexible qui prend en charge une variété de méthodes d'envoi et de livraison d'e-mails, y compris le populaire SMTP. 
+-	Postfix : Il gère la livraison du courrier et est conçu pour être une alternative plus rapide, plus facile à gérer et plus sécurisée à l'historique de Sendmail. 
+
+### MDA ( Mail Delivery Agent )
+-	procmail est un agent de distribution de courrier pour filtrer le courrier entrant. par exemple : Suppression des spams, filtrage par expéditeur, etc. 
+-	Dovecot : est un serveur IMAP et POP3 pour les systèmes d'exploitation Unix et leurs dérivés, conçu pour garantir la sécurité. Il prend en charge les formats de boîte aux lettres mbox et Maildir. 
+-	Cyrus : est un serveur de messagerie (MDA) conçu pour une fiabilité et une évolutivité optimales et est principalement utilisé pour gérer des comptes de messagerie à très haut volume. 
+
+
+### MUA ( Mail User Agent )
+-	Mutt : Mutt prend en charge plusieurs formats de boîtes aux lettres, notamment Maildir et Mbox. Il prend également en charge plusieurs protocoles (dont POP3 et IMAP). 
+-	Alpine : est un client de messagerie créé par l'Université de Washington. Il est basé sur Pine, mais contrairement à Pine, il s'agit d'un logiciel libre distribué sous la licence Apache. 
+MRA ( Mail Retrieval Agent )
+-	Fetchmail : est un utilitaire logiciel open source pour les systèmes d'exploitation compatibles POSIX utilisé pour récupérer les e-mails des serveurs de messagerie POP3, IMAP ou ODMR distants vers le système local d'un utilisateur.
+-	Dovecot : est un serveur IMAP et POP3 pour les systèmes d'exploitation Unix et leurs dérivés, conçu pour garantir la sécurité. Il prend en charge les formats de boîte aux lettres mbox et Maildir. 
+-	getmail est un simple agent de récupération de courrier destiné à remplacer fetchmail implémenté en Python. Peut récupérer les e-mails des serveurs POP3 et IMAP4 
+
+# Choix des technologies : 
+Nous avons choisi Postfix car il offre une sécurité renforcée. Grâce à une communauté importante et active sur le Web, Postix fournit une documentation complète pour aider à la mise en œuvre.<br>
+Postfix ne gère que le protocole SMTP, on a donc également besoin d'un service qui gère les protocoles IMAP et POP. Pour cela,  nous avons décidé d'utiliser Dovecot, qui est un excellent complément au service Postif. <br>
+Il est très populaire et sa sécurité comprend plusieurs protocoles dont SSL. <br>
+<br>
+Nous avons choisi mutt parce qu'il est facile et rapide d'envoyer et de lire des e-mails. Facile à gérer. Il prend également en charge plusieurs protocoles (dont POP3 et IMAP)
+
+### Ce que nous devons configurer : 
+-	Installation et configuration du serveur mail Postfix (SMTP) et Dovecot (POP3/IMAP) et mutt
+-	Définir un nom de domaine pour le service mail.
+-	Attribution des adresses mails pour les employés et les différents services.
+-	Stocker les informations d’accès des utilisateurs dans la base de données (adresses mail, mots de passe cryptés,..).
+-	Chiffrement du mail lors de l’envoi et de sa réception.
+-	Mettre en place un filtre anti-spam (SpamAssassin).
+-	Tester l’envoi et la bonne réception d’un mail en local et en externe.
