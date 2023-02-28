@@ -60,3 +60,4 @@ Nous avons choisi mutt parce qu'il est facile et rapide d'envoyer et de lire des
 - https://fr.wikipedia.org/wiki/Mutt
 - https://fr.wikipedia.org/wiki/Postfix
 - https://fr.wikipedia.org/wiki/Cyrus_(logiciel)
+- https://www.commentcamarche.net/contents/172-fonctionnement-du-courrier-electronique-mta-mda-mua
