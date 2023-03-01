@@ -51,13 +51,13 @@ Nous avons choisi mutt parce qu'il est facile et rapide d'envoyer et de lire des
 -	Tester l’envoi et la bonne réception d’un mail en local et en externe.
 
 # Bibliographie
-- https://fr.wikipedia.org/wiki/User_agent
-- https://en.wikipedia.org/wiki/Mail_retrieval_agent
-- https://fr.wikipedia.org/wiki/Dovecot
-- https://fr.wikipedia.org/wiki/Fetchmail
-- https://en.wikipedia.org/wiki/Getmail
-- https://fr.wikipedia.org/wiki/Alpine_(logiciel)
-- https://fr.wikipedia.org/wiki/Mutt
-- https://fr.wikipedia.org/wiki/Postfix
-- https://fr.wikipedia.org/wiki/Cyrus_(logiciel)
-- https://www.commentcamarche.net/contents/172-fonctionnement-du-courrier-electronique-mta-mda-mua
+- [User Agent](https://fr.wikipedia.org/wiki/User_agent)
+- [Mail retrieval agent](https://en.wikipedia.org/wiki/Mail_retrieval_agent)
+- [Dovecot](https://fr.wikipedia.org/wiki/Dovecot)
+- [Fetchmail](https://fr.wikipedia.org/wiki/Fetchmail)
+- [Getmail](https://en.wikipedia.org/wiki/Getmail)
+- [Alpine](https://fr.wikipedia.org/wiki/Alpine_(logiciel))
+- [Mutt](https://fr.wikipedia.org/wiki/Mutt)
+- [Postfix](https://fr.wikipedia.org/wiki/Postfix)
+- [Cyrus](https://fr.wikipedia.org/wiki/Cyrus_(logiciel))
+- [Fonctionnement courrier électronique](https://www.commentcamarche.net/contents/172-fonctionnement-du-courrier-electronique-mta-mda-mua)
