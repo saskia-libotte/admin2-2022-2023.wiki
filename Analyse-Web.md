@@ -41,7 +41,8 @@ Apache 2 sera utilisé car il est suffisant pour les besoin de notre client que 
 
 ## Emplacement
 
-![Schéma Entreprise](https://github.com/simonNolf/Admin2/blob/main/Schema_entreprise.png)
+![Capture d'écran 2023-03-02 180333](https://user-images.githubusercontent.com/63592563/222500206-f6769489-10e3-411a-872a-29729c5aedf0.png)
+
 
 nous aurons le serveur web qui se trouvera dans la DMZ afin qu'elle soit accessible de l'intérieur et de l'extérieur sans compromettre la sécurité de l'entreprise. 
 
