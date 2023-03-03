@@ -10,7 +10,7 @@ En plus de ces deux adresses mail, chaque employé se voit attribuer une adresse
 
 -	Stocker les courriers sur un serveur mail.
 
--	Pouvoir consulter ses mails a distance qui sont stocké sur le serveur à partir d’un poste client au sein de l’entreprise, ainsi que de chez eux ou en déplacement. Par conséquent, le serveur doit également être accessible de l'extérieur pour visualiser les e-mails.
+-	Pouvoir consulter ses mails à distance qui sont stockés sur le serveur à partir d’un poste client au sein de l’entreprise, ainsi que de chez eux ou en déplacement. Par conséquent, le serveur doit également être accessible de l'extérieur pour visualiser les e-mails.
 
 -	Chiffrer la lecture et l'envoi des e-mails 
 
@@ -35,9 +35,9 @@ MRA ( Mail Retrieval Agent )
 -	getmail est un simple agent de récupération de courrier destiné à remplacer fetchmail implémenté en Python. Peut récupérer les e-mails des serveurs POP3 et IMAP4 
 
 # Choix des technologies : 
-Nous avons choisi Postfix car il offre une sécurité renforcée. Grâce à une communauté importante et active sur le Web, Postix fournit une documentation complète pour aider à la mise en œuvre.<br>
+Nous avons choisi Postfix, car il offre une sécurité renforcée. Grâce à une communauté importante et active sur le Web, Postix fournit une documentation complète pour aider à la mise en œuvre.<br>
 Postfix ne gère que le protocole SMTP, on a donc également besoin d'un service qui gère les protocoles IMAP et POP. Pour cela,  nous avons décidé d'utiliser Dovecot, qui est un excellent complément au service Postif. <br>
-Il est très populaire et sa sécurité comprend plusieurs protocoles dont SSL. <br>
+Il est très populaire et sa sécurité comprend plusieurs protocoles, dont SSL. <br>
 <br>
 Nous avons choisi mutt parce qu'il est facile et rapide d'envoyer et de lire des e-mails. Facile à gérer. Il prend également en charge plusieurs protocoles (dont POP3 et IMAP)
 
