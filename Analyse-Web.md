@@ -1,3 +1,10 @@
+### Auteur
+Simon Nolf 
+
+### Groupe 
+
+2TM-MES-2
+
 ## Besoins techniques
 
 * Mise en place d'un serveur Web pour un site de vente en ligne ainsi qu'un site vitrine.
