@@ -1,4 +1,4 @@
-1.identification des fonctionnalités depuis le cdc:
+1.identification des fonctionnalités depuis le cdc: </br>
 2.identification des besoins techniques: 
 3.choix de l’architecture:
 -discussion des alternatives possibles
