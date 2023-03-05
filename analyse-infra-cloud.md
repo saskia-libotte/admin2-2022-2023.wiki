@@ -1,0 +1,26 @@
+### Auteur : 
+Saskia Libotte
+
+### Groupe : 
+
+2TM-MES-2
+
+# Identification des fonctionnalités depuis le cahier des charges:
+
+# Identification des besoins techniques : 
+
+# Choix de l'achitecture : 
+
+## Discussion des alternatives possibles
+## Justification du choix
+## Traduction du choix d'architecture en schéma réseau 
+
+# Choix des solutions d'hébergement : 
+
+## Détermination des criteres des choix en regarde des besoins
+## Identification des solutions possibles
+## classification des solutions identifiées en regard des critères, sur base d'éléments factuels références
+## Présentation du choix et justification de la solution séléctionée
+
+# Synthèse de la solution finale et de son architecture: 
+(desription de l'ensemble et identification des éléments importants de l'infrastructure
