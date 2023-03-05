@@ -6,15 +6,19 @@ Saskia Libotte
 2TM-MES-2
 
 # Identification des fonctionnalités depuis le cahier des charges:
-* Infrastructure réseaux basée sur des continers Docker
+* Infrastructure réseaux basée sur des containers Docker
 * Héberger celle-ci sur le Cloud
 * Migration facile
 * Développement durable comme valeur forte 
+
+
 # Identification des besoins techniques : 
 
 # Choix de l'achitecture : 
 
 ## Discussion des alternatives possibles
+Il existe deux alternatives Cloud possible pour le déploiment de containers docker:
+
 ## Justification du choix
 ## Traduction du choix d'architecture en schéma réseau 
 
