@@ -6,7 +6,10 @@ Saskia Libotte
 2TM-MES-2
 
 # Identification des fonctionnalités depuis le cahier des charges:
-
+* Infrastructure réseaux basée sur des continers Docker
+* Héberger celle-ci sur le Cloud
+* Migration facile
+* Développement durable comme valeur forte 
 # Identification des besoins techniques : 
 
 # Choix de l'achitecture : 
