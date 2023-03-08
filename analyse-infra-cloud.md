@@ -4,26 +4,29 @@ Saskia Libotte
 ### Groupe 👥 
 2TM-MES-2
  
-# 1. Identification des fonctionnalités depuis le cahier des charges 🗒️ 
+# 1. Identification des fonctionnalités depuis le cahier des charges : 
 ---------------------------------------------------------------------------------------------------------------
+
 * L’infrastructure réseaux doit être basée sur des containers Docker. 
 * L'hébergement de celle-ci doit se faire sur dans le Cloud. 
 * La migration de celle-ci doit être facile.
 * Le développement durable est une valeur forte.
 
-
-# Identification des besoins techniques 👨‍🔧 
+# Identification des besoins techniques : 
 ---------------------------------------------------------------------------------------------------------------
-# Choix de l'achitecture : 
+Pour répondre aux besoins il faudra tout d'abord "dockeriser" tous les services nécessaires à la mise en place de l'infrastructure réseaux, dns, serveur mail, serveur web, intranet, …
+Ensuite les héberger dans le cloud et les mettre en relation comme cela est défini dans le schéma.  
 
+# Choix de l'achitecture :
+---------------------------------------------------------------------------------------------------------------
 ## Discussion des alternatives possibles
-Il existe deux alternatives Cloud possible pour le déploiment de containers docker:
+Il existe deux alternatives Cloud mageure pour le déploiment de containers docker:
 
 ## Justification du choix
 ## Traduction du choix d'architecture en schéma réseau 
 
 # Choix des solutions d'hébergement : 
-
+---------------------------------------------------------------------------------------------------------------
 ## Détermination des criteres des choix en regarde des besoins
 ## Identification des solutions possibles
 ## classification des solutions identifiées en regard des critères, sur base d'éléments factuels références
