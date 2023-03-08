@@ -1,8 +1,7 @@
-### Auteur : 
+### Auteur ✍️ 
 Saskia Libotte
 
-### Groupe : 
-
+### Groupe 👥 
 2TM-MES-2
 
 # Identification des fonctionnalités depuis le cahier des charges:
