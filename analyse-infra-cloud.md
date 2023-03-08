@@ -15,7 +15,7 @@ Saskia Libotte
 # Identification des besoins techniques : 
 ---------------------------------------------------------------------------------------------------------------
 Pour répondre aux besoins il faudra tout d'abord "dockeriser" tous les services nécessaires à la mise en place de l'infrastructure réseaux, dns, serveur mail, serveur web, intranet, …
-Ensuite les héberger dans le cloud et les mettre en relation comme cela est défini dans le schéma.  
+Ensuite les héberger dans le cloud et les mettre en relation comme cela est défini dans le schéma.(lien vers shcéma)  
 
 # Choix de l'achitecture :
 ---------------------------------------------------------------------------------------------------------------
