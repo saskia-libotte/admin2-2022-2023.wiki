@@ -4,11 +4,11 @@ Saskia Libotte
 ### Groupe 👥 
 2TM-MES-2
 
-# Identification des fonctionnalités depuis le cahier des charges:
-* Infrastructure réseaux basée sur des containers Docker
-* Héberger celle-ci sur le Cloud
-* Migration facile
-* Développement durable comme valeur forte 
+# 1.Identification des fonctionnalités depuis le cahier des charges:
+* L’infrastructure réseaux doit être basée sur des containers Docker. 
+* L'hébergement de celle-ci doit se faire sur dans le Cloud. 
+* La migration de celle-ci doit être facile.
+* Le développement durable est une valeur forte.
 
 
 # Identification des besoins techniques : 
