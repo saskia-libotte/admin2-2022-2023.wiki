@@ -12,12 +12,12 @@ Saskia Libotte
 * La migration de celle-ci doit être facile.
 * Le développement durable est une valeur forte.
 
-# Identification des besoins techniques : 
+#2. Identification des besoins techniques : 
 ---------------------------------------------------------------------------------------------------------------
 Pour répondre aux besoins il faudra tout d'abord "dockeriser" tous les services nécessaires à la mise en place de l'infrastructure réseaux, dns, serveur mail, serveur web, intranet, …
 Ensuite les héberger dans le cloud et les mettre en relation comme cela est défini dans le schéma.(lien vers shcéma)  
 
-# Choix de l'achitecture :
+#3. Choix de l'achitecture :
 ---------------------------------------------------------------------------------------------------------------
 ## Discussion des alternatives possibles
 Il existe deux alternatives Cloud mageure pour le déploiment de containers docker:
@@ -25,12 +25,12 @@ Il existe deux alternatives Cloud mageure pour le déploiment de containers dock
 ## Justification du choix
 ## Traduction du choix d'architecture en schéma réseau 
 
-# Choix des solutions d'hébergement : 
+#4. Choix des solutions d'hébergement : 
 ---------------------------------------------------------------------------------------------------------------
 ## Détermination des criteres des choix en regarde des besoins
 ## Identification des solutions possibles
 ## classification des solutions identifiées en regard des critères, sur base d'éléments factuels références
 ## Présentation du choix et justification de la solution séléctionée
 
-# Synthèse de la solution finale et de son architecture: 
+#5. Synthèse de la solution finale et de son architecture: 
 (desription de l'ensemble et identification des éléments importants de l'infrastructure
