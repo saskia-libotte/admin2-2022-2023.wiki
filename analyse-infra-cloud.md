@@ -19,11 +19,14 @@ Ensuite les héberger dans le Cloud et les mettre en relation comme cela est dé
 
 # 3. Choix de l'achitecture :
 ---------------------------------------------------------------------------------------------------------------
-## Discussion des alternatives possibles
-Il existe 3 alternatives Cloud majeure pour le déploiment de containers docker:<br>
-1. VPS<br>
+## 3.1. Discussion des alternatives possibles
+Nous avons choisi de nous focaliser sur deux services différents qui sont les VPS et les services d'hébergement Cloud des containers.<br>
+1. VPS : <br>
+
+Les VPS (Virtual Private Servers) sont des machines virtuelles hébergées par un tiers ou sur nos propres serveurs physiques. Ils permettent d’installer plusieurs serveurs virtuels sur une machine physique afin d’utiliser un maximum de ressources.<br>
+
 2. service hebergement cloud<br>
-3. serverless<br> 
+
 tableau avantage inconv 
 
 ## Justification du choix
