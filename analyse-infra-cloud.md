@@ -36,6 +36,7 @@ shcema ????
 ## Identification des solutions possibles
 aws ecs, azure cli, google ? 
 ## classification des solutions identifiées en regard des critères, sur base d'éléments factuels références
+facilité de déploiement, docu, commu, 
 ## Présentation du choix et justification de la solution séléctionée
  
 # 5. Synthèse de la solution finale et de son architecture: 
