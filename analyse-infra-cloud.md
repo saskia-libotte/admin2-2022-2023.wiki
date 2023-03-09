@@ -46,12 +46,12 @@ Les solutions possibles et les plus plébiscitées sont le service Elastic Conta
 
 ## 4.3 Classification des solutions identifiées en regard des critères, sur base d'éléments factuels références
 Le service ECS d'aws offre plus de possibilités comme par exemple le fait de supporter des images linux ou windows. Ce qui n’est pas le du service ACI.  ECS offre plus de possibilités de load balancer. Et pour les clusters sont exécutés sous VPC chez ECS et VNET chez ACI[^3]. Néanmoins Azure est plus transparent sur le développement durable et ses aspirations dans le domaine que aws [^4][^5]. 
+
 ## 4.4 Présentation du choix et justification de la solution séléctionée
+Sachant cela, la meilleure solution possible serait ECS d'aws. Mais nos containers pouvant n'être que des images linux et la démarche de transparence au niveau du développement durable de Azure (étant une valeur forte pour le client), nous avons donc décidé de choisir Azure ACI pour notre infrastructure. De plus, un point important ne faisant pas partie du projet,(n’étant pas une raison valable de choisir cette solution pour le client), avec education github nous disposons de réduction étudiante pour l'environnement Cloud azure de microsoft [^6]. 
+# 5. Sources
 
-# 5. Synthèse de la solution finale et de son architecture: 
-(desription de l'ensemble et identification des éléments importants de l'infrastructure
-
-# 6. Sources
+---------------------------------------------------------------------------------------------------------------
 * [^1] : [vm vs container](https://www.youtube.com/watch?v=eyNBf1sqdBQ)
 * [^2] : [piste d'hébergement](https://moodle.ephec.be/course/view.php?id=12127)
 * [^3] : [azure vs aws](https://synergetics1.wordpress.com/2022/05/11/azure-container-apps-compared-with-aws-elastic-container-service/)
