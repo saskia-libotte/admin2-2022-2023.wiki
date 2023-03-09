@@ -33,8 +33,8 @@ Les services d’hébergement Cloud eux permettent d’héberger directement le 
 
 | solution      | avantage(s)        | inconvénient(s)  |
 | ------------- |:-------------:     | -----:|
-| VPS           | plus de controle sur la structure  | plus de travail de maintenance et de configuration, scalabilité moins élevé |
-| Service hébergement Cloud  |      |   $12 |
+| VPS           | environement personalisable | plus de travail de maintenance et de configuration/ scalabilité moins élevé |
+| Service hébergement Cloud  |   scalabilité et disponinbilité élevé/ gestion automatisées   |   moins personalisable |
 
 
 Les services d’hébergement Cloud eux permettent d’héberger directement le container dans le Cloud sans passer par un vps.<br>
