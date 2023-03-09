@@ -32,10 +32,10 @@ Les services d’hébergement Cloud eux permettent d’héberger directement le 
 3. Comparatifs
 
 | solution      | avantage(s)        | inconvénient(s)  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| ------------- |:-------------:     | -----:|
+| VPS           | plus de controle sur la structure  | plus de travail de maintenance et de configuration, scalabilité moins élevé |
+| Service hébergement Cloud  |      |   $12 |
+
 
 Les services d’hébergement Cloud eux permettent d’héberger directement le container dans le Cloud sans passer par un vps.<br>
 
