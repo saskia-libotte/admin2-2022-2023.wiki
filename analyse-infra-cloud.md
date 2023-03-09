@@ -19,7 +19,7 @@ Ensuite les héberger dans le Cloud et les mettre en relation comme cela est dé
 
 # 3. Choix de l'achitecture :
 ---------------------------------------------------------------------------------------------------------------
-## 3.1. Discussion des alternatives possibles [^1]
+## 3.1. Discussion des alternatives possibles: [^1]
 Nous avons choisi de nous focaliser sur deux services différents qui sont les VPS et les services d'hébergement Cloud des containers.<br>
 1. VPS : <br>
 
