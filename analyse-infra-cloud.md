@@ -34,14 +34,9 @@ Les services d’hébergement Cloud eux permettent d’héberger directement le 
 | solution      | avantage(s)        | inconvénient(s)  |
 | ------------- |:-------------:     | -----:|
 | VPS           | environement personalisable | plus de travail de maintenance et de configuration/ scalabilité moins élevé |
-| Service hébergement Cloud  |   scalabilité et disponinbilité élevé/ gestion automatisées   |   moins personalisable |
-
-
-Les services d’hébergement Cloud eux permettent d’héberger directement le container dans le Cloud sans passer par un vps.<br>
-
-
-
-## Justification du choix
+| Service hébergement Cloud  |   scalabilité et disponinbilité élevé/ gestion automatisée  |   moins personalisable |
+[1]
+## 3.2 Justification du choix
 service heberg cloud 
 ## Traduction du choix d'architecture en schéma réseau 
 shcema ????
@@ -56,3 +51,6 @@ facilité de déploiement, docu, commu,
  
 # 5. Synthèse de la solution finale et de son architecture: 
 (desription de l'ensemble et identification des éléments importants de l'infrastructure
+
+# 6. Sources
+* [1] : [vm vs container](https://www.youtube.com/watch?v=eyNBf1sqdBQ)
