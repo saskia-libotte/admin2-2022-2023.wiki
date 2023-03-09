@@ -19,7 +19,7 @@ Ensuite les héberger dans le Cloud et les mettre en relation comme cela est dé
 
 # 3. Choix de l'achitecture :
 ---------------------------------------------------------------------------------------------------------------
-## 3.1. Discussion des alternatives possibles
+## 3.1. Discussion des alternatives possibles [^1]
 Nous avons choisi de nous focaliser sur deux services différents qui sont les VPS et les services d'hébergement Cloud des containers.<br>
 1. VPS : <br>
 
@@ -35,7 +35,7 @@ Les services d’hébergement Cloud eux permettent d’héberger directement le 
 | ------------- |:-------------:     | -----:|
 | VPS           | environement personalisable | plus de travail de maintenance et de configuration/ scalabilité moins élevé |
 | Service hébergement Cloud  |   scalabilité et disponinbilité élevé/ gestion automatisée  |   moins personalisable |
-[1]
+
 ## 3.2 Justification du choix
 service heberg cloud 
 ## Traduction du choix d'architecture en schéma réseau 
@@ -53,4 +53,4 @@ facilité de déploiement, docu, commu,
 (desription de l'ensemble et identification des éléments importants de l'infrastructure
 
 # 6. Sources
-* [1] : [vm vs container](https://www.youtube.com/watch?v=eyNBf1sqdBQ)
+* [^1] : [vm vs container](https://www.youtube.com/watch?v=eyNBf1sqdBQ)
