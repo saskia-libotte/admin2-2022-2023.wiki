@@ -36,17 +36,18 @@ Les services d’hébergement Cloud eux permettent d’héberger directement le 
 | VPS           | environement personalisable | plus de travail de maintenance et de configuration/ scalabilité moins élevé |
 | Service hébergement Cloud  |   scalabilité et disponinbilité élevé/ gestion automatisée  |   moins personalisable |
 
-## 3.2 Justification du choix
-service heberg cloud 
-## Traduction du choix d'architecture en schéma réseau 
-shcema ????
+## 3.2 Traduction du choix d'architecture en schéma réseau 
+
 # 4. Choix des solutions d'hébergement : 
 ---------------------------------------------------------------------------------------------------------------
-## Détermination des criteres des choix en regarde des besoins
-## Identification des solutions possibles
-aws ecs, azure cli, google ? 
+## 4.1 Détermination des criteres des choix en regarde des besoins
+Au vu des besoins du client au point 1 et du comparatifs, nous avons décidé de nous diriger vers un service d’hébergement Cloud de container. 
+
+## 4.2 Identification des solutions possibles
+Les solutions possibles et les plus plébiscitées sont le service Elastic Container Service (ECS) d’AWS et Azure Container Instances (ACI) de Microsof[^2]. 
+
 ## classification des solutions identifiées en regard des critères, sur base d'éléments factuels références
-facilité de déploiement, docu, commu, 
+
 ## Présentation du choix et justification de la solution séléctionée
  
 # 5. Synthèse de la solution finale et de son architecture: 
@@ -54,3 +55,4 @@ facilité de déploiement, docu, commu,
 
 # 6. Sources
 * [^1] : [vm vs container](https://www.youtube.com/watch?v=eyNBf1sqdBQ)
+* [^2] : [azure vs aws](https://synergetics1.wordpress.com/2022/05/11/azure-container-apps-compared-with-aws-elastic-container-service/)
