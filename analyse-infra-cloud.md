@@ -36,23 +36,24 @@ Les services d’hébergement Cloud eux permettent d’héberger directement le 
 | VPS           | environement personalisable | plus de travail de maintenance et de configuration/ scalabilité moins élevé |
 | Service hébergement Cloud  |   scalabilité et disponinbilité élevé/ gestion automatisée  |   moins personalisable |
 
-## 3.2 Traduction du choix d'architecture en schéma réseau 
-
 # 4. Choix des solutions d'hébergement : 
 ---------------------------------------------------------------------------------------------------------------
 ## 4.1 Détermination des criteres des choix en regarde des besoins
 Au vu des besoins du client au point 1 et du comparatifs, nous avons décidé de nous diriger vers un service d’hébergement Cloud de container. 
 
 ## 4.2 Identification des solutions possibles
-Les solutions possibles et les plus plébiscitées sont le service Elastic Container Service (ECS) d’AWS et Azure Container Instances (ACI) de Microsof[^2]. 
+Les solutions possibles et les plus plébiscitées sont le service Elastic Container Service (ECS) d’AWS et Azure Container Instances (ACI) de Microsoft [^2].
 
-## classification des solutions identifiées en regard des critères, sur base d'éléments factuels références
+## 4.3 Classification des solutions identifiées en regard des critères, sur base d'éléments factuels références
+Le service ECS d'aws offre plus de possibilités comme par exemple le fait de supporter des images linux ou windows. Ce qui n’est pas le du service ACI.  ECS offre plus de possibilités de load balancer. Et pour les clusters sont exécutés sous VPC chez ECS et VNET chez ACI[^3]. Néanmoins Azure est plus transparent sur le développement durable et ses aspirations dans le domaine que aws [^4][^5]. 
+## 4.4 Présentation du choix et justification de la solution séléctionée
 
-## Présentation du choix et justification de la solution séléctionée
- 
 # 5. Synthèse de la solution finale et de son architecture: 
 (desription de l'ensemble et identification des éléments importants de l'infrastructure
 
 # 6. Sources
 * [^1] : [vm vs container](https://www.youtube.com/watch?v=eyNBf1sqdBQ)
-* [^2] : [azure vs aws](https://synergetics1.wordpress.com/2022/05/11/azure-container-apps-compared-with-aws-elastic-container-service/)
+* [^2] : [piste d'hébergement](https://moodle.ephec.be/course/view.php?id=12127)
+* [^3] : [azure vs aws](https://synergetics1.wordpress.com/2022/05/11/azure-container-apps-compared-with-aws-elastic-container-service/)
+* [^4] : [développement durable](https://www.padok.fr/blog/cloud-infrastructure-responsable#Azure)
+* [^5] : [aspirations d'azure](https://www.padok.fr/blog/cloud-infrastructure-responsable#Azure)
