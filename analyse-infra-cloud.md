@@ -27,7 +27,11 @@ Les VPS (Virtual Private Servers) sont des machines virtuelles hébergées par u
 
 2. Service hébergement Cloud<br>
 
-| Tables        | Are           | Cool  |
+Les services d’hébergement Cloud eux permettent d’héberger directement le container dans le Cloud sans passer par un vps. 
+
+3. Comparatifs
+
+| solution      | avantage(s)        | inconvénient(s)  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
