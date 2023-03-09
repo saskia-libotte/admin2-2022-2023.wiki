@@ -56,4 +56,5 @@ Le service ECS d'aws offre plus de possibilités comme par exemple le fait de su
 * [^2] : [piste d'hébergement](https://moodle.ephec.be/course/view.php?id=12127)
 * [^3] : [azure vs aws](https://synergetics1.wordpress.com/2022/05/11/azure-container-apps-compared-with-aws-elastic-container-service/)
 * [^4] : [développement durable](https://www.padok.fr/blog/cloud-infrastructure-responsable#Azure)
-* [^5] : [aspirations d'azure](https://www.padok.fr/blog/cloud-infrastructure-responsable#Azure)
+* [^5] : [aspirations d'azure](https://azure.microsoft.com/en-us/blog/how-microsoft-measures-datacenter-water-and-energy-use-to-improve-azure-cloud-sustainability/)
+* [^6] : [github educational](https://azure.microsoft.com/fr-fr/free/students/?WT.mc_id=academic-9938-cxa)
