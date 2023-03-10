@@ -8,7 +8,7 @@
 
 
 # Infrastructure Cloud
-* [Analyse du choix de l'infrastrucutre Cloud](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Analyse-infra-cloud)
+* [Analyse du choix de l'infrastrucutre Cloud](https://github.com/saskia-libotte/admin2-2022-2023/wiki/analyse-infra-cloud)
 * [Configuration service DNS](https://github.com/saskia-libotte/admin2-2022-2023/wiki/configuration-DNS)
 * [Documentation service DNS](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-DNS)
 * [Sécurisation service DNS](https://github.com/saskia-libotte/admin2-2022-2023/wiki/s%C3%A9curiasation-DNS)
