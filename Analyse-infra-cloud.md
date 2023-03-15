@@ -52,7 +52,7 @@ Sachant cela, la meilleure solution possible serait ECS d'aws. Mais nos containe
 # 5. Sources
 
 ---------------------------------------------------------------------------------------------------------------
-* [^1] : [vm vs container](https://www.youtube.com/watch?v=eyNBf1sqdBQ)
+* [^1] : [vm vs container](https://www.youtube.com/watch?v=eyNBf1sqdBQ) version du ... consulté le ...
 * [^2] : [piste d'hébergement](https://moodle.ephec.be/course/view.php?id=12127)
 * [^3] : [azure vs aws](https://synergetics1.wordpress.com/2022/05/11/azure-container-apps-compared-with-aws-elastic-container-service/)
 * [^4] : [développement durable](https://www.padok.fr/blog/cloud-infrastructure-responsable#Azure)
