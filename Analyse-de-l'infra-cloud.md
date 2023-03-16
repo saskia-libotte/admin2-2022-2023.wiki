@@ -1,0 +1,60 @@
+### Auteur ✍️ 
+Saskia Libotte
+
+### Groupe 👥 
+2TM-MES-2
+ 
+# 1. Identification des fonctionnalités depuis le cahier des charges : 
+---------------------------------------------------------------------------------------------------------------
+
+* L’infrastructure réseaux doit être basée sur des containers Docker. 
+* L'hébergement de celle-ci doit se faire sur dans le Cloud. 
+* La migration de celle-ci doit être facile.
+* Le développement durable est une valeur forte.
+ 
+# 2. Identification des besoins techniques : 
+---------------------------------------------------------------------------------------------------------------
+Pour répondre aux besoins il faudra tout d'abord "dockeriser" tous les services nécessaires à la mise en place de l'infrastructure réseaux: dns, serveur mail, serveur web, intranet, …
+Ensuite les héberger dans le Cloud et les mettre en relation.
+
+# 3. Choix de l'achitecture :
+---------------------------------------------------------------------------------------------------------------
+## 3.1. Discussion des alternatives possibles: [^1]
+Nous avons choisi de nous focaliser sur deux services différents qui sont les VPS et les services d'hébergement Cloud des containers.<br>
+1. VPS : <br>
+
+Les VPS (Virtual Private Servers) sont des machines virtuelles hébergées par un tiers ou sur nos propres serveurs physiques. Ils permettent d’installer plusieurs serveurs virtuels sur une machine physique afin d’utiliser un maximum de ressources.<br>
+
+2. Service hébergement Cloud<br>
+
+Les services d’hébergement Cloud eux permettent d’héberger directement le container dans le Cloud sans passer par un vps. 
+
+3. Comparatifs
+
+| solution      | avantage(s)        | inconvénient(s)  |
+| ------------- |:-------------:     | -----:|
+| VPS           | environement personalisable | plus de travail de maintenance et de configuration/ scalabilité moins élevé |
+| Service hébergement Cloud  |   scalabilité et disponinbilité élevé/ gestion automatisée  |   moins personalisable |
+
+# 4. Choix des solutions d'hébergement : 
+---------------------------------------------------------------------------------------------------------------
+## 4.1 Détermination des criteres des choix en regarde des besoins
+Au vu des besoins du client au point 1 et du comparatifs, nous avons décidé de nous diriger vers un service d’hébergement Cloud de container. 
+
+## 4.2 Identification des solutions possibles
+Les solutions possibles et les plus plébiscitées sont le service Elastic Container Service (ECS) d’AWS et Azure Container Instances (ACI) de Microsoft [^2].
+
+## 4.3 Classification des solutions identifiées en regard des critères, sur base d'éléments factuels références
+Le service ECS d'aws offre plus de possibilités comme par exemple le fait de supporter des images linux ou windows. Ce qui n’est pas le du service ACI.  ECS offre plus de possibilités de load balancer. Et pour les clusters sont exécutés sous VPC chez ECS et VNET chez ACI[^3]. Néanmoins Azure est plus transparent sur le développement durable et ses aspirations dans le domaine que aws [^4][^5]. 
+
+## 4.4 Présentation du choix et justification de la solution séléctionée
+Sachant cela, la meilleure solution possible serait ECS d'aws. Mais nos containers pouvant n'être que des images linux et la démarche de transparence au niveau du développement durable de Azure (étant une valeur forte pour le client), nous avons donc décidé de choisir Azure ACI pour notre infrastructure. De plus, un point important ne faisant pas partie du projet,(n’étant pas une raison valable de choisir cette solution pour le client), avec education github nous disposons de réduction étudiante pour l'environnement Cloud azure de microsoft [^6]. 
+# 5. Sources
+
+---------------------------------------------------------------------------------------------------------------
+* [^1] : [vm vs container](https://www.youtube.com/watch?v=eyNBf1sqdBQ) version du ... consulté le ...
+* [^2] : [piste d'hébergement](https://moodle.ephec.be/course/view.php?id=12127)
+* [^3] : [azure vs aws](https://synergetics1.wordpress.com/2022/05/11/azure-container-apps-compared-with-aws-elastic-container-service/)
+* [^4] : [développement durable](https://www.padok.fr/blog/cloud-infrastructure-responsable#Azure)
+* [^5] : [aspirations d'azure](https://azure.microsoft.com/en-us/blog/how-microsoft-measures-datacenter-water-and-energy-use-to-improve-azure-cloud-sustainability/)
+* [^6] : [github educational](https://azure.microsoft.com/fr-fr/free/students/?WT.mc_id=academic-9938-cxa)
