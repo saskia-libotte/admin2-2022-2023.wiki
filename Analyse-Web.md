@@ -25,7 +25,7 @@ Simon Nolf
 critères | Open source | Compatibilité avec PHP | traffic supporté | configuration | chiffrement | Performances | Charges
 -------- | ----------- | ---------------------- | ---------------- | ------------- | ----------- | ------------ | -------
 Apache	| maintenu par la fondation de Apache et Open source [2] | l'installation pour PHP se fait en 7 étapes [3] | supporte ~10 000 reqêtes pas seconde[1] | pour la configuration peu d'étapes sont requises [6] | un chiffrement fort est possible [12]| |
-Nginx |	oui [5] | nécéssite une manipulation de fichiers au niveau de la source afin de configurer [7] | 512 a 1024 connexions [15] | peu d'étapes également [4] | let's encrypt est disponible [13] |très performant en tant que load-balanceur, cache et serveur web [|
+Nginx |	oui [5] | nécéssite une manipulation de fichiers au niveau de la source afin de configurer [7] | 512 a 1024 connexions [15] | peu d'étapes également [4] | let's encrypt est disponible [13] |très performant en tant que load-balanceur, cache et serveur web [16]|
 lighttpd | oui [9] | oui grâce à FastCGI [8]| l'optimisation est possible [10] | peu de modules sont chargés par défaults [11] | l'ajout d'un certificat ssl est possible [14]| |
 
 
