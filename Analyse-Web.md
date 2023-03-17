@@ -10,6 +10,7 @@ Simon Nolf
 * Mise en place d'un serveur Web pour un site de vente en ligne ainsi qu'un site vitrine.
 * Base de donnée MySql et backend en PHP.
 * un SOA
+* un ERP
 
 # Identification et comparaison des solutions possibles
 
