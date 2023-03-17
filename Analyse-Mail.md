@@ -5,7 +5,11 @@ La société Woodytoys possède deux adresses mail de références. <br>
 •	L’adresse mail du secrétariat: [contact@tl2-2.ephec-ti.be](mailto:contact@tl2-2.ephec-ti.be)<br>
 •	L’adresse mail des commerciaux: [b2b@tl2-2.ephec-ti.be](mailto:b2b@tl2-2.ephec-ti.be)<br>
 <br>
+
+
 En plus de ces deux adresses mail, chaque employé se voit attribuer une adresse mail professionnelle: [nom.prenom@woodytoys.be](mailto:nom.prenom@woodytoys.be)
+
+Le serveur mail est placé dans la DMZ car la DMZ est un service très sensible aux attaques extérieures et le but de cette zone est de protéger les services les plus sensibles. 
 
 # Eléments à mettre en place
 -	Permettre d'envoyer des e-mails à un serveur à partir d'un poste client situé dans l'entreprise  grâce à un système d'envoi d'e-mails à distance.  Ainsi que du domicile ou en déplacement. Le serveur doit donc être accessible de l'extérieur.
