@@ -31,13 +31,13 @@ lighttpd | oui [9] | oui grâce à FastCGI [8]| l'optimisation est possible [10]
 
 # Choix, descriptif précis et justification de la solution
 
-### site vitrine
+Les performances de Lighttpd sont interessants, cependant, sa communauté est moins importante que Apache ou Nginx qui accaparent environ 30% des part du marché chacun. Le choix se tournera donc vers l'un d'eux. 
 
-Comme demandé  par le client, le site vitrine sera créé avec les langages HTML et CSS
+Pour différencier Apache de Nginx, nous allons approfondire la comparaison afin de choisir le plus optimal.
 
-### site de vente en ligne
-
-le langage utilisé pour le développement de celui-ci sera le PHP car c'est imposé dans le cahier des charge.
+Critères | APACHE | NGINX 
+-------- | ------ | -----
+Customisation | possibilité de le customisé a sa guise au moyen de différent modules disponibles facilement. [17] | peu de customisation sont disponibles. [18]
 
 ### base de données
 
@@ -83,3 +83,5 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 * [14] Comment configurer SSL dans Lighttpd Server. (n.d.). Linuxteaching | Une collection d informations utiles sur le système d exploitation Linux et les nouvelles technologies. https://fr.linuxteaching.com/article/how_to_configure_ssl_in_lighttpd_server
 * [15] How to fix NGINX : worker connections are not enough - Ubiq BI. (n.d.). Ubiq BI. https://ubiq.co/tech-blog/how-to-fix-nginx-worker-connections-are-not-enough/
 * [16] Tuning NGINX for Performance - NGINX. (n.d.). NGINX. https://www.nginx.com/blog/tuning-nginx/
+* [17] Customisation (no date) Customisation :: Apache Isis. Available at: https://causeway.apache.org/vw/2.0.0-M5/customisation.html (Accessed: March 18, 2023). 
+* [18] Custom templates (no date) NGINX Docs. Available at: https://docs.nginx.com/nginx-ingress-controller/configuration/global-configuration/custom-templates/ (Accessed: March 18, 2023). 
