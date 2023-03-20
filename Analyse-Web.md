@@ -41,6 +41,7 @@ serveur | web, proxy | web, proxy, e-mail proxy, load-balencer
 OS     | Windows, plateformes Unixoid | FreeBSD, Linux, Solaris, IBM AIX, HP-UX, macOS, Windows
 Architecture| processus Thread | processus evenementiel
 sites dynamiques | oui | non
+
 [17]
 
 ### base de données
