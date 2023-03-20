@@ -52,9 +52,9 @@ Sachant cela, la meilleure solution possible serait ECS d'aws. Mais nos containe
 # 5. Sources
 
 ---------------------------------------------------------------------------------------------------------------
-* [^1] : [vm vs container](https://www.youtube.com/watch?v=eyNBf1sqdBQ) version du ... consulté le ...
-* [^2] : [piste d'hébergement](https://moodle.ephec.be/course/view.php?id=12127)
-* [^3] : [azure vs aws](https://synergetics1.wordpress.com/2022/05/11/azure-container-apps-compared-with-aws-elastic-container-service/)
-* [^4] : [développement durable](https://www.padok.fr/blog/cloud-infrastructure-responsable#Azure)
-* [^5] : [aspirations d'azure](https://azure.microsoft.com/en-us/blog/how-microsoft-measures-datacenter-water-and-energy-use-to-improve-azure-cloud-sustainability/)
-* [^6] : [github educational](https://azure.microsoft.com/fr-fr/free/students/?WT.mc_id=academic-9938-cxa)
+* [^1] : [vm vs container](https://www.youtube.com/watch?v=eyNBf1sqdBQ) version du 28 décembre 2022, consulté le 17 Mars
+* [^2] : [piste d'hébergement](https://moodle.ephec.be/course/view.php?id=12127) version du 28 décembre 2022, consulté le 17 Mars
+* [^3] : [azure vs aws](https://synergetics1.wordpress.com/2022/05/11/azure-container-apps-compared-with-aws-elastic-container-service/) version du 28 décembre 2022, consulté le 17 Mars
+* [^4] : [développement durable](https://www.padok.fr/blog/cloud-infrastructure-responsable#Azure) version du 28 décembre 2022, consulté le 17 Mars
+* [^5] : [aspirations d'azure](https://azure.microsoft.com/en-us/blog/how-microsoft-measures-datacenter-water-and-energy-use-to-improve-azure-cloud-sustainability/) version du 28 décembre 2022, consulté le 17 Mars 
+* [^6] : [github educational](https://azure.microsoft.com/fr-fr/free/students/?WT.mc_id=academic-9938-cxa) version du 28 décembre 2022, consulté le 17 Mars
