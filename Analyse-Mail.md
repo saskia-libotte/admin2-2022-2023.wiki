@@ -71,13 +71,13 @@ Nous avons choisi mutt parce qu'il est facile et rapide d'envoyer et de lire des
 -	Tester l’envoi et la bonne réception d’un mail en local et en externe.
 
 # Bibliographie
-- Wikipédia, [User Agent](https://fr.wikipedia.org/wiki/User_agent), consulté le 05 mars 2023
-- Wikipédia, [Mail retrieval agent](https://en.wikipedia.org/wiki/Mail_retrieval_agent), consulté le 05 mars 2023
-- Wikipédia, [Dovecot](https://fr.wikipedia.org/wiki/Dovecot), consulté le 05 mars 2023
-- Wikipédia, [Fetchmail](https://fr.wikipedia.org/wiki/Fetchmail), consulté le 05 mars 2023
-- Wikipédia, [Getmail](https://en.wikipedia.org/wiki/Getmail), consulté le 05 mars 2023
-- Wikipédia, [Alpine](https://fr.wikipedia.org/wiki/Alpine_(logiciel)), consulté le 05 mars 2023
-- Wikipédia, [Mutt](https://fr.wikipedia.org/wiki/Mutt), consulté le 05 mars 2023
-- Wikipédia, [Postfix](https://fr.wikipedia.org/wiki/Postfix), consulté le 05 mars 2023
-- Wikipédia, [Cyrus](https://fr.wikipedia.org/wiki/Cyrus_(logiciel)), consulté le 05 mars 2023
-- Comment-ca-marche, [Fonctionnement courrier électronique](https://www.commentcamarche.net/contents/172-fonctionnement-du-courrier-electronique-mta-mda-mua), consulté le 05 mars 2023
+- Wikipédia, [User Agent](https://fr.wikipedia.org/wiki/User_agent), 15 octobre 2022, consulté le 05 mars 2023
+- Wikipédia, [Mail retrieval agent](https://en.wikipedia.org/wiki/Mail_retrieval_agent), 14 Janvier 2023, consulté le 05 mars 2023
+- Wikipédia, [Dovecot](https://fr.wikipedia.org/wiki/Dovecot), 26 janvier 2021, consulté le 05 mars 2023
+- Wikipédia, [Fetchmail](https://fr.wikipedia.org/wiki/Fetchmail), 15 février 2022, consulté le 05 mars 2023
+- Wikipédia, [Getmail](https://en.wikipedia.org/wiki/Getmail), 13 Mars 2023, consulté le 05 mars 2023
+- Wikipédia, [Alpine](https://fr.wikipedia.org/wiki/Alpine_(logiciel)), 1 novembre 2019, consulté le 05 mars 2023
+- Wikipédia, [Mutt](https://fr.wikipedia.org/wiki/Mutt), 6 mai 2021, consulté le 05 mars 2023
+- Wikipédia, [Postfix](https://fr.wikipedia.org/wiki/Postfix),  22 avril 2022, consulté le 05 mars 2023
+- Wikipédia, [Cyrus](https://fr.wikipedia.org/wiki/Cyrus_(logiciel)), 29 août 2019, consulté le 05 mars 2023
+
