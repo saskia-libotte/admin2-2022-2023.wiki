@@ -9,7 +9,7 @@ Simon Nolf
 
 * Mise en place d'un serveur Web pour un site de vente en ligne ainsi qu'un site vitrine.
 * Base de donnée MySql et backend en PHP.
-* un ERP
+* Un ERP
 
 # Identification et comparaison des solutions possibles
 
@@ -37,15 +37,19 @@ Pour différencier Apache de Nginx, nous allons approfondire la comparaison afin
 
 Critères | APACHE | NGINX 
 -------- | ------ | -----
-Customisation | possibilité de le customisé a sa guise au moyen de différent modules disponibles facilement. [17] | peu de customisation sont disponibles. [18]
+serveur | web, proxy | web, proxy, e-mail proxy, load-balencer
+OS     | Windows, plateformes Unixoid | FreeBSD, Linux, Solaris, IBM AIX, HP-UX, macOS, Windows
+Architecture| processus Thread | processus evenementiel
+sites dynamiques | oui | non
+[17]
 
 ### base de données
 
-la base de donnée sera faite en MySQL comme cela est inposé par le cahier des charges
+la base de donnée sera faite en MySQL comme cela est imposé par le cahier des charges
 
 ### serveur web
 
-Apache 2 sera utilisé car il est suffisant pour les besoin de notre client que ce soit au niveau traffic  ainsi que au niveau des performances des sites webs.. la configuration de Apache est également facile. De plus, la documentation est assez conséquente également. le troubleshooting sera également vachement facilité grâce aux différents scripts déjà existants.
+Apache 2 sera utilisé car il est suffisant pour les besoin de notre client que ce soit au niveau trafic  ainsi que au niveau des performances des sites webs. la configuration de Apache est également facile. De plus, la documentation est assez conséquente également. le troubleshooting sera également vachement facilité grâce aux différents scripts déjà existants. Pour terminer, Apache permetl'utilisation de site dynamiques, ce qui permet une eventuelle évolutivité dans le futur
 
 ## Emplacement
 
@@ -83,5 +87,4 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 * [14] Comment configurer SSL dans Lighttpd Server. (n.d.). Linuxteaching | Une collection d informations utiles sur le système d exploitation Linux et les nouvelles technologies. https://fr.linuxteaching.com/article/how_to_configure_ssl_in_lighttpd_server
 * [15] How to fix NGINX : worker connections are not enough - Ubiq BI. (n.d.). Ubiq BI. https://ubiq.co/tech-blog/how-to-fix-nginx-worker-connections-are-not-enough/
 * [16] Tuning NGINX for Performance - NGINX. (n.d.). NGINX. https://www.nginx.com/blog/tuning-nginx/
-* [17] Customisation (no date) Customisation :: Apache Isis. Available at: https://causeway.apache.org/vw/2.0.0-M5/customisation.html (Accessed: March 18, 2023). 
-* [18] Custom templates (no date) NGINX Docs. Available at: https://docs.nginx.com/nginx-ingress-controller/configuration/global-configuration/custom-templates/ (Accessed: March 18, 2023). 
+* [17] Nginx vs. Apache : Comparaison des architectures et des possibilités de configuration et d'extension (no date) IONOS Digital Guide. Available at: https://www.ionos.fr/digitalguide/serveur/know-how/nginx-vs-apache/ (Accessed: March 20, 2023). 
