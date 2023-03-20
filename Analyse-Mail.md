@@ -70,6 +70,17 @@ Nous avons choisi mutt parce qu'il est facile et rapide d'envoyer et de lire des
 -	Mettre en place un filtre anti-spam (SpamAssassin).
 -	Tester l’envoi et la bonne réception d’un mail en local et en externe.
 
+# Logicielle
+
+Nous aurons des services qui seront des deux serveurs différents. Celui de gestion des mails via SMTP et celui où on les consultes via POP ou IMAP.
+
+Pour la gestion des mails, comme mentionné ci dessus nous utilisons Postfix. Postfix à une utilisation des ressources faibles ce qui est bien pour le maintient de ses promesses envers l'écologie. 
+
+Pour la consultation nous utilisons Dovecot qui est très simple d'utilisation.
+
+
+
+
 # Bibliographie
 - Wikipédia, [User Agent](https://fr.wikipedia.org/wiki/User_agent), 15 octobre 2022, consulté le 05 mars 2023
 - Wikipédia, [Mail retrieval agent](https://en.wikipedia.org/wiki/Mail_retrieval_agent), 14 Janvier 2023, consulté le 05 mars 2023
