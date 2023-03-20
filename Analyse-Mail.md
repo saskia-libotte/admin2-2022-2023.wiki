@@ -48,7 +48,7 @@ MRA ( Mail Retrieval Agent )
 | Sendmail | SMTP |   Linux  | Oui |
 | Procmail| SMTP       |   Linux | |
 | Cyrus| SSL - POP - IMAP|  Linux |Oui |
-| Mutt| POP - IMAP  |    Linux |Oui|
+| Mutt| SMTP -POP - IMAP  |    Linux |Oui|
 | Dovecot| SSL - POP - IMAP |    Linux  |Oui |
 | Getmail| POP - IMAP|    Linux |Oui |
 | Fetchmail| POP - IMAP  |  Linux |Oui |
