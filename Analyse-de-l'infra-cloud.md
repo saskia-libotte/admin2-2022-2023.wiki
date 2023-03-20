@@ -25,7 +25,7 @@ Nous avons choisi de nous focaliser sur deux services différents qui sont les V
 
 Les VPS (Virtual Private Servers) sont des machines virtuelles hébergées par un tiers ou sur nos propres serveurs physiques. Ils permettent d’installer plusieurs serveurs virtuels sur une machine physique afin d’utiliser un maximum de ressources.<br>
 
-2. Service hébergement Cloud<br>
+2. Service hébergement Cloud (CaaS) <br>
 
 Les services d’hébergement Cloud eux permettent d’héberger directement le container dans le Cloud sans passer par un vps. 
 
