@@ -47,7 +47,7 @@ Le serveur mail est placé dans la DMZ car la DMZ est un service très sensible 
 | Qmail  |  SSL - SMTP - IMAP        |  Linux |Non |
 | Postfix | SSL - SMTP - TLS      |  Linux |Oui |
 | Sendmail | SMTP |   Linux  | Oui |
-| Procmail| SMTP       |   Linux | |
+| Procmail| SMTP       |   Linux |Non |
 | Cyrus| SSL - POP - IMAP|  Linux |Oui |
 | Mutt| SMTP -POP - IMAP  |    Linux |Oui|
 | Dovecot| SSL - POP - IMAP |    Linux  |Oui |
