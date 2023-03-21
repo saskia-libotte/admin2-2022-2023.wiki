@@ -3,7 +3,7 @@
 
 
 # Schéma
-* [Schéma de l'infrastructure de l'entreprise]
+* [Schéma de l'infrastructure de l'entreprise](https://user-images.githubusercontent.com/63592563/222500206-f6769489-10e3-411a-872a-29729c5aedf0.png)
 * [Schéma de l'infrastructure de conteneurisation](https://github.com/saskia-libotte/admin2-2022-2023/wiki/shcema-infra)
 
 
