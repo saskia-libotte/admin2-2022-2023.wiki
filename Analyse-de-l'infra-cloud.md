@@ -19,7 +19,7 @@ Ensuite les héberger dans le Cloud et les mettre en relation.
 
 # 3. Choix de l'achitecture :
 ---------------------------------------------------------------------------------------------------------------
-## 3.1. Discussion des alternatives possibles: [^1]
+## 3.1. Discussion des alternatives possibles [^1]
 Lorsqu’on parle de cloud, il faut faire la distinction entre 4 types de cloud, le cloud public, le cloud privé, le cloud hybride (au moins une partie privée et une partie publique) et le multicloud. <br>
 * Le cloud public consiste souvent en des services d’infrastructure informatique fournis qui n'appartiennent pas à l’utilisateur final. <br>
 * Le cloud privé lui est l’opposé du premier. (même si on distingue deux catégories différentes ici aussi entre le cloud privé géré qui lui est créé et utilisé par le client mais déployé, configuré et géré par un fournisseur. Et le cloud dédié qui permet quant à lui de déployer un cloud spécialisé dans un cloud public ). <br>
@@ -40,16 +40,21 @@ Le CaaS offre de nombreux avantages qui sont très important pour l'entreprise W
 * Sécurité : les conteneurs étant isolés les un des autres, si l’un est attaqué il n’affectera pas les autres. Et il est facile de recréer un nouveau conteneur qui prendra le relais. <br>
 * Vitesse : les conteneurs sont nettement plus rapides au démarrage et à l’arrêt que les vps. Ce qui rend le développement, l'exploitation et l'expérience utilisateur plus rapides <br>
 
+CaaS sur le cloud public est donc la meilleure solution au niveau prix, infrastructure, gestion et sécurité. 
+
 ## 3.3. Traduction du choix d'architecture en schéma réseau
 (voir l'onglet schéma infra ) 
 
 # 4. Choix des solutions d'hébergement : 
 ---------------------------------------------------------------------------------------------------------------
 ## 4.1 Détermination des criteres des choix en regarde des besoins
-Au vu des besoins du client au point 1 et du comparatifs, nous avons décidé de nous diriger vers un service d’hébergement Cloud de container. 
+Au vu des besoins du client et du point 3, nous avons décidé de nous diriger vers un service d’hébergement Cloud de container. Nous parlerons donc ici des différents fournisseurs de service CaaS (hébergement de conteneurs sur le cloud public).  
 
-## 4.2 Identification des solutions possibles
-Les solutions possibles et les plus plébiscitées sont le service Elastic Container Service (ECS) d’AWS et Azure Container Instances (ACI) de Microsoft [^2].
+## 4.2 Identification des solutions possibles [^2]
+* Microsoft Azure ACI
+** salut 
+* AWS ECS
+* Google Kubernetes Engine
 
 ## 4.3 Classification des solutions identifiées en regard des critères, sur base d'éléments factuels références
 Le service ECS d'aws offre plus de possibilités comme par exemple le fait de supporter des images linux ou windows. Ce qui n’est pas le du service ACI.  ECS offre plus de possibilités de load balancer. Et pour les clusters sont exécutés sous VPC chez ECS et VNET chez ACI[^3]. Néanmoins Azure est plus transparent sur le développement durable et ses aspirations dans le domaine que aws [^4][^5]. 
