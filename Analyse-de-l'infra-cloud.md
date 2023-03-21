@@ -48,19 +48,38 @@ CaaS sur le cloud public est donc la meilleure solution au niveau prix, infrastr
 # 4. Choix des solutions d'hébergement : 
 ---------------------------------------------------------------------------------------------------------------
 ## 4.1 Détermination des criteres des choix en regarde des besoins
-Au vu des besoins du client et du point 3, nous avons décidé de nous diriger vers un service d’hébergement Cloud de container. Nous parlerons donc ici des différents fournisseurs de service CaaS (hébergement de conteneurs sur le cloud public).  
+Au vu des besoins du client et du point 3, nous avons décidé de nous diriger vers un service d’hébergement Cloud de container. Nous parlerons donc ici des différents fournisseurs de service CaaS (hébergement de conteneurs sur le cloud public) qui sont des services de conteneurs entièrement géré qui permet aux utilisateurs de déployer rapidement des conteneurs.  
 
 ## 4.2 Identification des solutions possibles [^2]
--  Microsoft Azure ACI
-   - salut 
-- AWS ECS
--  Google Kubernetes Engine
+-  Azure Container Instances
+   - Service fournit par Microsoft Azure
+   - Temps de démarrage de conteneur rapides
+   - Capacités de mise à l'échelle automatiquement
+   - Facturation à la seconde
+   - Très bon niveau de sécurité
+   - Ne convient pas au grand infrastructure
+
+- Amazon Elastic Container Service
+   - Service frounit par Amazone web service
+   - Capacités de mise à l'échelle automatiquement
+   - Load-balancer intégré 
+   - Offre beaucoup d'option pour la mise en réseau de conteneurs
+   - Facturation la moins élevé du marché 
+   - Convient pas au grand infrastructure
+
+- Heroku Container Registry & Runtime
+   - Service fournit par Heroku
+   - Capacités de mise à l'échelle automatiquement
+   - S'intègre facilement à d'autres services Heroku tels que Heroku Postgres et Redis.
+   - Moins flexible que les concurrents
+   - Ne convient pas au grand infrastructure
+
 
 ## 4.3 Classification des solutions identifiées en regard des critères, sur base d'éléments factuels références
-Le service ECS d'aws offre plus de possibilités comme par exemple le fait de supporter des images linux ou windows. Ce qui n’est pas le du service ACI.  ECS offre plus de possibilités de load balancer. Et pour les clusters sont exécutés sous VPC chez ECS et VNET chez ACI[^3]. Néanmoins Azure est plus transparent sur le développement durable et ses aspirations dans le domaine que aws [^4][^5]. 
+Le service ECS d'aws offre plus de possibilités réseaux et une meilleur tarification. ECS offre plus de possibilités de load balancer. Et les clusters sont exécutés sous VPC chez ECS et VNET chez ACI[^3]. Néanmoins Azure offre plus de sécurité, un documentation très claire dans différentes langue, un service réseaux proches de celui de ECS et est plus transparent sur le développement durable et ses aspirations dans le domaine que aws [^4][^5]. 
 
 ## 4.4 Présentation du choix et justification de la solution séléctionée
-Sachant cela, la meilleure solution possible serait ECS d'aws. Mais nos containers pouvant n'être que des images linux et la démarche de transparence au niveau du développement durable de Azure (étant une valeur forte pour le client), nous avons donc décidé de choisir Azure ACI pour notre infrastructure. De plus, un point important ne faisant pas partie du projet,(n’étant pas une raison valable de choisir cette solution pour le client), avec education github nous disposons de réduction étudiante pour l'environnement Cloud azure de microsoft [^6]. 
+Le choix entre Azure Container Instances et Amazon Elastic Container Service est difficile car la différence de service est extrêmement minime (Heroku étant moins bon sur le plan flexibilité). Les deux offrent des services clés similaires comme le déploiement rapide, la sécurité, la gestion automatique des ressources et la facturation à l'utilisation des ressources. Néanmoins Azure Container Instances est plus transparent sur le développement durable et les perspectives pour le future et en tant qu'étudiants nous disposons de remises et gratuités sur le cloud Azure. Cela ne constitue pas une raison de trancher entre de service mais lorsqu'ils sont similaire et ces deux critères peuvent entrer en jeu .
 # 5. Sources
 
 ---------------------------------------------------------------------------------------------------------------
