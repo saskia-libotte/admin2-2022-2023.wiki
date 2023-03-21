@@ -9,7 +9,7 @@ La société Woodytoys possède deux adresses mail de référence. <br>
 
 En plus de ces deux adresses mail, chaque employé se voit attribuer une adresse mail professionnelle: [nom.prenom@woodytoys.be](mailto:nom.prenom@woodytoys.be)
 
-Le serveur mail est placé dans la DMZ et est placé derrière un pare-feu, il peut communiquer avec le monde extérieur. Le pare-feu est configuré pour n'autoriser que les connexions entrantes et sortantes nécessaires au bon fonctionnement de notre serveur de messagerie. Cela protège notre serveur de messagerie des attaques externes et lui permet de communiquer avec le monde extérieur. 
+Le serveur mail est placé dans la DMZ et est placé derrière un pare-feu, il peut communiquer avec le monde extérieur. Le pare-feu est configuré pour n'autoriser que les connexions entrantes et sortantes nécessaires au bon fonctionnement de notre serveur de messagerie. Cela protège notre serveur de messagerie des attaques externes et lui permet de communiquer avec le monde extérieur. ( voir schéma de conteneurisation ) 
 
 # Eléments à mettre en place
 -	Permettre d'envoyer des e-mails à un serveur à partir d'un poste client situé dans l'entreprise  grâce à un système d'envoi d'e-mails à distance,  ainsi que du domicile ou en déplacement. Le serveur doit donc être accessible de l'extérieur.
