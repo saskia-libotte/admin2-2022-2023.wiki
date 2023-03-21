@@ -19,6 +19,12 @@ Ensuite les héberger dans le Cloud et les mettre en relation.
 
 # 3. Choix de l'achitecture :
 ---------------------------------------------------------------------------------------------------------------
+Lorsqu’on parle de cloud, il faut faire la distinction entre 4 types de cloud, le cloud public, le cloud privé, le cloud hybride (au moins une partie privée et une partie publique) et le multicloud. <br>
+*Le cloud public consiste souvent en des services d’infrastructure informatique fournis qui n'appartiennent pas à l’utilisateur final. <br>
+*Le cloud privé lui est l’opposé du premier. (même si on distingue deux catégories différentes ici aussi entre le cloud privé géré qui lui est créé et utilisé par le client mais déployé, configuré et géré par un fournisseur. Et le cloud dédié qui permet quant à lui de déployer un cloud spécialisé dans un cloud public ). <br>
+*Le cloud hybride qui est un environnement unique créé à partir de plusieurs environnements cloud, par exemple au moins un cloud privé et au moins un cloud public, au moins deux clouds privés, etc... <br>
+*Le multicloud lui s’appuie sur plusieurs services cloud et sur plusieurs fournisseurs cloud. Les clouds hybrides sont des multiclouds mais la réciproque n’est pas vraie. <br>
+
 ## 3.1. Discussion des alternatives possibles: [^1]
 Nous avons choisi de nous focaliser sur deux services différents qui sont les VPS et les services d'hébergement Cloud des containers.<br>
 1. VPS : <br>
