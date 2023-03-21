@@ -75,9 +75,11 @@ Nous avons choisi Mutt parce qu'il est facile et rapide d'envoyer et de lire des
 
 Nous aurons des services qui seront sur deux serveurs différents, celui de la gestion des mails via SMTP et celui où on les consulte via POP ou IMAP.
 
-Pour la gestion des mails, comme mentionné ci dessus nous utilisons Postfix. Postfix a une utilisation des ressources faibles ce qui est bien pour le maintien de ses promesses envers l'écologie. 
+Pour la gestion des mails, comme mentionné ci dessus nous utilisons Postfix. Postfix a une utilisation des ressources faibles ce qui est bien pour le maintien de ses promesses envers l'écologie. De plus, Postfix est compatible avec Docker , et il est possible de l'exécuter dans un conteneur Docker. Cependant, pour assurer le bon fonctionnement et la sécurité du service, il est important de prendre les précautions nécessaires lors de l'exécution de Postfix dans des conteneurs Docker. 
 
-Pour la consultation nous utilisons Dovecot qui est très simple d'utilisation.
+Pour la consultation nous utilisons Dovecot qui est très simple d'utilisation. Dovecot est compatible avec Docker, et des images Docker officielles et personnalisées sont disponibles pour exécuter Dovecot dans des conteneurs Docker. Cependant, il est important de prendre les précautions nécessaires pour s'assurer que Dovecot fonctionne correctement et est sécurisé dans les conteneurs Docker. 
+
+
 
 
 # Bibliographie
