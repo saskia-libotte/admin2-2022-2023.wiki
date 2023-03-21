@@ -4,7 +4,7 @@
 
 # Schéma
 * [Entreprise]
-* [Prototype]
+* [Schéma de l'infrastructure de conteneurisation](https://github.com/saskia-libotte/admin2-2022-2023/wiki/shcema-infra)
 
 
 # Infrastructure Cloud
