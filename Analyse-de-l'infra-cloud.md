@@ -51,10 +51,10 @@ CaaS sur le cloud public est donc la meilleure solution au niveau prix, infrastr
 Au vu des besoins du client et du point 3, nous avons décidé de nous diriger vers un service d’hébergement Cloud de container. Nous parlerons donc ici des différents fournisseurs de service CaaS (hébergement de conteneurs sur le cloud public).  
 
 ## 4.2 Identification des solutions possibles [^2]
-* Microsoft Azure ACI
-** salut 
-* AWS ECS
-* Google Kubernetes Engine
+-  Microsoft Azure ACI
+   - salut 
+- AWS ECS
+-  Google Kubernetes Engine
 
 ## 4.3 Classification des solutions identifiées en regard des critères, sur base d'éléments factuels références
 Le service ECS d'aws offre plus de possibilités comme par exemple le fait de supporter des images linux ou windows. Ce qui n’est pas le du service ACI.  ECS offre plus de possibilités de load balancer. Et pour les clusters sont exécutés sous VPC chez ECS et VNET chez ACI[^3]. Néanmoins Azure est plus transparent sur le développement durable et ses aspirations dans le domaine que aws [^4][^5]. 
