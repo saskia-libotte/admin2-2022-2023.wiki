@@ -26,13 +26,19 @@ Lorsqu’on parle de cloud, il faut faire la distinction entre 4 types de cloud,
 * Le cloud hybride qui est un environnement unique créé à partir de plusieurs environnements cloud, par exemple au moins un cloud privé et au moins un cloud public, au moins deux clouds privés, etc... <br>
 * Le multicloud lui s’appuie sur plusieurs services cloud et sur plusieurs fournisseurs cloud. Les clouds hybrides sont des multiclouds mais la réciproque n’est pas vraie. [^7]<br>
 
-Le cloud offre un service de serveur virtuel (VPS) qui permet d'avoir une machine virtuelle sur laquelle nous pouvons déployer et gérer nos conteneurs et notre infrastructure mais aussi des CaaS qui permettent de déployer directement nos conteneurs et ils seront gérés par le fournisseur du service CaaS. <br> 
+Le cloud offre un service de serveur virtuel (VPS) qui permet d'avoir une machine virtuelle sur laquelle nous pouvons déployer et gérer nos conteneurs et notre infrastructure mais aussi des CaaS qui permettent de déployer directement nos conteneurs et ils seront gérés par le fournisseur du service CaaS. [^8] <br> 
 | solution      | avantage(s)        | inconvénient(s)  |
 | ------------- |:-------------:     | -----:|
 | VPS           | environement personalisable | plus de travail de maintenance et de configuration/ scalabilité moins élevé/ paie une ressource fixe |
 | CaaS |   scalabilité et disponinbilité élevé/ gestion automatisée/ paie la ressource utilisée |   moins personalisable |
 
 ## 3.2. Justification du choix posé
+Le CaaS offre de nombreux avantages qui sont très important pour l'entreprise Woodytoys : <br>
+* Portabilité : étant totalement autonomes pour leur exécution, les conteneurs peuvent être déployés dans différents environnements. <br>
+* Evolutivité : on peut multiplier un même conteneurs dans un même cluster. Ou diminuer le coût en limitant le besoin au strict nécessaire. <br>
+* Efficacité : les conteneurs demandent moins de ressources que les  VPS car ils sont totalement autonomes pour leur exécution, contrairement au VPS. <br>
+* Sécurité : les conteneurs étant isolés les un des autres, si l’un est attaqué il n’affectera pas les autres. Et il est facile de recréer un nouveau conteneur qui prendra le relais. <br>
+* Vitesse : les conteneurs sont nettement plus rapides au démarrage et à l’arrêt que les vps. Ce qui rend le développement, l'exploitation et l'expérience utilisateur plus rapides <br>
 
 ## 3.3. Traduction du choix d'architecture en schéma réseau
 (voir l'onglet schéma infra ) 
@@ -60,3 +66,4 @@ Sachant cela, la meilleure solution possible serait ECS d'aws. Mais nos containe
 * [^5] : [aspirations d'azure](https://azure.microsoft.com/en-us/blog/how-microsoft-measures-datacenter-water-and-energy-use-to-improve-azure-cloud-sustainability/) version du 22 avril 2022, consulté le 17 Mars 
 * [^6] : [github educational](https://azure.microsoft.com/fr-fr/free/students/?WT.mc_id=academic-9938-cxa) version du 2023, consulté le 17 Mars
 * [^7] : [Types de cloud computing](https://www.redhat.com/fr/topics/cloud-computing/public-cloud-vs-private-cloud-and-hybrid-cloud) version du 15 mars 2018, consulté le 17 Mars
+* [^8] : [Le CaaS, qu'est-ce que c'est ?](https://www.redhat.com/fr/topics/cloud-computing/what-is-caas) version du 22 janvier 2020, consulté le 17 Mars
