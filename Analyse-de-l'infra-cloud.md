@@ -19,28 +19,23 @@ Ensuite les héberger dans le Cloud et les mettre en relation.
 
 # 3. Choix de l'achitecture :
 ---------------------------------------------------------------------------------------------------------------
+## 3.1. Discussion des alternatives possibles: [^1]
 Lorsqu’on parle de cloud, il faut faire la distinction entre 4 types de cloud, le cloud public, le cloud privé, le cloud hybride (au moins une partie privée et une partie publique) et le multicloud. <br>
 * Le cloud public consiste souvent en des services d’infrastructure informatique fournis qui n'appartiennent pas à l’utilisateur final. <br>
 * Le cloud privé lui est l’opposé du premier. (même si on distingue deux catégories différentes ici aussi entre le cloud privé géré qui lui est créé et utilisé par le client mais déployé, configuré et géré par un fournisseur. Et le cloud dédié qui permet quant à lui de déployer un cloud spécialisé dans un cloud public ). <br>
 * Le cloud hybride qui est un environnement unique créé à partir de plusieurs environnements cloud, par exemple au moins un cloud privé et au moins un cloud public, au moins deux clouds privés, etc... <br>
-* Le multicloud lui s’appuie sur plusieurs services cloud et sur plusieurs fournisseurs cloud. Les clouds hybrides sont des multiclouds mais la réciproque n’est pas vraie. <br>
+* Le multicloud lui s’appuie sur plusieurs services cloud et sur plusieurs fournisseurs cloud. Les clouds hybrides sont des multiclouds mais la réciproque n’est pas vraie. [^7]<br>
 
-## 3.1. Discussion des alternatives possibles: [^1]
-Nous avons choisi de nous focaliser sur deux services différents qui sont les VPS et les services d'hébergement Cloud des containers.<br>
-1. VPS : <br>
-
-Les VPS (Virtual Private Servers) sont des machines virtuelles hébergées par un tiers ou sur nos propres serveurs physiques. Ils permettent d’installer plusieurs serveurs virtuels sur une machine physique afin d’utiliser un maximum de ressources.<br>
-
-2. Service hébergement Cloud (CaaS) <br>
-
-Les services d’hébergement Cloud eux permettent d’héberger directement le container dans le Cloud sans passer par un vps. 
-
-3. Comparatifs
-
+Le cloud offre un service de serveur virtuel (VPS) qui permet d'avoir une machine virtuelle sur laquelle nous pouvons déployer et gérer nos conteneurs et notre infrastructure mais aussi des CaaS qui permettent de déployer directement nos conteneurs et ils seront gérés par le fournisseur du service CaaS. <br> 
 | solution      | avantage(s)        | inconvénient(s)  |
 | ------------- |:-------------:     | -----:|
-| VPS           | environement personalisable | plus de travail de maintenance et de configuration/ scalabilité moins élevé |
-| Service hébergement Cloud  |   scalabilité et disponinbilité élevé/ gestion automatisée  |   moins personalisable |
+| VPS           | environement personalisable | plus de travail de maintenance et de configuration/ scalabilité moins élevé/ paie une ressource fixe |
+| CaaS |   scalabilité et disponinbilité élevé/ gestion automatisée/ paie la ressource utilisée |   moins personalisable |
+
+## 3.2. Justification du choix posé
+
+## 3.3. Traduction du choix d'architecture en schéma réseau
+(voir l'onglet schéma infra ) 
 
 # 4. Choix des solutions d'hébergement : 
 ---------------------------------------------------------------------------------------------------------------
@@ -64,3 +59,4 @@ Sachant cela, la meilleure solution possible serait ECS d'aws. Mais nos containe
 * [^4] : [développement durable](https://www.padok.fr/blog/cloud-infrastructure-responsable#Azure) version du 04 aout 2022, consulté le 17 Mars
 * [^5] : [aspirations d'azure](https://azure.microsoft.com/en-us/blog/how-microsoft-measures-datacenter-water-and-energy-use-to-improve-azure-cloud-sustainability/) version du 22 avril 2022, consulté le 17 Mars 
 * [^6] : [github educational](https://azure.microsoft.com/fr-fr/free/students/?WT.mc_id=academic-9938-cxa) version du 2023, consulté le 17 Mars
+* [^7] : [Types de cloud computing](https://www.redhat.com/fr/topics/cloud-computing/public-cloud-vs-private-cloud-and-hybrid-cloud) version du 15 mars 2018, consulté le 17 Mars
