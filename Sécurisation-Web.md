@@ -35,13 +35,13 @@ Utiliser des filtres anti-spoofing pour identifier et bloquer les courriels frau
 * Installer et configurer SpamAssasin 
 * Taper cette commande dans le terminal : `sudo apt-get install spamassassin`
 * Pour utiliser SpamAssassin, vous devez configurer deux fichiers.
-* La configuration suivante doit être ajoutée dans le fichier `/etc/spamassassin/local.cf `:
+* La configuration suivante doit être ajoutée dans le fichier `/etc/spamassassin/local.cf `:<br>
 `# SpamAssassin Configuration <br>
-rewrite_header Subject  ****SPAM****  <br>
-use_bayes               1 <br>
-bayes_auto_learn        1 <br>
-required_score          5.0 <br>
-skip_rbl_checks         0 <br>
+rewrite_header Subject  ****SPAM****<br>
+use_bayes               1<br>
+bayes_auto_learn        1<br>
+required_score          5.0<br>
+skip_rbl_checks         0<br>
 report_safe             0 `
 
 * Pour activer SpamAssassin, vous devez modifier la variable ENABLED dans le fichier `/etc/default/spamassassin `. Changez la valeur de ENABLED de 0 à 1 pour activer SpamAssassin.
