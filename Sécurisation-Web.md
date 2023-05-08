@@ -36,13 +36,13 @@ Utiliser des filtres anti-spoofing pour identifier et bloquer les courriels frau
 * Taper cette commande dans le terminal : `sudo apt-get install spamassassin`
 * Pour utiliser SpamAssassin, vous devez configurer deux fichiers.
 * La configuration suivante doit être ajoutée dans le fichier `/etc/spamassassin/local.cf `:<br>
-`# SpamAssassin Configuration <br>
-rewrite_header Subject  ****SPAM****<br>
-use_bayes               1<br>
-bayes_auto_learn        1<br>
-required_score          5.0<br>
-skip_rbl_checks         0<br>
-report_safe             0 `
+`# SpamAssassin Configuration` <br>
+`rewrite_header Subject  ****SPAM****`<br>
+`use_bayes               1`<br>
+`bayes_auto_learn        1`<br>
+`required_score          5.0`<br>
+`skip_rbl_checks         0`<br>
+`report_safe             0 `<br>
 
 * Pour activer SpamAssassin, vous devez modifier la variable ENABLED dans le fichier `/etc/default/spamassassin `. Changez la valeur de ENABLED de 0 à 1 pour activer SpamAssassin.
 * Pour terminer, vous devez redémarrer SpamAssassin en utilisant la commande suivante: ` /etc/init.d/spamassassin restart`
@@ -52,7 +52,7 @@ report_safe             0 `
 * Générez un certificat SSL/TLS en allant dans le dossier Postfix : 
 * Cd/ etc/postfix
 * Taper cette commande : openssl req -nodes -new -x509 -keyout dsfc.key -out dsfc.crt
-* Éditez le fichier de configuration main.cf en ajoutant les lignes suivantes :
+* Éditez le fichier de configuration main.cf en ajoutant les lignes suivantes :<br>
 `smtp_tls_security_level = may`<br>
 `smtpd_tls_security_level = may` <br>
 `smtp_tls_note_starttls_offer = yes `<br>
