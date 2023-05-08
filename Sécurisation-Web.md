@@ -53,13 +53,13 @@ report_safe             0 `
 * Cd/ etc/postfix
 * Taper cette commande : openssl req -nodes -new -x509 -keyout dsfc.key -out dsfc.crt
 * Éditez le fichier de configuration main.cf en ajoutant les lignes suivantes :
-`smtp_tls_security_level = may`
-`smtpd_tls_security_level = may` 
-`smtp_tls_note_starttls_offer = yes `
-`smtpd_tls_received_header = yes `
-`smtpd_tls_loglevel = 1 `
-`smtpd_tls_key_file = /path/to/your/key.pem `
-`smtpd_tls_cert_file = /path/to/your/cert.pem`
+`smtp_tls_security_level = may`<br>
+`smtpd_tls_security_level = may` <br>
+`smtp_tls_note_starttls_offer = yes `<br>
+`smtpd_tls_received_header = yes `<br>
+`smtpd_tls_loglevel = 1 `<br>
+`smtpd_tls_key_file = /path/to/your/key.pem `<br>
+`smtpd_tls_cert_file = /path/to/your/cert.pem`<br>
 * Redémarrez votre serveur de messagerie pour appliquer les changements
 
 ### DMARK
