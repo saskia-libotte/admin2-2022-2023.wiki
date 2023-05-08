@@ -74,12 +74,12 @@ Utiliser des filtres anti-spoofing pour identifier et bloquer les courriels frau
 * `sudo apt-get install opendkim opendkim-tools`
 * Ouvrez le fichier de configuration d'OpenDKIM (opendkim.conf) à l'aide d'un éditeur de texte, tel que Nano ou Vim : `sudo nano /etc/opendkim.conf`
 * Modifiez la ligne "Mode v" en "Mode sv" pour indiquer que vous prévoyez également de signer les courriels sortants.
-* Désactivez les commentaires pour les lignes suivantes : 
-`Keyfile`
-`KeyTable`
-`SigningTable`
-`ExternalIgnoreList `
-`InternalHosts`
+* Désactivez les commentaires pour les lignes suivantes : <br>
+`Keyfile`<br>
+`KeyTable`<br>
+`SigningTable`<br>
+`ExternalIgnoreList `<br>
+`InternalHosts`<br>
 * Pour terminer, insérez à la fin du fichier la ligne suivante : `Domain l2MES-4.ephec-ti.be `et `RequireSafeKeys False`.
 * Nous allons maintenant procéder à la configuration du fichier contenant la table de signatures en tapant la commande `nano /etc/opendkim/SigningTable`.
 * Afin d'informer OpenDKIM qu'il doit signer les requêtes de votre domaine, vous devez ajouter la ligne suivante à la fin du fichier : `*@l2MES-4.ephec-ti.be default._domainkey. l2MES-4.ephec-ti.be `.
