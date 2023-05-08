@@ -93,10 +93,10 @@ Insérez la ligne suivante dans le fichier pour indiquer l'emplacement de la cl�
 * Nous allons créer les clés en utilisant l'outil `opendkim-genkey`. Pour ce faire, tapez la commande suivante : `opendkim-genkey -b 1024 -d l2MES-4.ephec-ti.be -D /etc/opendkim/keys/ l2MES-4.ephec-ti.be -s default -v`.
 * Une fois les clés générées, il est nécessaire que OpenDKIM en soit le propriétaire pour pouvoir les utiliser. Vous pouvez changer le propriétaire en tapant la commande suivante : `chown opendkim:opendkim /etc/opendkim/keys -R`.
 * La dernière étape consiste à connecter Postfix à OpenDKIM. Pour ce faire, ouvrez le fichier de configuration de Postfix en tapant la commande suivante : `nano /etc/postfix/main.cf`.
-* Ajoutez les lignes suivantes à la fin du fichier de configuration de Postfix pour que celui-ci fasse appel à OpenDKIM lorsque nécessaire :
- `smtpd_milters = inet:127.0.0.1:8891`
-`non_smtpd_milters = $smtpd_milters`
-`milter_default_action = accept`
+* Ajoutez les lignes suivantes à la fin du fichier de configuration de Postfix pour que celui-ci fasse appel à OpenDKIM lorsque nécessaire :<br>
+ `smtpd_milters = inet:127.0.0.1:8891`<br>
+`non_smtpd_milters = $smtpd_milters`<br>
+`milter_default_action = accept`<br>
 * Enfin, pour appliquer les changements, redémarrez le service OpenDKIM en tapant la commande suivante : `service opendkim restart`.
 * Redémarrez également le service Postfix en tapant la commande suivante : `service postfix restart`.
 * C'est terminé ! Vous avez maintenant correctement configuré OpenDKIM pour signer les emails sortants de votre domaine.
