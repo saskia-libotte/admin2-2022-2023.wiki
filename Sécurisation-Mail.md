@@ -67,7 +67,7 @@ Utiliser des filtres anti-spoofing pour identifier et bloquer les courriels frau
 * Accédez au DNS de votre domaine et ajoutez un enregistrement TXT contenant les informations suivantes : `_dmarc IN TXT « v=DMARC1 ; p = reject ; `
 
 ### SPF
-* Accédez au DNS (Domain Name System) de votre domaine et ajoutez un enregistrement TXT contenant les informations suivantes` « nom de la zone » IN TXT « v :spf1 includ :mail.l2MES-4.ephec-ti.be ip4 :  « mettre l’ip » -all `
+* Accédez au DNS (Domain Name System) de votre domaine et ajoutez un enregistrement TXT contenant les informations suivantes` « nom de la zone » IN TXT « v :spf1 includ :mail.2TM-MES-2.ephec-ti.be ip4 :  « mettre l’ip » -all `
 
 ### OpenDKIM 
 * Ouvrez un terminal et exécutez la commande suivante pour installer OpenDKIM
@@ -80,17 +80,17 @@ Utiliser des filtres anti-spoofing pour identifier et bloquer les courriels frau
 `SigningTable`<br>
 `ExternalIgnoreList `<br>
 `InternalHosts`<br>
-* Pour terminer, insérez à la fin du fichier la ligne suivante : `Domain l2MES-4.ephec-ti.be `et `RequireSafeKeys False`.
+* Pour terminer, insérez à la fin du fichier la ligne suivante : `Domain 2TM-MES-2.ephec-ti.be `et `RequireSafeKeys False`.
 * Nous allons maintenant procéder à la configuration du fichier contenant la table de signatures en tapant la commande `nano /etc/opendkim/SigningTable`.
-* Afin d'informer OpenDKIM qu'il doit signer les requêtes de votre domaine, vous devez ajouter la ligne suivante à la fin du fichier : `*@l2MES-4.ephec-ti.be default._domainkey. l2MES-4.ephec-ti.be `.
+* Afin d'informer OpenDKIM qu'il doit signer les requêtes de votre domaine, vous devez ajouter la ligne suivante à la fin du fichier : `*@2TM-MES-2.ephec-ti.be default._domainkey. 2TM-MES-2.ephec-ti.be `.
 * Sauvez le fichier
 * Ouvrez le fichier qui continuer la table de clés en tapant la commande `nano /etc/opendkim/KeyTable`.
-Insérez la ligne suivante dans le fichier pour indiquer l'emplacement de la clé privée DKIM : "default._domainkey. l2MES-4.ephec-ti.be l2MES-4.ephec-ti.be:default:/etc/opendkim/keys/ l2MES-4.ephec-ti.be/default.private".
+Insérez la ligne suivante dans le fichier pour indiquer l'emplacement de la clé privée DKIM : "default._domainkey. l2MES-4.ephec-ti.be l2MES-4.ephec-ti.be:default:/etc/opendkim/keys/ 2TM-MES-2.ephec-ti.be/default.private".
 * Sauvez le fichier
 * Ouvrez le fichier de configuration des hôtes de confiance de votre réseau en tapant la commande `nano /etc/opendkim/TrustedHosts`.
-* Pour autoriser toutes les adresses e-mail de votre domaine, ajoutez la ligne `*.l2MES-4.ephec-ti.be ` à la fin du fichier.
-* Nous allons à présent générer les clés privées et publiques. Dans un souci de flexibilité en cas de gestion de plusieurs domaines, vous devez créer un dossier pour votre domaine dans le dossier des clés en tapant la commande `mkdir /etc/opendkim/keys/ l2MES-4.ephec-ti.be`.
-* Nous allons créer les clés en utilisant l'outil `opendkim-genkey`. Pour ce faire, tapez la commande suivante : `opendkim-genkey -b 1024 -d l2MES-4.ephec-ti.be -D /etc/opendkim/keys/ l2MES-4.ephec-ti.be -s default -v`.
+* Pour autoriser toutes les adresses e-mail de votre domaine, ajoutez la ligne `*.2TM-MES-2.ephec-ti.be ` à la fin du fichier.
+* Nous allons à présent générer les clés privées et publiques. Dans un souci de flexibilité en cas de gestion de plusieurs domaines, vous devez créer un dossier pour votre domaine dans le dossier des clés en tapant la commande `mkdir /etc/opendkim/keys/ 2TM-MES-2.ephec-ti.be`.
+* Nous allons créer les clés en utilisant l'outil `opendkim-genkey`. Pour ce faire, tapez la commande suivante : `opendkim-genkey -b 1024 -d 2TM-MES-2.ephec-ti.be -D /etc/opendkim/keys/ 2TM-MES-2.ephec-ti.be -s default -v`.
 * Une fois les clés générées, il est nécessaire que OpenDKIM en soit le propriétaire pour pouvoir les utiliser. Vous pouvez changer le propriétaire en tapant la commande suivante : `chown opendkim:opendkim /etc/opendkim/keys -R`.
 * La dernière étape consiste à connecter Postfix à OpenDKIM. Pour ce faire, ouvrez le fichier de configuration de Postfix en tapant la commande suivante : `nano /etc/postfix/main.cf`.
 * Ajoutez les lignes suivantes à la fin du fichier de configuration de Postfix pour que celui-ci fasse appel à OpenDKIM lorsque nécessaire :<br>
