@@ -101,9 +101,13 @@ Insérez la ligne suivante dans le fichier pour indiquer l'emplacement de la cl�
 * Redémarrez également le service Postfix en tapant la commande suivante : `service postfix restart`.
 * C'est terminé ! Vous avez maintenant correctement configuré OpenDKIM pour signer les emails sortants de votre domaine.
 
+# Bibliographie
 
+MSFTTracyP. (2023, 4 mai). Utiliser DMARC pour valider les e-mails et les étapes de configuration - Office 365. Microsoft Learn. https://learn.microsoft.com/fr-fr/microsoft-365/security/office-365-security/email-authentication-dmarc-configure?view=o365-worldwide
 
+MSFTTracyP. (2023a, avril 4). Configurer SPF pour empêcher l’usurpation - Office 365. Microsoft Learn. https://learn.microsoft.com/fr-fr/microsoft-365/security/office-365-security/email-authentication-spf-configure?view=o365-worldwide
 
+https://learn.microsoft.com/fr-fr/windows-server/security/tls/transport-layer-security-protocol
 
 
 
