@@ -21,8 +21,9 @@ Une attaque bruteforce sur la base de données pourrait compromettre les donnée
 On a mis en place des certificats validés par Let's Encrypt.
 
 * Installer certbot grâce à la commande `apt install certbot`
-* Obtenir les certificats valides : 
-![Image montrant l'obtention des certificats](https://github.com/simonNolf/Admin2/blob/main/Certbot_command.png)
+* Obtenir les certificats valides 
+> * `/var/www/html# certbot --apache`
+> * sélectionné l'environnement ou on veux activer HTTPS
 
 ## Attaque DDos
 Pour se proteger des attaques DDos on pourrait utiliser AWS Shield, une solution proposée par Amazon. Ou encore on pourrait utiliser un reverse proxy filtrant les requêtes vers notre serveur web.
