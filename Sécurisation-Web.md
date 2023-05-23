@@ -6,9 +6,6 @@ L'attaque se produit quand un attaquant arrive à se positionner comme relai ent
 ## Attaque DDos
 Une attaque DDos vise à ralentir voir stopper un service en le submergeant de requêtes. Cette attaque a bien évidemment un grand impacte pour l'entreprise car elle peut stopper son activité pendant un temps.
 
-## Injection SQL
-Les injection SQL sont des attaques très courantes et qui peuvent être destructrice si elles ne sont pas contrées. Heureusement il est relativement facile de s'en protéger grâce à des fonctions php comme `prepare()` et `bind_param()`.
-
 ## Infos sur la base de données
 Les mots de passes de notre base de données ne peuvent pas être mis sur github. Pour éviter cela on peut utiliser les docker secrets.
 
@@ -27,15 +24,6 @@ On a mis en place des certificats validés par Let's Encrypt.
 
 ## Attaque DDos
 Pour se proteger des attaques DDos on pourrait utiliser AWS Shield, une solution proposée par Amazon. Ou encore on pourrait utiliser un reverse proxy filtrant les requêtes vers notre serveur web.
-
-## Injection SQL
-Les instructions ajoutées ci-dessous permettent de formatter les données reçues pour éviter que SQL n'interprète un code donné par l'utilisateur.
-```
-$sql = "INSERT INTO objet (nom, prix) VALUES (?,?)";      # Requête SQL
-$stmt= $db->prepare($sql);
-$stmt->bind_param("si", $nom, $prix);                     # "si" indique le type des variables dans l'ordre, string et integer
-$stmt->execute();					  # Execute la requête SQL
-```
 
 ## Infos sur la base de données
 
