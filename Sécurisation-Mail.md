@@ -103,11 +103,12 @@ Insérez la ligne suivante dans le fichier pour indiquer l'emplacement de la cl�
 
 # Bibliographie
 
-MSFTTracyP. (2023, 4 mai). Utiliser DMARC pour valider les e-mails et les étapes de configuration - Office 365. Microsoft Learn. https://learn.microsoft.com/fr-fr/microsoft-365/security/office-365-security/email-authentication-dmarc-configure?view=o365-worldwide
 
-MSFTTracyP. (2023a, avril 4). Configurer SPF pour empêcher l’usurpation - Office 365. Microsoft Learn. https://learn.microsoft.com/fr-fr/microsoft-365/security/office-365-security/email-authentication-spf-configure?view=o365-worldwide
+Utiliser DMARC pour valider les e-mails et les Ã©tapes de configuration - Office 365. (n.d.). Microsoft Learn: Build skills that open doors in your career. https://learn.microsoft.com/fr-fr/microsoft-365/security/office-365-security/email-authentication-dmarc-configure?view=o365-worldwide
 
-https://learn.microsoft.com/fr-fr/windows-server/security/tls/transport-layer-security-protocol
+Configurer SPF pour empÃªcher lâusurpation - Office 365. (n.d.). Microsoft Learn: Build skills that open doors in your career. https://learn.microsoft.com/fr-fr/microsoft-365/security/office-365-security/email-authentication-spf-configure?view=o365-worldwide
+
+Protocole TLS (Transport Layer Security). (n.d.). Microsoft Learn: Build skills that open doors in your career. https://learn.microsoft.com/fr-fr/windows-server/security/tls/transport-layer-security-protocol
 
 
 
