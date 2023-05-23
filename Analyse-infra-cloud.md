@@ -8,7 +8,7 @@ Saskia Libotte
 ---------------------------------------------------------------------------------------------------------------
 
 * L’infrastructure réseaux doit être basée sur des containers Docker. 
-* L'hébergement de celle-ci doit se faire sur dans le Cloud. 
+* L'hébergement de celle-ci doit se faire dans le Cloud. 
 * La migration de celle-ci doit être facile.
 * Le développement durable est une valeur forte.
  
