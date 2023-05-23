@@ -9,7 +9,7 @@ Saskia Libotte
 
 * L’infrastructure réseaux doit être basée sur des containers Docker. 
 * L'hébergement de celle-ci doit se faire dans le Cloud. 
-* La migration de celle-ci doit être facile.
+* La migration de celle-ci doit être facile(quelques étapes et quelques commandes).
 * Le développement durable est une valeur forte.
  
 # 2. Identification des besoins techniques : 
