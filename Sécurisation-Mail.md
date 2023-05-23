@@ -18,16 +18,25 @@ L'attaque Man-in-the-Middle (MITM) est une technique de cyberattaque où un atta
 # Contre mesure
 
 ### SPAM 
-Utiliser le logiciel SpamAssassin qui supprime le spam.
+Utiliser le logiciel SpamAssassin qui supprime le spam. On peut aussi utiliser des filtres anti-spam robustes qui analysent les e-mails entrants et identifient les messages suspects en se basant sur des critères tels que l'expéditeur, le contenu du message et les liens inclus.
 
 ### DDOS 
-Utiliser des mesures de sécurité telles que des pares-feux et des services de protection DDoS pour prévenir ce type d'attaque.
+Utiliser des mesures de sécurité telles que des pares-feux et des services de protection DDoS pour prévenir ce type d'attaque. Il est possible d'instaurer un système de surveillance de charge pour détecter toute activité de trafic anormale.
 
 ### MITM 
 Utiliser le cryptage de bout en bout pour garantir que les communications sont sécurisées entre l'utilisateur et le serveur de messagerie.
 
 ### Spoofing 
-Utiliser des filtres anti-spoofing pour identifier et bloquer les courriels frauduleux.
+Utiliser des filtres anti-spoofing pour identifier et bloquer les courriels frauduleux. Il est possible aussi de utiliser les filtres sur l'expéditeur en mettant dans une blacklist ou une whitlist de certains fournisseurs d'emails.
+
+# Tableau récapitulatif
+
+|Menace  | Probabilité |Impact|Contre-mesure|
+| ------------- | ------------- |------------- |------------- |
+| SPAM | +++ |--  |Utiliser le logiciel SpamAssassin  |
+| DDOS  | ++ | ++  |  système de surveillance de charge,  pares-feux |
+| MIIT| +  |+++  |Utiliser le cryptage de bout en bout |
+| SPOOFING| +++ |-- |  Filtres anti-spoofing|
 
 # Choix 
 
