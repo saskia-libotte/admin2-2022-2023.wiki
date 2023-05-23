@@ -1,5 +1,13 @@
 # Risques de sécurité et contre-mesures
 
+## tableau récapitulatif
+Faille| contre mesure| détail
+ ---- | ------------ | -------- |
+Man in the middle | let's Encrypt | crypté le message afin d'assurer sa fiabilité
+attaque DDOS | AWS Shield ou reverse proxy | empecher le DDOS et ainsi ardé le service disponible
+info DB | utiliser des mdp déja écrits quelque part | empêche l'utilsation des mot de passe
+
+
 ## Man in the middle
 L'attaque se produit quand un attaquant arrive à se positionner comme relai entre le serveur et le client. À partir de ce moment l'attaquant peut récolter toutes les données échangées et même les altérées. Pour prévenir de cette attaque on peut mettre en place le protocole HTTPS qui permet d'avoir une authentification et un chiffrement des données échangées entre le serveur et le client.
 
