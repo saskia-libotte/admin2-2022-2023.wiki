@@ -9,7 +9,7 @@ On peut y retrouver :
 * un fichier `woodytoys.lab` qui contient les ressources records de la zone.
 * un fichier `reverse.lab` qui contient les PTR de la zone.
 
-Les fichiers de configuration du __Resolver__ sont trouvables dans (lient).<br> 
+Les fichiers de configuration du __Resolver__ sont trouvables dans [Resolver](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_interne/resolver).<br> 
 On peut y retrouver : 
 * un `Dockerfile` dans le quel nous avons choisi de d'utiliser une image ubuntu/bind9 maintenu par [Canonical](https://hub.docker.com/u/ubuntu).
 >Elle reçoit les mises à jour de sécurité et offre la dernière combinaison de Bind9 et Ubuntu.
