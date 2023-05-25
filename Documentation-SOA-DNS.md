@@ -1,7 +1,9 @@
 # SOA Resolver DNS
 ## Organisation des configurations
 Les fichiers de configuration du SOA sont trouvable dans (lient).<br> 
-On peut y retrouver :  
+On peut y retrouver : 
+* un Dockerfile dans le quel nous avons choisi de d'utiliser une image ubuntu/bind9 maintenu par [Canonical](https://hub.docker.com/u/ubuntu). 
+>Elle reçoit les mises à jour de sécurité et suit la dernière combinaison de Bind9 et Ubuntu.
 * un fichier `named.conf`
 * un ficher `reverse.lab`
 * un fichier `woodytoys.lab`
