@@ -14,7 +14,7 @@
 * [Documentation service Web](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-Web)
 
 # Maintenance des services réseaux
-* [Maintenance service DNS](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Maintenance -DNS)
+* [Maintenance service DNS](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Maintenance-DNS)
 
 # Anamyse de sécurité
 
