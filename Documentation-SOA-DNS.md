@@ -28,7 +28,8 @@ bind# named-checkzone
 ```` 
 qui retorunera OK, s'il n'y a aucune faute.
 ## Troubleshooting
-Le premier reflex en cas de dysfontionnement du DNS est de consulter les log dans le ````var/log````
+Le premier reflex en cas de dysfontionnement du DNS est de consulter les log dans le ````var/log````<br>
+Ensuite un autre bonx reflex à avoir c'est d'utiliser les commandes suivantes:<br>
 * La commande dig : permet de faire des requêtes DNS à un résolveur DNS
 * La commande nmap: permet de vérifier les ports ouverts
 * La commande ping: permet de vérifier la disponibilité d'un hôte
