@@ -18,10 +18,11 @@ On peut y retrouver :
 ## Mise à jour
 Voici les commandes à utiliser afin de faire une mise à jour de bind9:<br>
 ```
-sudo apt-get update
+sudo apt-get update & apt$get upgrade
 sudo apt-get install --only-upgrade bind9
 sudo service bind9 restart
 ```
+Elles permettent de mettre à jour les packages. Ensuite on met à jour bind9. Et pour finir on redémarre le service.
 ## Erreurs fréquentes
 * L'erreur la plus fréquentes vient de la syntaxe dans les fichiers de configuration.<br>
 On peut verifier cela avec la commande 
