@@ -32,7 +32,7 @@ qui retorunera OK, s'il n'y a aucune faute.
 * Faire attention aussi lors de l'utilisation d'un firewall, car ce dernier bloque automatiquement le port 53.
 ## Troubleshooting
 Le premier reflex en cas de dysfontionnement du DNS est de consulter les log dans le ````var/log````<br>
-Ensuite un autre bonx reflex à avoir c'est d'utiliser les commandes suivantes:<br>
+Ensuite un autre bon reflex à avoir c'est d'utiliser les commandes suivantes:<br>
 * La commande dig : permet de faire des requêtes DNS à un résolveur DNS
 * La commande nmap: permet de vérifier les ports ouverts
 * La commande ping: permet de vérifier la disponibilité d'un hôte
