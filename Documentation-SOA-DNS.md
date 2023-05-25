@@ -22,9 +22,6 @@ sudo apt-get update
 sudo apt-get install --only-upgrade bind9
 sudo service bind9 restart
 ```
-
-apt-get update && apt-get upgrade
-``` 
 ## Erreurs fréquentes
 * L'erreur la plus fréquentes vient de la syntaxe dans les fichiers de configuration.<br>
 On peut verifier cela avec la commande 
