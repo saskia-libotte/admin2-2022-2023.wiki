@@ -17,7 +17,6 @@ On peut y retrouver :
 
 ## Mise à jour
 Il faut acceder au container ... <br>
-``` apt-get update && apt-get upgrade
-``` 
+```apt-get update && apt-get upgrade``` 
 ## Erreurs fréquentes
 ## Troubleshooting
