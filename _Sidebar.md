@@ -9,8 +9,7 @@
 * [Analyse service Mail](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Analyse-Mail)
 
 # Documentation des services réseaux
-* [Documentation SOA-interne](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-DNS)
-* [Documentation DNS-interne](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-SOA)
+* [Documentation SOA-interne DNS-interne](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-SOA-DNS)
 * [Documentation Web-interne](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-Web)
 * [Documentation Base de donnéee](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-DB)
 * [Documentation Mail-interne](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-Mail)
