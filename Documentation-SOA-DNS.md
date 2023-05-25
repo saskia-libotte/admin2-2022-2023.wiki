@@ -17,7 +17,9 @@ On peut y retrouver :
 
 ## Mise à jour
 Il faut acceder au container ... <br>
-```apt-get update && apt-get upgrade``` 
+```
+apt-get update && apt-get upgrade
+``` 
 ## Erreurs fréquentes
 L'erreur la plus fréquentes vient de la syntaxe dans les fichiers de configuration.<br>
 On peut verifier cela avec la commande ````bind# named-checkzone```` qui retorunera OK s'il n'ya aucune faute.
