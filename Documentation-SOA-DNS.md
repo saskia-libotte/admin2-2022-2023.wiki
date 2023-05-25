@@ -20,3 +20,7 @@ Il faut acceder au container ... <br>
 ```apt-get update && apt-get upgrade``` 
 ## Erreurs fréquentes
 ## Troubleshooting
+* La commande dig : permet de faire des requêtes DNS à un résolveur DNS
+* La commande nmap: permet de vérifier les ports ouverts
+* La commande ping: permet de vérifier la disponibilité d'un hôte
+
