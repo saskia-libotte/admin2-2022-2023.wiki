@@ -17,8 +17,8 @@
 
 # Maintenance des services réseaux
 * [Service DNS](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Maintenance-DNS)
-* [Service DNS](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Maintenance-DNS)
-* [Service DNS](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Maintenance-DNS)
+* [Service DNS](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Maintenance-Web)
+* [Service DNS](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Maintenance-Mail)
 
 # Analyse de sécurité
 
