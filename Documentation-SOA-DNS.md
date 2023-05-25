@@ -26,7 +26,7 @@ On peut verifier cela avec la commande
 ````
 bind# named-checkzone
 ```` 
-qui retorunera OK s'il n'ya aucune faute.
+qui retorunera OK, s'il n'y a aucune faute.
 ## Troubleshooting
 * La commande dig : permet de faire des requêtes DNS à un résolveur DNS
 * La commande nmap: permet de vérifier les ports ouverts
