@@ -4,7 +4,7 @@
 Les fichiers de configuration du __SOA__ sont trouvables dans [SOA](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_interne/soa).<br> 
 On peut y retrouver : 
 * un `Dockerfile` dans le quel nous avons choisi de d'utiliser une image ubuntu/bind9 maintenu par [Canonical](https://hub.docker.com/u/ubuntu).
->Elle reçoit les mises à jour de sécurité et offre la dernière combinaison de Bind9 et Ubuntu.
+>Elle reçoit les mises à jour de sécurité et offre la dernière combinaison de Bind9 et Ubuntu. Dont la derniere le 25 mai 2023.
 * un fichier `named.conf` dans lequel on renseigne d'abord les options globales du serveur ( répertoire de cache, autorisations de requête, autorisations de récursion et adresses IP à écouter.). Ensuite, on renseigne les différentes zones pour le serveur DNS (Zone "." permet la résolution DNS. Zone "localhost" permet la résolution des nons locaux. Zone "127.in-addr.arpa" permet la résolution des IP en noms de domaines. Zone "woodytoys.lab". Zone "1.20.172.in-addr.arpa" permet la résolution des IP internes en noms de domaines.)
 * un fichier `woodytoys.lab` qui contient les ressources records de la zone.
 * un fichier `reverse.lab` qui contient les PTR de la zone.
@@ -13,9 +13,11 @@ Les fichiers de configuration du __Resolver__ sont trouvables dans [Resolver](ht
 On peut y retrouver : 
 * un `Dockerfile` dans le quel nous avons choisi de d'utiliser une image ubuntu/bind9 maintenu par [Canonical](https://hub.docker.com/u/ubuntu).
 >Elle reçoit les mises à jour de sécurité et offre la dernière combinaison de Bind9 et Ubuntu.
-* un fichier `named.conf` dans lequel on renseigne d'abord les options globales du serveur ( répertoire de cache, autorisations de requête, autorisations de récursion et adresses IP à écouter.). Ensuite, on renseigne les différentes zones pour le serveur DNS (Zone "." permet la résolution DNS. Zone "localhost" permet la résolution des nons locaux. Zone "127.in-addr.arpa" permet la résolution des IP en noms de domaines. Zone "woodytoys.lab". Zone "1.20.172.in-addr.arpa" permet la résolution des IP internes en noms de domaines.)
-
+* un fichier `named.conf` dans lequel on renseigne d'abord les options globales du serveur (dossier de travail, le fichier PID, les IP écoutées et les IP autorisées à faire des requêtes). Ensuite, on renseigne les différentes zones que gère le serveur. (Zone "." qui est la zone racines. Zone "localhost" qui donne l'information sur les IP locales. Zone "woodytoys.lab" qui est la zone locale avec un serveur DNS de redirection spécifié.) Et enfin, on y renseigne aussi les fichiers de données DNS pour chaque zone.
 
 ## Mise à jour
+Il faut acceder au container ... <br>
+``` apt-get update && apt-get upgrade
+``` 
 ## Erreurs fréquentes
 ## Troubleshooting
