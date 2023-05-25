@@ -22,7 +22,7 @@
 
 * [service DNS](https://github.com/saskia-libotte/admin2-2022-2023/wiki/s%C3%A9curiasation-DNS)
 * [service Web](https://github.com/saskia-libotte/admin2-2022-2023/wiki/S%C3%A9curisation-Web)
-* [service Web](https://github.com/saskia-libotte/admin2-2022-2023/wiki/S%C3%A9curisation-Web)
+* [service Web](https://github.com/saskia-libotte/admin2-2022-2023/wiki/S%C3%A9curisation-Mail)
 
 
 
