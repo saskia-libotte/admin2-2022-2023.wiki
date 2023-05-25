@@ -1,7 +1,7 @@
 # SOA Resolver DNS
 ## Organisation des configurations
 
-Les fichiers de configuration du SOA sont trouvable dans (lient).<br> 
+Les fichiers de configuration du __SOA__ sont trouvables dans [SOA](reseau_interne/soa).<br> 
 On peut y retrouver : 
 * un `Dockerfile` dans le quel nous avons choisi de d'utiliser une image ubuntu/bind9 maintenu par [Canonical](https://hub.docker.com/u/ubuntu).
 >Elle reçoit les mises à jour de sécurité et offre la dernière combinaison de Bind9 et Ubuntu.
@@ -9,7 +9,7 @@ On peut y retrouver :
 * un fichier `woodytoys.lab` qui contient les ressources records de la zone.
 * un fichier `reverse.lab` qui contient les PTR de la zone.
 
-Les fichiers de configuration du Resolver sont trouvable dans (lient).<br> 
+Les fichiers de configuration du __Resolver__ sont trouvables dans (lient).<br> 
 On peut y retrouver : 
 * un `Dockerfile` dans le quel nous avons choisi de d'utiliser une image ubuntu/bind9 maintenu par [Canonical](https://hub.docker.com/u/ubuntu).
 >Elle reçoit les mises à jour de sécurité et offre la dernière combinaison de Bind9 et Ubuntu.
