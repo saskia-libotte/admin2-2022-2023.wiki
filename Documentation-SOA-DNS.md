@@ -20,7 +20,7 @@ Il faut acceder au container ... <br>
 ```apt-get update && apt-get upgrade``` 
 ## Erreurs fréquentes
 L'erreur la plus fréquentes vient de la syntaxe dans les fichiers de configuration.<br>
-On peut verifier cela avec la commande ```bind# named-checkzone``` qui retorunera OK s'il n'ya aucune faute.
+On peut verifier cela avec la commande ````bind# named-checkzone```` qui retorunera OK s'il n'ya aucune faute.
 ## Troubleshooting
 * La commande dig : permet de faire des requêtes DNS à un résolveur DNS
 * La commande nmap: permet de vérifier les ports ouverts
