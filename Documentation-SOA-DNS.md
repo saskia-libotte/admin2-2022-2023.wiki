@@ -21,12 +21,13 @@ Il faut acceder au container ... <br>
 apt-get update && apt-get upgrade
 ``` 
 ## Erreurs fréquentes
-L'erreur la plus fréquentes vient de la syntaxe dans les fichiers de configuration.<br>
+1. L'erreur la plus fréquentes vient de la syntaxe dans les fichiers de configuration.<br>
 On peut verifier cela avec la commande 
 ````
 bind# named-checkzone
 ```` 
 qui retorunera OK, s'il n'y a aucune faute.
+2. Faire attention aussi lors de l'utilisation d'un firewall, car ce dernier bloque automatiquement le port 53.
 ## Troubleshooting
 Le premier reflex en cas de dysfontionnement du DNS est de consulter les log dans le ````var/log````<br>
 Ensuite un autre bonx reflex à avoir c'est d'utiliser les commandes suivantes:<br>
