@@ -16,18 +16,23 @@ On peut y retrouver :
 * un fichier `named.conf` dans lequel on renseigne d'abord les options globales du serveur (dossier de travail, le fichier PID, les IP écoutées et les IP autorisées à faire des requêtes). Ensuite, on renseigne les différentes zones que gère le serveur. (Zone "." qui est la zone racines. Zone "localhost" qui donne l'information sur les IP locales. Zone "woodytoys.lab" qui est la zone locale avec un serveur DNS de redirection spécifié.) Et enfin, on y renseigne aussi les fichiers de données DNS pour chaque zone.
 
 ## Mise à jour
-Il faut acceder au container ... <br>
+Voici les commandes à utiliser afin de faire une mise à jour de bind9:<br>
 ```
+sudo apt-get update
+sudo apt-get install --only-upgrade bind9
+sudo service bind9 restart
+```
+
 apt-get update && apt-get upgrade
 ``` 
 ## Erreurs fréquentes
-1. L'erreur la plus fréquentes vient de la syntaxe dans les fichiers de configuration.<br>
+* L'erreur la plus fréquentes vient de la syntaxe dans les fichiers de configuration.<br>
 On peut verifier cela avec la commande 
 ````
 bind# named-checkzone
 ```` 
 qui retorunera OK, s'il n'y a aucune faute.
-2. Faire attention aussi lors de l'utilisation d'un firewall, car ce dernier bloque automatiquement le port 53.
+* Faire attention aussi lors de l'utilisation d'un firewall, car ce dernier bloque automatiquement le port 53.
 ## Troubleshooting
 Le premier reflex en cas de dysfontionnement du DNS est de consulter les log dans le ````var/log````<br>
 Ensuite un autre bonx reflex à avoir c'est d'utiliser les commandes suivantes:<br>
