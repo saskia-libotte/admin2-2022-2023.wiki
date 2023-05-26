@@ -26,7 +26,7 @@ sudo service bind9 restart
 ```
 Elles permettent de mettre à jour les packages. Ensuite on met à jour bind9. Et pour finir on redémarre le service.
 ## Erreurs fréquentes
-* L'erreur la plus fréquentes vient de la syntaxe dans les fichiers de configuration.<br>
+* L'erreur la plus fréquente vient de la syntaxe dans les fichiers de configuration.<br>
 On peut verifier cela avec la commande 
 ````
 bind# named-checkzone
