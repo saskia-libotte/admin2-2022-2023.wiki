@@ -14,6 +14,8 @@ On peut y retrouver :
 * un `Dockerfile` dans le quel nous avons choisi de d'utiliser une image ubuntu/bind9 maintenu par [Canonical](https://hub.docker.com/u/ubuntu).
 >Elle reçoit les mises à jour de sécurité et offre la dernière combinaison de Bind9 et Ubuntu. Dont la derniere le 25 mai 2023 (à date du 25 mai 2023).
 * un fichier `named.conf` dans lequel on renseigne d'abord les options globales du serveur (dossier de travail, le fichier PID, les IP écoutées et les IP autorisées à faire des requêtes). Ensuite, on renseigne les différentes zones que gère le serveur. (Zone "." qui est la zone racines. Zone "localhost" qui donne l'information sur les IP locales. Zone "woodytoys.lab" qui est la zone locale avec un serveur DNS de redirection spécifié.) Et enfin, on y renseigne aussi les fichiers de données DNS pour chaque zone.
+## Modification d'une zone
+Si l'on veut ajoutr un nouveau sous-réseau, il faut pour le SOA ajouter l'adresse de ce dernier dans le allow-querry du named.conf. Et pour le Resolver, il faut ajouter l'adresse du sous-réseau dans le `allow-recusion` du `named.conf`
 
 ## Mise à jour
 Voici les commandes à utiliser afin de faire une mise à jour de bind9:<br>
