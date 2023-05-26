@@ -25,7 +25,7 @@
 
 # Vidéos 
 * [Video service interne](https://github.com/saskia-libotte/admin2-2022-2023/wiki/vidéo-service-interne)
-
+* [Video service externe](https://github.com/saskia-libotte/admin2-2022-2023/wiki/vidéo-service-externe)
 
 
 
