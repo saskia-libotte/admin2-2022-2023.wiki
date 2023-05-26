@@ -1,7 +1,7 @@
-#Auteur
-Pauline Vanderhulst <br> 
-#Groupe
-2TM-MES-2** <br>
+### Auteur
+Pauline Vanderhulst  
+### Groupe
+2TM-MES-2 
 
 La société Woodytoys possède deux adresses mail de référence. <br>
 <br>
