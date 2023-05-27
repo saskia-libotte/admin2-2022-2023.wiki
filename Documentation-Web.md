@@ -6,9 +6,7 @@ On peut y retrouver :
 * un fichier `apache2.conf`qui contient les directives du serveur web.
 * un fichier `ìndex.php` qui est la page web de notre intranet.
 ## Modifier le service 
-Afin d'ajouter une nouveau site web il va falloir: 
-* Créer les fichiers `.php`
-Afin de modifier un site il suffit de modifier le fichier 
+
 ## Mise à jour
 Comme pour le __DNS__ ou le __SOA__ il faut entrer 3 commandes pour mettre a jour apache2:
 ```
@@ -16,10 +14,12 @@ sudo apt-get update
 sudo apt-get install --only-upgrade apache2
 sudo service apache2 restart
 ```
+On va tout d’abord chercher les packages susceptibles d’être mis à jour. Ensuite on va mettre à jour uniquement apache2. Et pour avoir la mise à jour il faut redémarrer le service.
+
 ## Erreurs fréquentes
 - mauvaise config 
 - utilisation d'une ancienne version d'Apache
 ## Troubleshooting
-Les logs
-* La commande elinks: Permet de lancer la page web depuis la ligne de commande
-* curl: Permet de vérifier la connectivité aux URLs
+Le premier réflexe doit être d’aller regarder dans le fichier de log error.log du serveur dans le `var/log`.<br>
+Ensuite utiliser la commande suivante afin de tester les différentes: 
+* La commande links: permet de lancer la page web depuis la ligne de commande
