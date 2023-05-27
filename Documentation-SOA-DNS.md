@@ -21,7 +21,7 @@ Si l'on veut ajouter un nouveau sous-réseau, il faut pour le __SOA__ ajouter l'
 ## Mise à jour
 Voici les commandes à utiliser afin de faire une mise à jour de bind9:<br>
 ```
-sudo apt-get update & apt-get upgrade
+sudo apt-get update 
 sudo apt-get install --only-upgrade bind9
 sudo service bind9 restart
 ```
