@@ -26,3 +26,4 @@ Le premier réflexe doit être d’aller regarder dans le fichier de log error.l
 > `tail error.log` vous permtra d'avoir uniquement les derniers lignes du ficher, ce qui facile le debug via les logs.
 Ensuite utiliser la commande suivante afin de tester les différentes: 
 * La commande links: permet de lancer la page web depuis la ligne de commande
+> ne pas oulblier de mettre http:// sinon on aura une erreur.
