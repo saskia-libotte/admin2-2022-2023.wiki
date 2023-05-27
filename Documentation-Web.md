@@ -5,7 +5,7 @@ On peut y retrouver :
 * un `Dockerfile` 
 * un fichier `apache2.conf`qui contient les directives du serveur web.
 * un fichier `ìndex.php` qui est la page web de notre intranet.
-## Modifier le service 
+## Modification du service 
 
 ## Mise à jour
 Comme pour le __DNS__ ou le __SOA__ il faut entrer 3 commandes pour mettre a jour apache2:
