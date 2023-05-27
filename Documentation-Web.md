@@ -22,7 +22,7 @@ Les erreurs peuvent venir de:
 ```
 apache2# apachectl configtest
 ```
-* l'utilisation d'un version trop ancienne d'apache
+* l'utilisation d'un version trop ancienne d'apache entrainera des bugs
 ## Troubleshooting
 Le premier réflexe doit être d’aller regarder dans le fichier de log error.log du serveur dans le `var/log`.
 <br>
