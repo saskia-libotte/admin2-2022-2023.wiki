@@ -25,7 +25,7 @@ sudo apt-get update
 sudo apt-get install --only-upgrade bind9
 sudo service bind9 restart
 ```
-Elles permettent, d'abord, de mettre à jour les packages. Ensuite on met uniquement à jour bind9. Et pour finir on redémarre.
+On va tout d’abord chercher les packages susceptibles d’être mis à jour. Ensuite on va mettre à jour uniquement bind9. Et pour avoir la mise à jour il faut redémarrer le service.
 
 ## Erreurs fréquentes
 * L'erreur la plus fréquente vient de la syntaxe dans les fichiers de configuration.<br>
