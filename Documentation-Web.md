@@ -21,6 +21,8 @@ Les erreurs peuvent venir de:
 * une erreur syntaxe dans les fichiers de configuration . 
 * l'utilisation d'un version trop ancienne d'apache
 ## Troubleshooting
-Le premier réflexe doit être d’aller regarder dans le fichier de log error.log du serveur dans le `var/log`.<br>
+Le premier réflexe doit être d’aller regarder dans le fichier de log error.log du serveur dans le `var/log`.
+<br>
+> `tail error.log` vous permtra d'avoir uniquement les derniers lignes du ficher, ce qui facile le debug via les logs.
 Ensuite utiliser la commande suivante afin de tester les différentes: 
 * La commande links: permet de lancer la page web depuis la ligne de commande
