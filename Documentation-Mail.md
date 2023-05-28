@@ -1,4 +1,3 @@
-# Mail Interne
 
 ## Organisation des dichiers de configuration
 Les fichiers de configuration de l'Intranet sont trouvables dans [mail](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_interne/mail).
