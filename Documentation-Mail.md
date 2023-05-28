@@ -6,6 +6,10 @@ On peut y retrouver :
 * un fichier `dovecot.conf`qui permet l’activation de `POP3` et `IMAP` et les configurations sur les utilisateurs et du stockage. 
 * un fichier ` main.cf` qui contient les informations nécessaire à “l’identité” du  serveur.
 ## Modification du service
+La modification du service consiste à ajouter ou  supprimer un utilisateur ou encore modifier les informations d’un utilisateur existant. <br>
+Pour se faire il suffit : 
+*  d’ajouter, de supprimer ou de modifier les données de l’utilisateur du fichier `.muttrc` dans le `Dockerfile` du serveur mail. 
+* ne pas oublier de redémarrer le service après les modifications.
 
 ## Mise à jour
 ## Erreurs fréquentes
