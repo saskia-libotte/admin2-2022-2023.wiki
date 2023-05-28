@@ -27,7 +27,6 @@ apache2# apachectl configtest
 ## Troubleshooting
 permier reflexe les logs <br>
 - `error.log` et `acces.log` dans `var/log/apache2` 
-<br>
 les commandes de tests<br>
 * dig: requetes dns 
 * links: lancer la page dans le terminale
