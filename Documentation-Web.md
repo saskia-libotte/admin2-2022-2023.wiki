@@ -1,6 +1,6 @@
 # ERP
 ## Organisation des dichiers de configuration
-Les fichiers de configuration de l'__Intranet__ sont trouvables dans [WEB](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_interne/web).<br> 
+Les fichiers de configuration de l'__Intranet__ sont trouvables dans [web](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_interne/web).<br> 
 On peut y retrouver : 
 * un `Dockerfile` 
 * un fichier `apache2.conf`qui contient les directives du serveur web.
