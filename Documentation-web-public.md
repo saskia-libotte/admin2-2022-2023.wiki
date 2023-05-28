@@ -26,9 +26,9 @@ apache2# apachectl configtest
 - mauvais certificat pour le HTTPS
 ## Troubleshooting
 permier reflexe les logs <br>
-- `error.log` et `acces.log` dans `var/log/apache2`<br>
+* `error.log` et `acces.log` dans `var/log/apache2`<br>
 les commandes de tests<br>
 * dig: requetes dns 
 * links: lancer la page dans le terminale
 * curl: verifier connectivité aux URLs
-* MX ToolBox : verifier bon fonctionnement https
+* [MX ToolBox](https://mxtoolbox.com/) : verifier bon fonctionnement https
