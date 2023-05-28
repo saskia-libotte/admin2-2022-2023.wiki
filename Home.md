@@ -4,7 +4,7 @@
 2TM-MES-2
 
 ## Membre du groupe:
-Saskia Liobtte<br>
+Saskia Libotte<br>
 Simon Nolf<br>
 Paubline Vanderhulst
 
