@@ -1,10 +1,12 @@
 # Mail Interne
+
 ## Organisation des dichiers de configuration
 Les fichiers de configuration de l'Intranet sont trouvables dans [mail](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_interne/mail).
 On peut y retrouver :
 * un `Dockerfile` qui permet l'installation de des services de messagerie Dovecot et Postfix.
 * un fichier `dovecot.conf`qui permet l’activation de `POP3` et `IMAP` et les configurations sur les utilisateurs et du stockage. 
 * un fichier ` main.cf` qui contient les informations nécessaire à “l’identité” du  serveur.
+
 ## Modification du service
 La modification du service consiste à ajouter ou  supprimer un utilisateur ou encore modifier les informations d’un utilisateur existant. <br>
 Pour se faire il suffit : 
@@ -12,6 +14,12 @@ Pour se faire il suffit :
 * ne pas oublier de redémarrer le service après les modifications.
 
 ## Mise à jour
+
 ## Erreurs fréquentes
+Les erreurs fréquentes proviennent soit 
+* de l’envoie de mail 
+> vérifier que la configuration du fichier `.muttrc` chez l'utilisateur est correcte et que les données (mot de passe et nom utilisateur) sont bien identiques coté serveur. 
+* de la connexion aux boites mails
+> toujours analyser les log dans ce cas et vérifier que la syntaxe et les données comme l’IP par exemple sont correctes.
 ## Troubleshooting
 
