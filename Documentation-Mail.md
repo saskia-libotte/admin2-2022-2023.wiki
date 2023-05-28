@@ -5,7 +5,7 @@ Les fichiers de configuration de l'Intranet sont trouvables dans [mail](https://
 <br> On peut y retrouver :
 * un `Dockerfile` qui permet l'installation de des services de messagerie Dovecot et Postfix. Permet aussi la creation des utilisateurs via la commande `adduser`
 * un fichier `dovecot.conf`qui permet l’activation de `POP3` et `IMAP` et les configurations sur les utilisateurs et du stockage. 
-* un fichier ` main.cf` qui contient les informations nécessaire à “l’identité” du  serveur.
+* un fichier ` main.cf` qui contient les informations nécessaire à “l’identité” du  serveur et `postfix`.
 
 ## Modification du service
 La modification du service consiste à ajouter ou  supprimer un utilisateur ou encore modifier les informations d’un utilisateur existant. <br>
