@@ -13,11 +13,6 @@
 * [Base de donnéee](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-DB)
 * [Mail-interne](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-Mail)
 
-# Maintenance des services réseaux
-* [Service DNS](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Maintenance-DNS)
-* [Service Web](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Maintenance-Web)
-* [Service Mail](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Maintenance-Mail)
-
 # Analyse de sécurité
 * [service DNS](https://github.com/saskia-libotte/admin2-2022-2023/wiki/s%C3%A9curiasation-DNS)
 * [service Web](https://github.com/saskia-libotte/admin2-2022-2023/wiki/S%C3%A9curisation-Web)
