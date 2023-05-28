@@ -7,11 +7,15 @@
 * [Service Web](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Analyse-Web)
 * [Service Mail](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Analyse-Mail)
 
-# Documentation des services réseaux
+# Documentation des services internes
 * [SOA-DNS-interne](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-SOA-DNS)
 * [Web-interne](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-Web)
 * [Base de donnéee](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-DB)
 * [Mail-interne](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-Mail)
+
+# Documentation des services publics
+* [Web](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-web-public)
+* [Mail](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-mail-public)
 
 # Analyse de sécurité
 * [service DNS](https://github.com/saskia-libotte/admin2-2022-2023/wiki/s%C3%A9curiasation-DNS)
