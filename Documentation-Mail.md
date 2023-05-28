@@ -23,5 +23,5 @@ Les erreurs fréquentes proviennent soit
 > toujours analyser les log dans ce cas et vérifier que la syntaxe et les données comme l’IP par exemple sont correctes.
 ## Troubleshooting
 Mise à part les deux points précédent un bon moyen de troubleshooter le service est d’aller voir les fiches de logs :  `/var/log/postfix.log` ou `/var/log/dovecot.log`
->`tail error.log` vous permettra d'avoir uniquement les dernières lignes du fichier, ce qui facilitera le debug via les logs.<br>
+>`tail <filename>` vous permettra d'avoir uniquement les dernières lignes du fichier, ce qui facilitera le debug via les logs.<br>
 
