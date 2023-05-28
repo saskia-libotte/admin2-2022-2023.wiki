@@ -31,4 +31,4 @@ les commandes de tests<br>
 * dig: requetes dns 
 * links: lancer la page dans le terminale
 * curl: verifier connectivité aux URLs
-* [MX ToolBox](https://mxtoolbox.com/) : verifier bon fonctionnement https
+* [MX ToolBox](https://mxtoolbox.com/) : vérifier bon fonctionnement https
