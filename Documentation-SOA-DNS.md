@@ -1,4 +1,3 @@
-# SOA Resolver DNS
 
 ## Organisation des fichiers de configuration
 Les fichiers de configuration du __SOA__ sont trouvables dans [SOA](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_interne/soa).<br> 
