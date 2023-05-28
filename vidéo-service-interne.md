@@ -1,1 +1,1 @@
-Les videos sont disponibles sur [ephec] : (https://ephec-my.sharepoint.com/:f:/g/personal/he201933_students_ephec_be/EkNypMt8f8pHjsTZFtPnnJcBuFSLFeqQRMf5IL4I7ugXqw?e=6210be-)
+Les videos sont disponibles sur [ephec](https://ephec-my.sharepoint.com/:f:/g/personal/he201933_students_ephec_be/EkNypMt8f8pHjsTZFtPnnJcBuFSLFeqQRMf5IL4I7ugXqw?e=6210be-)
