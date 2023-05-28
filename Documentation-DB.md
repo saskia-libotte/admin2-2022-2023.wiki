@@ -1,5 +1,5 @@
 ## Organisation des fichiers de configuration
-Les fichiers de configuration de l'Intranet sont trouvables dans [db](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_interne/DB).
+Les fichiers de configuration de l'Intranet sont trouvables dans [DB](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_interne/DB).
 On peut y retrouver :
 * un `Dockerfile`
 * un fichier `db.sql` qui permet de créer la base de données pour les sites web avec une seule table.
