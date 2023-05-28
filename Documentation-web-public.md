@@ -5,6 +5,31 @@ On peut y retrouver:
 * un `Dockerfile`
 * un fichier 
 ## Modification du service
+ajouter
+- créer un fichier .html
+- créer un VirtualHost
+- créer un ssl.conf pour l https
+- ajouter l'ip au soa externe
+ 
 ## Mise à jour
+mise a jour comande : <br>
+````
+sudo apt-get update && sudo apt-get upgrade
+sudo apt install apache2
+````
 ## Erreurs fréquentes
+- syntaxe des fichiers
+```
+apache2# apachectl configtest
+```
+- en cas d'utilisations de firewall attention au port 80 et 443
+- mauvais certificat pour le HTTPS
 ## Troubleshooting
+permier reflexe les logs <br>
+- `error.log` et `acces.log` dans `var/log/apache2` 
+<br>
+les commandes de tests
+- dig: requetes dns 
+- links: lancer la page dans le terminale
+- curl: verifier connectivité aux URLs
+- MX ToolBox : verifier bon fonctionnement https
