@@ -30,7 +30,7 @@ On va tout d’abord chercher les packages susceptibles d’être mis à jour. E
 * L'erreur la plus fréquente vient de la syntaxe dans les fichiers de configuration.<br>
 On peut verifier cela avec la commande 
 ````
-bind# named-checkzone <filename>
+bind# named-checkzone <filename> <repertoryPath>
 ```` 
 qui retournera OK, s'il n'y a aucune erreur.
 * Faire attention aussi lors de l'utilisation d'un firewall, car ce dernier bloque automatiquement le port 53.
