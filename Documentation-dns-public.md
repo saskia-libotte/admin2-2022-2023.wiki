@@ -22,6 +22,10 @@ Et pour avoir les dernières modifications, ne pas oublier de redémarrer le ser
 ## Troubleshooting
 * vérifier syntaxe fichier config
 ```
+named-checkconf <filename>
+```
+* vérifier fichiers de zones
+```
 named-checkzone <filename> <filename>
 ```
 qui retournera OK, s'il n'y a aucune erreur.<br>
