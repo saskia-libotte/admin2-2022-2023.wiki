@@ -2,15 +2,15 @@
 ## Organisation des fichiers de configuration
 Les fichiers de configuration du __SOA__ sont trouvables dans [SOA](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_interne/soa).<br> 
 On peut y retrouver : 
-* un `Dockerfile` dans le quel nous avons choisi d'utiliser une image ubuntu/bind9 maintenue par [Canonical](https://hub.docker.com/u/ubuntu).
+* un `Dockerfile` dans lequel nous avons choisi d'utiliser une image ubuntu/bind9 maintenue par [Canonical](https://hub.docker.com/u/ubuntu).
 >Elle reçoit les mises à jour de sécurité et offre la dernière combinaison de Bind9 et Ubuntu. Dont la dernière le 25 mai 2023 (à date du 25 mai 2023).
-* un fichier `named.conf` dans lequel on renseigne d'abord les options globales du serveur ( répertoire de cache, autorisation de requête, autorisation de récursion et adresses IP à écouter). Ensuite, on renseigne les différentes zones pour le serveur DNS (zone "." permet la résolution DNS, zone "localhost" permet la résolution des noms locaux, zone "127.in-addr.arpa" permet la résolution des IP en noms de domaines, zone "woodytoys.lab" et zone "1.20.172.in-addr.arpa" permet la résolution des IP internes en noms de domaines.)
+* un fichier `named.conf` dans lequel on renseigne d'abord les options globales du serveur ( répertoire de cache, autorisation de requête, autorisation de récursion et adresses IP à écouter). Ensuite, on renseigne les différentes zones pour le serveur DNS (zone "." permet la résolution DNS, zone "localhost" permet la résolution des noms locaux, zone "127.in-addr.arpa" permet la résolution des IP en noms de domaines, zone "woodytoys.lab" et zone "0.168.192.in-addr.arpa" permet la résolution des IP internes en noms de domaines.)
 * un fichier `woodytoys.lab` qui contient les RR de la zone.
 * un fichier `reverse.lab` qui contient les PTR de la zone.
 
 Les fichiers de configuration du __Resolver__ sont trouvables dans [Resolver](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_interne/resolver).<br> 
 On peut y retrouver : 
-* un `Dockerfile` dans le quel nous avons choisi d'utiliser une image ubuntu/bind9 maintenue par [Canonical](https://hub.docker.com/u/ubuntu).
+* un `Dockerfile` dans lequel nous avons choisi d'utiliser une image ubuntu/bind9 maintenue par [Canonical](https://hub.docker.com/u/ubuntu).
 >Elle reçoit les mises à jour de sécurité et offre la dernière combinaison de Bind9 et Ubuntu. Dont la derniere le 25 mai 2023 (à date du 25 mai 2023).
 * un fichier `named.conf` dans lequel on renseigne d'abord les options globales du serveur (dossier de travail, le fichier PID, les IP écoutées et les IP autorisées à faire des requêtes). Ensuite, on renseigne les différentes zones que gère le serveur (zone "." qui est la zone racine, zone "localhost" qui donne l'information sur les IP locales et zone "woodytoys.lab" qui est la zone locale avec un serveur DNS de redirection spécifié). Et enfin, on y renseigne les fichiers de données DNS pour chaque zone.
 
@@ -28,7 +28,7 @@ On va tout d’abord chercher les packages susceptibles d’être mis à jour. E
 
 ## Erreurs fréquentes
 * L'erreur la plus fréquente vient de la syntaxe dans les fichiers de configuration.<br>
-On peut verifier cela avec la commande 
+On peut vérifier cela avec la commande 
 ````
 named-checkzone <filename> <filename>
 ```` 
