@@ -8,7 +8,7 @@
 sudo apt update
 sudo apt-get install -y postfix postfix-mysql
 ```
-* dovcot
+* dovecot
 ```
 sudo apt-get install -y dovecot-core dovecot-imapd dovecot-mysql
 sudo apt-get install -y dovecot-sieve dovecot-managesieved
