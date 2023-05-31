@@ -1,10 +1,10 @@
 ## Organisation des fichiers de configuration
-Les fichiers de configuration du __web public__ sont trouvables dans [web](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_externe/web).
-> Il est important de savoir que pour notre serveur web public nous utilisons la configuration VirtualHost d'apache2. Celle-ci permet d'héberger plusieurs sites sur le même serveur en utilisant une seule instance d’apache et chaque site est isolé des autres. Chaque VirtualHost possède donc sa propre configuration.
-<br>
+Les fichiers de configuration du __web public__ sont trouvables dans [web](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_externe/web).<br>
 On peut y retrouver:
 * un `Dockerfile`
 * un fichier 
+> Il est important de savoir que pour notre serveur web public nous utilisons la configuration VirtualHost d'apache2. Celle-ci permet d'héberger plusieurs sites sur le même serveur en utilisant une seule instance d’apache et chaque site est isolé des autres. Chaque VirtualHost possède donc sa propre configuration.
+
 ## Modification du service
 La modification d’un site déjà existant se fait dans les fichiers `index.php` ou `index.html` décrits ci dessus. <br>
 Pour ajouter un site il faut d’abord avoir le fichier  `index.php` ou `index.html` contenant la nouvelle page.<br> 
