@@ -16,11 +16,14 @@ Cela explique le faible nombre de commits pour le code de la part de Saskia, et 
 
 ## Commandes utiles 
 
-* Supprimer les images inutilisées : ```docker image prune -a```<br>
 * Démarrer les services spécifiés dans le fichier docker-compose.yml : ```docker-compose up -d```<br>
-* Arrête et supprime les conteneurs, les réseaux et les volumes associés à une configuration spécifiée dans un fichier docker-compose.yml :```docker-compose down``` <br>
-* Supprime les volumes Docker inutilisés : ```docker volume prune``` <br>
-* Effacer la cache du VPS : `apt clean` <br>
 * Consulter les log d'un conteneur qui tourne : `docker logs <container-name>` <br>
 * Voir tout les conteneurs : `docker ps -a` <br>
 * Rentrer dans le conteneur : `docker exec -it <container-name>`
+* Arrête et supprime les conteneurs, les réseaux et les volumes associés à une configuration spécifiée dans un fichier docker-compose.yml :```docker-compose down``` <br>
+* Supprimer les images inutilisées : ```docker image prune -a```<br>
+* Supprime les volumes Docker inutilisés : ```docker volume prune``` <br>
+* Effacer la cache du VPS : `apt clean` <br>
+
+
+
