@@ -28,16 +28,19 @@ service apache2 restart
 ```
 
 ## Erreurs fréquentes
-- syntaxe des fichiers
-
-- en cas d'utilisations de firewall attention au port 80 et 443
-- mauvais certificat pour le HTTPS
-
+* Faire bien attention aux erreurs de syntaxe
+* Utiliser une version trop ancienne d'apache entraînera des bugs
 ## Troubleshooting
-permier reflexe les logs <br>
-* `error.log` et `acces.log` dans `var/log/apache2`<br>
-les commandes de tests<br>
-* dig: requetes dns 
-* links: lancer la page dans le terminale
-* curl: verifier connectivité aux URLs
-* [MX ToolBox](https://mxtoolbox.com/) : vérifier bon fonctionnement https
+* Un bon réflexe est d’aller regarder dans le fichier des logs `error.log` du serveur dans le `var/log`.
+<br>
+>`tail error.log` vous permettra d'avoir uniquement les dernières lignes du fichier, ce qui facilitera le debug via les logs.<br>
+* Pour vérifier la syntaxe du fichier de configuration : 
+```
+apache2# apachectl configtest
+```
+* links: permet de lancer la page web depuis la ligne de commande
+> ne pas oublier de mettre `http://` sinon on aura une erreur.
+* curl: permet de vérifier la connectivité aux URLs
+
+Et pour finir le site [MX Toolbox](https://mxtoolbox.com/) qui permet de vérifier le bon fonctionnement du DNS.
+
