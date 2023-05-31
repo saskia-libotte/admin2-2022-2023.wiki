@@ -25,11 +25,10 @@ service apache2 restart
 
 ## Erreurs fréquentes
 - syntaxe des fichiers
-```
-apache2# apachectl configtest
-```
+
 - en cas d'utilisations de firewall attention au port 80 et 443
 - mauvais certificat pour le HTTPS
+
 ## Troubleshooting
 permier reflexe les logs <br>
 * `error.log` et `acces.log` dans `var/log/apache2`<br>
