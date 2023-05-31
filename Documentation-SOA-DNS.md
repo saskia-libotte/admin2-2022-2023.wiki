@@ -18,7 +18,8 @@ Et pour avoir les dernières modifications, ne pas oublier de redémarrer le ser
 ## Mise à jour
 Pour une mise à jour du service aller dans le conteneur du service et faites les commandes suivantes: 
 ```
-apt-get install bind9 bind9-doc dnsutils
+apt-get install bind9 bind9-doc dnsutils$
+service bind9 restart
 ```
 
 ## Erreurs fréquentes
