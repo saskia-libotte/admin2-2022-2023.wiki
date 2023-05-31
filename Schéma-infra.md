@@ -1,3 +1,3 @@
-![Schema_conteneurs](https://user-images.githubusercontent.com/64150556/226853371-c8d47c13-4d5c-4977-a937-ba731691eaf2.png) <br>
+![image](https://github.com/saskia-libotte/admin2-2022-2023/assets/64150556/ded8809c-f92a-4c6d-86ef-527e0d717d63)) <br>
 
 La DMZ, la zone interne et la zone entreprise seront chacun dans un réseaux docker distinct des autres. La DMZ sera ouverte vers le « monde extérieur », afin d’être disponible pour les clients de l’entreprise. Les deux serveurs web sont, quand à eux en communication avec la base de données. Qui est elle aussi dans son réseau.
