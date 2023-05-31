@@ -39,7 +39,7 @@ On va tout d’abord chercher les packages susceptibles d’être mis à jour. E
 
 ## Troubleshooting
 Le premier reflex en cas de dysfonctionnement du DNS est de consulter les log dans `var/log` <br>
-Pour vérifier la syntaxe des fichiers on peut utilsier la commandes:
+Pour vérifier la syntaxe des fichiers on peut utilsier la commande:
 ```
 named-checkzone <filename> <filename>
 ```
