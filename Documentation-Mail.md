@@ -9,15 +9,15 @@ Les fichiers de configuration de l'Intranet sont trouvables dans [mail](https://
 ## Modification du service
 La modification du service consiste à ajouter ou  supprimer un utilisateur ou encore modifier les informations d’un utilisateur existant. <br>
 Pour se faire il suffit : 
-*  d’ajouter, de supprimer ou de modifier les données de l’utilisateur du fichier `.muttrc` dans le `Dockerfile` du serveur mail. 
-* ne pas oublier de redémarrer le service après les modifications.
+*  d’ajouter, de supprimer ou de modifier les données de l’utilisateur du fichier `.muttrc` dans le `Dockerfile` du serveur mail. on ajoutant son compte avec une ligne `RUN adduser <username> && echo "<username>:<password>" | chpasswd`
+* ne pas oublier de redémarrer le service après les modifications afin qu'elles soient effectives.
 
 ## Mise à jour
 
 ## Erreurs fréquentes
 Les erreurs fréquentes proviennent soit 
-* de l’envoie de mail 
-> vérifier que la configuration du fichier `.muttrc` chez l'utilisateur est correcte et que les données (mot de passe et nom utilisateur) sont bien identiques coté serveur. 
+* de l’envoi de mail 
+> vérifier que la configuration du fichier `.muttrc` del'utilisateur est correcte et que les données (mot de passe et nom utilisateur) sont bien identiques coté serveur. 
 * de la connexion aux boites mails
 > toujours analyser les log dans ce cas et vérifier que la syntaxe et les données comme l’IP par exemple sont correctes.
 ## Troubleshooting
