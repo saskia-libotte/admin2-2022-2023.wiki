@@ -2,8 +2,8 @@
 Les fichiers de configuration du __web public__ sont trouvables dans [web](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_externe/web).<br>
 On peut y retrouver:
 * un `Dockerfile`
-* un fichier `apache2.conf` 
-* un fichier `b2b.conf` 
+* un fichier `apache2.conf` (description...)
+* un fichier `b2b.conf` (description ...)
 * un dossier `html` contenant la page du site statique
 * un dossier `php` contenant la page du site dynamique
 
