@@ -5,12 +5,16 @@ On peut y retrouver:
 * un `Dockerfile`
 * un fichier 
 ## Modification du service
-ajouter
-- créer un fichier .html
-- créer un VirtualHost
-- créer un ssl.conf pour l https
-- ajouter l'ip au soa externe
- 
+La modification d’un site déjà existant se fait dans le fichier `index.php` décrit ci dessus. <b
+r>
+Pour ajouter un site il faut d’abord avoir le fichier ` index.php ` contenant la nouvelle page.<br> 
+Après cela, il ne faut pas oublier de créer un VirtualHost pour la page dans le fichier `apache2.conf`. <br> 
+Ensuite ne pas oublier d’ajouter le nouveau site à certbot à fin de passer le site en https:<br>
+```
+/usr/bin/certbot certbot --apache
+```
+Et pour finir, ajouter l’adresse IP du serveur sur lequel se trouve le nouveau site dans le fichier de zone du soa externe.
+
 ## Mise à jour
 mise a jour comande : <br>
 ````
