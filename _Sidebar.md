@@ -1,6 +1,6 @@
 # Schéma
 * [Infrastructure réseau](https://user-images.githubusercontent.com/63592563/222500206-f6769489-10e3-411a-872a-29729c5aedf0.png)
-* [Infrastructure de conteneurisation](https://github.com/saskia-libotte/admin2-2022-2023/wiki/shcema-infra)
+* [Infrastructure de conteneurisation](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Sch%C3%A9ma-infra)
 
 # Analyse des services
 * [Hébergement Cloud](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Analyse-infra-cloud)
