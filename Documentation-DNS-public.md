@@ -12,7 +12,7 @@ Les modifications du service se font dans le fichier `mmes-2.ephec-ti.be`. Pour 
 ```
 toto        IN     A       209.38.227.83 
 ```
-Pour la suppression d'un site web du soa, il faut supprimer ses RR dans le fichier `mmes-2.ephec-ti.be`. <br> 
+Pour la suppression d'un site web du SOA, il faut supprimer ses RR dans le fichier `mmes-2.ephec-ti.be`. <br> 
 Et pour avoir les dernières modifications, ne pas oublier de redémarrer le service. 
 ## Mise à jour
 ## Erreurs fréquentes
