@@ -6,9 +6,10 @@ On peut y retrouver :
 * un fichier `ìndex.php` qui est la page web de notre intranet.
 
 ## Modification du service 
+si on souhaite modifié la page web, il suffit de modifier le fichier `index.php` qui correspond à la page web. Si on souhaite modifier la configuration de Apache2, on modifie alors le fichier `apache2.conf`
 
 ## Mise à jour
-Comme pour le __DNS__ ou le __SOA__ il faut entrer 3 commandes pour mettre a jour apache2:
+Comme pour le __DNS__ ou le __SOA__ il faut entrer 3 commandes pour mettre à jour apache2:
 ```
 sudo apt-get update 
 sudo apt-get install --only-upgrade apache2
@@ -28,4 +29,4 @@ On va tout d’abord chercher les packages susceptibles d’être mis à jour. E
 apachectl configtest
 ```
 * links: permet de lancer la page web depuis la ligne de commande
-> ne pas oublier de mettre `http://` sinon on aura une erreur.
+> ne pas oublier de mettre `http://` sinon on obtient une erreur.
