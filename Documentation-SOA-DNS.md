@@ -26,7 +26,7 @@ apt-get install bind9 bind9-doc dnsutils
 * Faire attention aussi lors de l'utilisation d'un firewall, car ce dernier bloque automatiquement le port 53.
 * Faire bien attention aux erreurs de configurations
 ## Troubleshooting
-* Un bon réflexe à avoir c’est d’aller voir les logs du serveur 
+* Un bon réflexe à avoir est d’aller consulter les logs du serveur 
 >`tail error.log` vous permettra d'avoir uniquement les dernières lignes du fichier, ce qui facilitera le debug via les logs.<br>
 * Pour vérifier la syntaxe du fichier de configuration utiliser la commande  suivante dans le conteneur: 
 ```
