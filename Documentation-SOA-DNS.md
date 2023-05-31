@@ -1,6 +1,6 @@
 ## Organisation des fichiers de configuration
 
-Les fichiers de configuration du _SOA__ sont trouvables dans [SOA](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_interne/soa).<br>
+Les fichiers de configuration du __SOA__ sont trouvables dans [SOA](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_interne/soa).<br>
 On peut y retrouver :
 
 * un Dockerfile dans lequel nous avons choisi d'utiliser une image ubuntu/bind9 maintenue par [Canonical](https://hub.docker.com/u/ubuntu).
