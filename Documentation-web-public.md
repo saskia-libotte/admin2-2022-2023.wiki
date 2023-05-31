@@ -33,7 +33,7 @@ service apache2 restart
 ## Troubleshooting
 * Un bon réflexe est d’aller regarder dans le fichier des logs `error.log` du serveur dans le `var/log`.
 <br>
->`tail error.log` vous permettra d'avoir uniquement les dernières lignes du fichier, ce qui facilitera le debug via les logs.<br>
+>`tail error.log` vous permettra d'avoir uniquement les dernières lignes du fichier, ce qui facilitera le debug via les logs.
 * Pour vérifier la syntaxe du fichier de configuration : 
 ```
 apache2# apachectl configtest
