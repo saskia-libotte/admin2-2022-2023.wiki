@@ -14,7 +14,7 @@
 * [Mail](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-Mail)
 
 # Documentation des services publics
-* [Dns](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-dns-public)
+* [DNS](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-dns-public)
 * [Web](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-web-public)
 * [Mail](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-mail-public)
 
