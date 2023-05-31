@@ -1,6 +1,6 @@
 ## Organisation des fichiers de configuration
 Les fichiers de configuration du __web public__ sont trouvables dans [web](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_externe/web).<br> 
-> Il est important de savoir que pour notre serveur web public nous utilisons la configuration VirtualHost d'apache2. Celle-ci permet d'héberger plusieurs sites sur le même serveur en utilisant une seule instance d’apache et chaque site est isolé des autres. Chaque VirtualHost possède donc sa propre configuration.
+> Il est important de savoir que pour notre serveur web public nous utilisons la configuration VirtualHost d'apache2. Celle-ci permet d'héberger plusieurs sites sur le même serveur en utilisant une seule instance d’apache et chaque site est isolé des autres. Chaque VirtualHost possède donc sa propre configuration.<br>
 On peut y retrouver:
 * un `Dockerfile`
 * un fichier 
@@ -15,11 +15,13 @@ Ensuite ne pas oublier d’ajouter le nouveau site à certbot à fin de passer l
 Et pour finir, ajouter l’adresse IP du serveur sur lequel se trouve le nouveau site dans le fichier de zone du soa externe.
 
 ## Mise à jour
-mise a jour comande : <br>
-````
-sudo apt-get update && sudo apt-get upgrade
-sudo apt install apache2
-````
+Comme pour le __DNS__ ou le __SOA__ il faut entrer les  commandes afin de mettre à jour apache2:
+```
+apt-get update 
+apt-get install --only-upgrade apache2
+service apache2 restart
+```
+
 ## Erreurs fréquentes
 - syntaxe des fichiers
 ```
