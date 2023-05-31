@@ -5,8 +5,7 @@ On peut y retrouver:
 * un `Dockerfile`
 * un fichier 
 ## Modification du service
-La modification d’un site déjà existant se fait dans le fichier `index.php` décrit ci dessus. <b
-r>
+La modification d’un site déjà existant se fait dans le fichier `index.php` décrit ci dessus. <br>
 Pour ajouter un site il faut d’abord avoir le fichier ` index.php ` contenant la nouvelle page.<br> 
 Après cela, il ne faut pas oublier de créer un VirtualHost pour la page dans le fichier `apache2.conf`. <br> 
 Ensuite ne pas oublier d’ajouter le nouveau site à certbot à fin de passer le site en https:<br>
