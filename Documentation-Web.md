@@ -25,7 +25,7 @@ On va tout d’abord chercher les packages susceptibles d’être mis à jour. E
 >`tail error.log` vous permettra d'avoir uniquement les dernières lignes du fichier, ce qui facilitera le debug via les logs.<br>
 * Pour vérifier la syntaxe du fichier de configuration : 
 ```
-apache2# apachectl configtest
+apachectl configtest
 ```
 * links: permet de lancer la page web depuis la ligne de commande
 > ne pas oublier de mettre `http://` sinon on aura une erreur.
