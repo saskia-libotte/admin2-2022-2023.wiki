@@ -4,9 +4,10 @@
 2TM-MES-2
 
 ## Membre du groupe:
+Pauline Vanderhulst
 Saskia Libotte<br>
 Simon Nolf<br>
-Paubline Vanderhulst
+
 
 ## Organisation 
 
