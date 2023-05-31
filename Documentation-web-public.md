@@ -42,5 +42,5 @@ apache2# apachectl configtest
 > ne pas oublier de mettre `http://` sinon on aura une erreur.
 * curl: permet de vérifier la connectivité aux URLs
 
-Et pour finir le site [MX Toolbox](https://mxtoolbox.com/) qui permet de vérifier le bon fonctionnement du DNS.
+Et pour finir le site [MX Toolbox](https://mxtoolbox.com/) qui permet de vérifier le bon fonctionnement du https.
 
