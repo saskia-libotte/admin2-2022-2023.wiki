@@ -1,6 +1,6 @@
 
 ## Organisation des fichiers de configuration
-Les fichiers de configuration de l'Intranet sont trouvables dans [mail](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_interne/mail).
+Les fichiers de configuration du __mail interne__ sont trouvables dans [mail](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_interne/mail).
 <br> On peut y retrouver :
 * un `Dockerfile` qui permet l'installation des services de messagerie Dovecot et Postfix. Permet aussi la création des utilisateurs via la commande `adduser`
 * un fichier `dovecot.conf`qui permet l’activation de `POP3` et `IMAP` ainis que les configurations sur les utilisateurs et leur stockage. 
