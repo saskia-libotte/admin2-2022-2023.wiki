@@ -8,7 +8,7 @@ On peut y retrouver :
 
 
 ## Modification du service
-Le modification du service se font dans le fichier `mmes-2.ephec-ti.be`. Pour l'ajout d'un site web, il faut d’abord que tout la configuration de celui-ci ait été faite au préalable. Pour ce faire voir la section [web externe](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_externe/web). Ensuite ajouter les nouveaux RR pour le service, ici pour un site web `toto`: 
+Le modification du service se font dans le fichier `mmes-2.ephec-ti.be`. Pour l'ajout d'un site web, il faut d’abord que toute la configuration de celui-ci ait été faite au préalable. Pour ce faire voir la section [web externe](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_externe/web). Ensuite ajouter les nouveaux RR pour le service, ici pour un site web `toto`: 
 ```
 toto        IN     A       209.38.227.83 
 ```
