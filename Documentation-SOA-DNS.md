@@ -44,5 +44,5 @@ En plus de ces dernières il existe d’autre commande intéressante comme par e
 * `dig `: qui permet de faire une requête DNS à un resolver.
 * `nmap `: qui permet de visualiser les ports ouverts.
 * `ping `: qui permet de voir la disponibilité d’un hôte.
-<br>
+
 Et pour finir le site [MX Toolbox](https://mxtoolbox.com/) qui permet de vérifier le bon fonctionnement du DNS.
