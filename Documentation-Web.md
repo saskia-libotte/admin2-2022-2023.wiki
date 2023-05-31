@@ -16,11 +16,11 @@ sudo service apache2 restart
 On va tout d’abord chercher les packages susceptibles d’être mis à jour. Ensuite on va mettre à jour uniquement apache2. Et pour avoir la mise à jour il faut redémarrer le service.
 
 ## Erreurs fréquentes
-*Faire bien attention aux erreurs de syntaxe
-* l'utilisation d'un version trop ancienne d'apache entraînera des bugs
+* Faire bien attention aux erreurs de syntaxe
+* Utiliser une version trop ancienne d'apache entraînera des bugs
+
 ## Troubleshooting
 * Un bon réflexe est d’aller regarder dans le fichier des logs `error.log` du serveur dans le `var/log`.
-<br>
 >`tail error.log` vous permettra d'avoir uniquement les dernières lignes du fichier, ce qui facilitera le debug via les logs.<br>
 * Pour vérifier la syntaxe du fichier de configuration : 
 ```
