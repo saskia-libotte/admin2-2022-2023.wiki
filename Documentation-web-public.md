@@ -2,7 +2,11 @@
 Les fichiers de configuration du __web public__ sont trouvables dans [web](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_externe/web).<br>
 On peut y retrouver:
 * un `Dockerfile`
-* un fichier 
+* un fichier `apache2.conf` 
+* un fichier `b2b.conf` 
+* un dossier `html` contenant la page du site statique
+* un dossier `php` contenant la page du site dynamique
+
 > Il est important de savoir que pour notre serveur web public nous utilisons la configuration VirtualHost d'apache2. Celle-ci permet d'héberger plusieurs sites sur le même serveur en utilisant une seule instance d’apache et chaque site est isolé des autres. Chaque VirtualHost possède donc sa propre configuration.
 
 ## Modification du service
