@@ -21,17 +21,22 @@ Et pour avoir les dernières modifications, ne pas oublier de redémarrer le ser
 * Faire bien attention aux erreurs de configurations
 
 ## Troubleshooting
-* vérifier syntaxe fichier config
+* Un bon réflexe à avoir est d’aller consulter les logs du serveur 
+>`tail error.log` vous permettra d'avoir uniquement les dernières lignes du fichier, ce qui facilitera le debug via les logs.<br>
+* Pour vérifier la syntaxe du fichier de configuration utiliser la commande  suivante dans le conteneur: 
 ```
 named-checkconf <filename>
 ```
-* vérifier fichiers de zones
+* Pour vérifier la bonne configuration des fichiers de zones utiliser la commande  suivante dans le conteneur: 
+utiliser la commande  suivante dans le conteneur: 
 ```
 named-checkzone <filename> <filename>
 ```
 qui retournera OK, s'il n'y a aucune erreur.<br>
-les commandes
-*dig : requete dns à un resolver
-* nmap : ports ouverts
-* ping : disponibilité 
-* MX toolbox
+<br>
+En plus de ces dernières il existe d’autre commande intéressante comme par exemple: 
+* `dig `: qui permet de faire une requête DNS à un resolver.
+* `nmap `: qui permet de visualiser les ports ouverts.
+* `ping `: qui permet de voir la disponibilité d’un hôte.
+
+Et pour finir le site [MX Toolbox](https://mxtoolbox.com/) qui permet de vérifier le bon fonctionnement du DNS.
