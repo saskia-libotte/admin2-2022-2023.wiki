@@ -26,7 +26,7 @@ apache2# apachectl configtest
 ## Troubleshooting
 Le premier réflexe doit être d’aller regarder dans le fichier de log error.log du serveur dans le `var/log`.
 <br>
-> >`tail error.log` vous permettra d'avoir uniquement les dernières lignes du fichier, ce qui facilitera le debug via les logs.<br>
+>`tail error.log` vous permettra d'avoir uniquement les dernières lignes du fichier, ce qui facilitera le debug via les logs.<br>
 
 * links: permet de lancer la page web depuis la ligne de commande
 > ne pas oulblier de mettre `http://` sinon on aura une erreur.
