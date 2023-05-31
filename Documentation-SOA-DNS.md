@@ -1,5 +1,5 @@
 ## Organisation des fichiers de configuration
-Les fichiers de configuration du __SOA public__ sont trouvables dans [ns](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_externe/ns).
+Les fichiers de configuration du __SOA public__ sont trouvables dans [ns](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_externe/ns).<br>
 On peut y retrouver :
 * un `Dockerfile` 
 * un fichier `mmes-2.ephec-ti.be` contenant les RR de la zone et les informations pour la délégation.
