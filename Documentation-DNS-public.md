@@ -27,7 +27,7 @@ Et pour avoir les dernières modifications, ne pas oublier de redémarrer le ser
 ```
 named-checkconf <filename>
 ```
-* Pour vérifier la bonne configuration des fichiers de zones utiliser la commande  suivante dans le conteneur: 
+* Pour vérifier la bonne configuration des fichiers de zones utiliser la commande  suivante dans le conteneur dans le dossier `/etc/bind/`: 
 
 ```
 named-checkzone <filename> <filename>
