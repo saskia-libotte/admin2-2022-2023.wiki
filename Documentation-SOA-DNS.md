@@ -45,6 +45,6 @@ named-checkzone <filename> <filename>
 ```
 qui retournera OK, s'il n'y a aucune erreur.<br>
 Ensuite un autre bon reflex à avoir c'est d'utiliser les commandes suivantes:
-* dig : permet de faire des requêtes DNS à un résolveur DNS
-* nmap: permet de vérifier les ports ouverts
-* ping: permet de vérifier la disponibilité d'un hôte
+* `dig` : permet de faire des requêtes DNS à un résolveur DNS
+* `nmap`: permet de vérifier les ports ouverts
+* `ping`: permet de vérifier la disponibilité d'un hôte
