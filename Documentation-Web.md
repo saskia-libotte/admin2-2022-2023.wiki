@@ -9,7 +9,7 @@ On peut y retrouver :
 si on souhaite modifié la page web, il suffit de modifier le fichier `index.php` qui correspond à la page web. Si on souhaite modifier la configuration de Apache2, on modifie alors le fichier `apache2.conf`
 
 ## Mise à jour
-Comme pour le __DNS__ ou le __SOA__ il faut entrer 3 commandes pour mettre à jour apache2:
+Comme pour le __DNS__ ou le __SOA__ il faut entrer les commandes suivantes pour mettre à jour apache2:
 ```
 sudo apt-get update 
 sudo apt-get install --only-upgrade apache2
