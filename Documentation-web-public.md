@@ -7,7 +7,7 @@ On peut y retrouver:
 
 ## Modification du service
 La modification d’un site déjà existant se fait dans les fichiers `index.php` ou `index.html` décrits ci dessus. <br>
-Pour ajouter un site il faut d’abord avoir le fichier  `index.php` ou `index.html` contenant la nouvelle page.<br> 
+Pour l'ajout d'un site il faut d’abord avoir le fichier `index.php` ou `index.html` contenant la nouvelle page.<br> 
 Après cela, il ne faut pas oublier de créer un VirtualHost pour la page dans le fichier `apache2.conf`. <br> 
 Ensuite ne pas oublier d’ajouter le nouveau site à certbot à fin de passer le site en https:<br>
 ```
