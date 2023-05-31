@@ -10,7 +10,7 @@
 # Documentation des services internes
 * [SOA-DNS](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-SOA-DNS)
 * [Web](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-Web)
-* [Base de donnéee](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-DB)
+* [Base de données](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-DB)
 * [Mail](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Documentation-Mail)
 
 # Documentation des services publics
