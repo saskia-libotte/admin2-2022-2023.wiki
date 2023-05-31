@@ -22,7 +22,7 @@ On peut y retrouver :
 
 ## Modification du service
 
-Si l'on veut ajouter un nouveau sous-réseau, il faut pour le SOA ajouter l'adresse de ce dernier dans le allow-querry du `named.conf`. Et pour le Resolver, il faut ajouter l'adresse du sous-réseau dans le `allow-recusion` du `named.conf`
+Si l'on veut ajouter un nouveau sous-réseau, il faut ajouter dans le SOA l'adresse de ce dernier dans le allow-querry du `named.conf`. Et pour le Resolver, il faut ajouter l'adresse du sous-réseau dans le `allow-recusion` du `named.conf`
 
 ## Mise à jour
 Voici les commandes à utiliser afin de faire une mise à jour de bind9:
