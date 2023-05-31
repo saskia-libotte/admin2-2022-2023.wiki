@@ -21,5 +21,5 @@ Cela explique le faible nombre de commits pour le code de la part de Saskia, et 
 **Arrête et supprime les conteneurs, les réseaux et les volumes associés à une configuration spécifiée dans un fichier docker-compose.yml :** ```docker-compose down``` <br>
 **Supprime les volumes Docker inutilisés :** ```docker volume prune``` <br>
 **effacer la cache du VPS** : `apt clean` <br>
-**consulter les log d'un conteneur qui tourne : `docker logs <container-name>` <br>
+**consulter les log d'un conteneur qui tourne** : `docker logs <container-name>` <br>
 **voir tout les conteneurs** : `docker ps -a` <br>
