@@ -16,9 +16,10 @@ Pour la suppression d'un site web du soa, il faut supprimer ses RR dans le fichi
 Et pour avoir les dernières modifications, ne pas oublier de redémarrer le service. 
 ## Mise à jour
 ## Erreurs fréquentes
-* erreur de syntaxe
-* erreur avec le port 53 si on utilise un firewall 
-* bien changer le `listen-on` dans le `named.conf` sinon le serveur s'ecoute lui meme 
+* Faire bien attention aux erreurs de syntaxe
+* Faire attention aussi lors de l'utilisation d'un firewall, car ce dernier bloque automatiquement le port 53.
+* Faire bien attention aux erreurs de configurations
+
 ## Troubleshooting
 * vérifier syntaxe fichier config
 ```
