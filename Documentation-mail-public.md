@@ -6,16 +6,11 @@
 * postfix
 ```
 sudo apt update
-sudo apt-get install -y postfix postfix-mysql
-```
-* dovecot
-```
-sudo apt-get install -y dovecot-core dovecot-imapd dovecot-mysql
-sudo apt-get install -y dovecot-sieve dovecot-managesieved
+
 ```
 ## Erreurs fréquentes
-Syntaxe <br>
-Attention à la config firewall et les ports 25,110, 143 993,  220, 465 <br>
+* Faire attention à la syntaxe des fichiers de configuration
+* Faire attention à la configuration du firewall et les ports 25,110, 143 993,  220, 465 
 ## Troubleshooting
 les logs `var/log` <br>
 commandes <br>
