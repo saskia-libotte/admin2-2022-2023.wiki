@@ -23,7 +23,7 @@ De nos jours plus qu’avant la sécurité de l'infrastructure réseau est plus 
 |   Menace    |  Probabilité  |    Impact    | Estimation du risque |  Contre-mesure  |
 |-------------|--------------|--------------|----------------------|-----------------|
 | ID spoofing |     Faible à Moyenne  |   Élevé      |       Moyenne        |  DNSSEC  |
-| Cache Poisoning |  Moyenne   |   Élevé     |       Moyenne         |  DNSSEC et mises à jour régulières des records  |
+| Cache Poisoning |  Moyenne   |   Élevé     |       Moyenne         |  DNSSEC et filtres de trafic  |
 | Tunnelling DNS |    Faible à Moyenne  |   Moyen      |       Faible à Moyenne        |  surveillance du trafic DNS et pare-feu |
 | DNS hijacking |      Faible à Moyenne  |   Élevé      |      Moyenne        |  DNSSEC    |
 | DoS ou DDoS  |     Élevé   |   Élevé      |       Élevé         | pare-feu et filtres de trafic |
@@ -37,6 +37,7 @@ Une mise à jour fréquente du logiciel permet d’installer les nouvelles corre
   * ID spoofing en utilisant des signatures numériques pour vérifier l'authenticité des réponses DNS.
   * Cache poisoning en signant numériquement les enregistrements DNS pour garantir leur authenticité.
   * DNS hijacking en vérifiant l'authenticité des réponses DNS et détecte les modifications non autorisées
+
 * DNS over TLS ou HTTPS: peut être mis en place contre les menaces suivantes
   * ID spoofing et  Cache poisoning en chiffrant les requêtes DNS pour empêcher l'interception et la modification des informations d'identification	
   * DNS tunneling en  détectant et à bloquant les tentatives de tunneling DNS 
@@ -53,7 +54,9 @@ Une mise à jour fréquente du logiciel permet d’installer les nouvelles corre
   * DoS et DDoS en limitant le nombre de requêtes DNS par utilisateur ou par adresse IP
 * Surveillance du trafic DNS: 
   * Quelque soit l'attaque en détectant et repèrant  les activités suspectes ou malveillantes et permet de prendre des mesures appropriées.
+
 ## Documentation des risques résiduels
 
-## Bibliographie
-
+## Sources
+1. [cahier des charge du projet](https://moodle.ephec.be/course/view.php?id=12127) version du 9 février 2023, consulté le 22 mai
+2. [Synthèse et références pour la théorie](https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=76304) version de l'année académique 2022-2023, consulté le 22 mai
