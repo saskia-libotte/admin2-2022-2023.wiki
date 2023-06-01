@@ -10,7 +10,7 @@ On peut y retrouver :
 * un fichier `named.conf` dans lequel on renseigne d'abord les options globales du serveur ( répertoire de cache, autorisation de requête, autorisation de récursion et adresses IP à écouter). Ensuite, on renseigne les différentes zones pour le serveur DNS (zone "." permet la résolution DNS, zone "localhost" permet la résolution des noms locaux, zone "127.in-addr.arpa" permet la résolution des IP en noms de domaines, zone "woodytoys.lab" et zone "0.168.192.in-addr.arpa" permet la résolution des IP internes en noms de domaines.) 
 * un fichier `woodytoys.lab` qui contient les RR de la zone.
 * un fichier `reverse.lab` qui contient les PTR de la zone.
-* un fichier `woodytoys_public` qui ... .
+* un fichier `woodytoys_public` qui permet de joindre l'exterieur depuis l'interieur .
 
 Les fichiers de configuration du Resolver sont trouvables dans [Resolver](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_interne/resolver).<br>
 On peut y retrouver :
