@@ -14,6 +14,9 @@ Pour se faire il suffit :
 
 ## Mise à jour
 ```
+apt-get updat
+apt-get install --only-upgrade porstfix
+apt-get install --only-upgrade dovecot
 ```
 ## Erreurs fréquentes
 Les erreurs fréquentes proviennent soit 
