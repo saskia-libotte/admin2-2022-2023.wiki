@@ -100,3 +100,4 @@ service named restart
 5. [DNS : types d’attaques et techniques de sécurisation](https://www.afnic.fr/wp-media/uploads/2021/01/DNS-types-dattaques-et-techniques-de-se%CC%81curisation.pdf) : version de juin 2009, consulté le 22 mai
 6. [Guide de sécurité DNS](https://www.varonis.com/fr/blog/guide-de-securite-dns) : version d'avril 2021, consulté le 22 mai
 7. [Qu'est-ce que le filtrage DNS ?](https://www.cloudflare.com/fr-fr/learning/access-management/what-is-dns-filtering/) : version N/A, consulté le 22 mai
+9. [How To Setup DNSSEC on an Authoritative BIND DNS Server](https://www.digitalocean.com/community/tutorials/how-to-setup-dnssec-on-an-authoritative-bind-dns-server-2) : version du 19 mars 2014, consulté le 22 mai
