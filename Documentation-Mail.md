@@ -19,12 +19,13 @@ apt-get install --only-upgrade porstfix
 apt-get install --only-upgrade dovecot
 ```
 ## Erreurs fréquentes
-Les erreurs fréquentes proviennent soit 
-* de l’envoi de mail 
-> vérifier que la configuration du fichier `.muttrc` del'utilisateur est correcte et que les données (mot de passe et nom utilisateur) sont bien identiques coté serveur. 
-* de la connexion aux boites mails
-> toujours analyser les log dans ce cas et vérifier que la syntaxe et les données comme l’IP par exemple sont correctes.
+
+* Problème d'envoi de mail 
+* Problème de connexion aux boites mails
 ## Troubleshooting
-Mise à part les deux points précédent un bon moyen de troubleshooter le service est d’aller voir les fiches de logs :  `/var/log/postfix.log` ou `/var/log/dovecot.log`
+*Aller voir les fiches de logs :  `/var/log/postfix.log` ou `/var/log/dovecot.log`
 >`tail <filename>` vous permettra d'avoir uniquement les dernières lignes du fichier, ce qui facilitera le debug via les logs.<br>
+* Vérifier que la configuration du fichier `.muttrc` de l'utilisateur est correcte et que les données (mot de passe et nom utilisateur) sont bien identiques coté serveur. 
+
+
 
