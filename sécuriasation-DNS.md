@@ -26,6 +26,6 @@ De nos jours plus qu’avant la sécurité de l'infrastructure réseau est plus 
 | ID spoofing |     Faible à Moyenne  |   Élevé      |       Moyenne        |    |
 | Cache Poisoning |  Moyenne   |   Élevé     |       Moyenne         |    |
 | Tunnelling DNS |    Faible à Moyenne  |   Moyen      |       Faible à Moyenne        |   |
-| DNS hijacking |      Faible à Moyenne  |   Élevé      |      Moyenne        |  Surveillance DNS  |
+| DNS hijacking |      Faible à Moyenne  |   Élevé      |      Moyenne        |    |
 | DoS ou DDoS  |     Élevé   |   Élevé      |       Élevé         |   |
 
