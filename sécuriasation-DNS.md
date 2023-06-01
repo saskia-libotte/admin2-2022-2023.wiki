@@ -64,6 +64,34 @@ Une mise à jour fréquente du logiciel permet d’installer les nouvelles corre
 
 ## Documentation des risques résiduels
 
+## Configuration du DNSSEC dans le projet
+Afin d'empêcher le transfert de zone avec bind, il faut ajouter la ligne suivante dans le fichier `named.conf`
+```
+allow-transfer { none; };
+```
+Enusite dans le même ficher ajouter les lignes suivantes afin d'activer le DNSSEC:
+```
+dnssec-enable yes;
+dnssec-validation yes;
+```
+
+Et pouir finir on va générer des clé KSK et ZSK, signer numériquemen la zone, effectuer une requête DNS pour obtenir les enregistrements DNSKEY de la zone de domaine signée et on finit par redémarrer le service DNS pour appliquer les modifications.
+```
+cd /etc/bind
+
+dnssec-keygen -a RSASHA256 -b 1024 -n ZONE mmes-2.ephec-ti.be
+
+dnssec-keygen -a RSASHA256 -b 1024 -n ZONE -f KSK mmes-2.ephec-ti.be
+
+cat Kmmes-2.ephec-ti.be.+008+*.key >> mmes-2.ephec-ti.be
+
+dnssec-signzone -t -g -o mmes-2.ephec-ti.be -k Kmmes-2.ephec-ti.be.+008+*.private mmes-2.ephec-ti.be
+
+dig DNSKEY mmes-2.ephec-ti.be @192.168.0.9 +multiline
+
+service named restart
+```
+
 ## Sources
 1. [cahier des charge du projet](https://moodle.ephec.be/course/view.php?id=12127) : version du 9 février 2023, consulté le 22 mai
 2. [Synthèse et références pour la théorie](https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=76304) : version de l'année académique 2022-2023, consulté le 22 mai
