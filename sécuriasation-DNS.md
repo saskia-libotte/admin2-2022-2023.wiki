@@ -1,3 +1,9 @@
+### Auteur ✍️ 
+Saskia Libotte
+
+### Groupe 👥 
+2TM-MES-2
+
 ## 1. Identification des biens à protéger [1]()
 De nos jours plus qu’avant la sécurité de l'infrastructure réseau est plus qu’indispensable pour garantir la sécurité des utilisateurs et de leurs données mais aussi la réputation de l’entreprise. Pour le DNS de la société Woody Toys les biens à protéger sont donc les suivants  :
 * les résolveurs et les soa
