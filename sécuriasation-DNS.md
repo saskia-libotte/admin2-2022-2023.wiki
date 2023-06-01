@@ -6,7 +6,7 @@ De nos jours plus qu’avant la sécurité de l'infrastructure réseau est plus 
 * le trafic DNS 
 * le nom de domaine
 
-## Identification des failles et menaces qui en découlent [2](),[3](), [6]()
+## Identification des failles et menaces qui en découlent [2](), [3](), [6]()
 
 * usurpation d’identité (ID spoofing) : L'attaquant falsifie l'adresse IP source ou d'autres informations d'identification dans une requête DNS pour tromper le serveur DNS et potentiellement rediriger ou intercepter le trafic.
 
@@ -66,4 +66,3 @@ Une mise à jour fréquente du logiciel permet d’installer les nouvelles corre
 5. [DNS : types d’attaques et techniques de sécurisation](https://www.afnic.fr/wp-media/uploads/2021/01/DNS-types-dattaques-et-techniques-de-se%CC%81curisation.pdf) : version de juin 2009, consulté le 22 mai
 6. [Guide de sécurité DNS](https://www.varonis.com/fr/blog/guide-de-securite-dns) : version d'avril 2021, consulté le 22 mai
 7. [Qu'est-ce que le filtrage DNS ?](https://www.cloudflare.com/fr-fr/learning/access-management/what-is-dns-filtering/) : version N/A, consulté le 22 mai
-8. []()
