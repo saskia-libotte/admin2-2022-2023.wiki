@@ -36,7 +36,7 @@ De nos jours plus qu’avant la sécurité de l'infrastructure réseau est plus 
 
 Cette classification résulte d’un résumé des différentes classifications des attaques que l’on peut retrouver dans les documents disponibles en bibliographie. 
 
-## 4. Contre-mesures possibles [3]() [4](), [5](), [6](), [7]()
+## 4. Contre-mesures possibles [3](), [4](), [5](), [6](), [7]()
 * Mise à jour du service: 
 Une mise à jour fréquente du logiciel permet d’installer les nouvelles corrections des failles de sécurité et des bugs. 
 * DNSSEC: peut être mis en place contre les menaces suivantes
@@ -59,7 +59,7 @@ Une mise à jour fréquente du logiciel permet d’installer les nouvelles corre
 * Limitation des requêtes DNS: 
   * DoS et DDoS en limitant le nombre de requêtes DNS par utilisateur ou par adresse IP. 
 
-* S: 
+* Surveillance du trafic DNS: 
   * Quelque soit l'attaque en détectant et repèrant  les activités suspectes ou malveillantes et permet de prendre des mesures appropriées.
 
 ## Documentation des risques résiduels
