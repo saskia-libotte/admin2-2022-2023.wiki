@@ -23,7 +23,7 @@ apt-get install --only-upgrade dovecot
 * Problème d'envoi de mail 
 * Problème de connexion aux boites mails
 ## Troubleshooting
-*Aller voir les fiches de logs :  `/var/log/postfix.log` ou `/var/log/dovecot.log`
+* Aller voir les fiches de logs :  `/var/log/postfix.log` ou `/var/log/dovecot.log`
 >`tail <filename>` vous permettra d'avoir uniquement les dernières lignes du fichier, ce qui facilitera le debug via les logs.<br>
 * Vérifier que la configuration du fichier `.muttrc` de l'utilisateur est correcte et que les données (mot de passe et nom utilisateur) sont bien identiques coté serveur. 
 
