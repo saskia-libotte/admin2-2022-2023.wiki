@@ -7,7 +7,7 @@ De nos jours plus qu’avant la sécurité de l'infrastructure réseau est plus 
 * le nom de domaine
 * et pour finir le registar
 
-## Identifications des failles et menaces qui en découle 
+## Identification des failles et menaces qui en découlent 
 
 * usurpation d’identité (ID spoofing) : L'attaquant falsifie l'adresse IP source ou d'autres informations d'identification dans une requête DNS pour tromper le serveur DNS et potentiellement rediriger ou intercepter le trafic.
 
@@ -23,9 +23,9 @@ De nos jours plus qu’avant la sécurité de l'infrastructure réseau est plus 
 ## Classifications des risques 
 |   Menace    |  Probabilité  |    Impact    | Estimation du risque |  Contre-mesure  |
 |-------------|--------------|--------------|----------------------|-----------------|
-| ID spoofing |     Faible à Moyenne  |   Élevé      |       Moyenne        |    |
-| Cache Poisoning |  Moyenne   |   Élevé     |       Moyenne         |    |
-| Tunnelling DNS |    Faible à Moyenne  |   Moyen      |       Faible à Moyenne        |   |
-| DNS hijacking |      Faible à Moyenne  |   Élevé      |      Moyenne        |    |
-| DoS ou DDoS  |     Élevé   |   Élevé      |       Élevé         |   |
+| ID spoofing |     Faible à Moyenne  |   Élevé      |       Moyenne        |  DNSSEC  |
+| Cache Poisoning |  Moyenne   |   Élevé     |       Moyenne         |  DNSSEC et mises à jour régulières  |
+| Tunnelling DNS |    Faible à Moyenne  |   Moyen      |       Faible à Moyenne        |  surveillance du trafic DNS et pare-feu |
+| DNS hijacking |      Faible à Moyenne  |   Élevé      |      Moyenne        |  DNSSEC    |
+| DoS ou DDoS  |     Élevé   |   Élevé      |       Élevé         | pare-feu et filtres de trafic |
 
