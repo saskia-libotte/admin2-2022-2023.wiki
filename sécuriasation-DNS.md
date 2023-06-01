@@ -25,7 +25,7 @@ De nos jours plus qu’avant la sécurité de l'infrastructure réseau est plus 
 * Attaque par déni de service (DoS) et déni de service distribué (DDoS) : Les attaques DoS et DDoS inondent le serveur DNS avec une quantité excessive de trafic, entraînant une interruption des services DNS et une indisponibilité des ressources.
 
 
-## 3. Classifications des risques [3](), [4](), [5](), [6]()
+## 3. Classification des risques [3](), [4](), [5](), [6]()
 |   Menace    |  Probabilité  |    Impact    | Estimation du risque |  Contre-mesure  |
 |-------------|--------------|--------------|----------------------|-----------------|
 | ID spoofing |     Faible à Moyenne  |   Élevé      |       Moyenne        |  DNSSEC  |
