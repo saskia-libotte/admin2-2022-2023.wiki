@@ -3,13 +3,14 @@
 Les fichiers de configuration du __SOA__ sont trouvables dans [SOA](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_interne/soa).<br>
 On peut y retrouver :
 
-* un Dockerfile dans lequel nous avons choisi d'utiliser une image ubuntu/bind9 maintenue par [Canonical](https://hub.docker.com/u/ubuntu).
+* un `Dockerfile` dans lequel nous avons choisi d'utiliser une image ubuntu/bind9 maintenue par [Canonical](https://hub.docker.com/u/ubuntu).
 
 >Elle reçoit les mises à jour de sécurité et offre la dernière combinaison de Bind9 et Ubuntu. Dont la dernière le 25 mai 2023 (à date du 25 mai 2023).
 
-* un fichier named.conf dans lequel on renseigne d'abord les options globales du serveur ( répertoire de cache, autorisation de requête, autorisation de récursion et adresses IP à écouter). Ensuite, on renseigne les différentes zones pour le serveur DNS (zone "." permet la résolution DNS, zone "localhost" permet la résolution des noms locaux, zone "127.in-addr.arpa" permet la résolution des IP en noms de domaines, zone "woodytoys.lab" et zone "0.168.192.in-addr.arpa" permet la résolution des IP internes en noms de domaines.) 
-* un fichier woodytoys.lab qui contient les RR de la zone.
-* un fichier reverse.lab qui contient les PTR de la zone.
+* un fichier `named.conf` dans lequel on renseigne d'abord les options globales du serveur ( répertoire de cache, autorisation de requête, autorisation de récursion et adresses IP à écouter). Ensuite, on renseigne les différentes zones pour le serveur DNS (zone "." permet la résolution DNS, zone "localhost" permet la résolution des noms locaux, zone "127.in-addr.arpa" permet la résolution des IP en noms de domaines, zone "woodytoys.lab" et zone "0.168.192.in-addr.arpa" permet la résolution des IP internes en noms de domaines.) 
+* un fichier `woodytoys.lab` qui contient les RR de la zone.
+* un fichier `reverse.lab` qui contient les PTR de la zone.
+* un fichier `woodytoys_public` qui ... .
 
 Les fichiers de configuration du Resolver sont trouvables dans [Resolver](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_interne/resolver).<br>
 On peut y retrouver :
