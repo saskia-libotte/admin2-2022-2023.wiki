@@ -15,11 +15,11 @@ On peut y retrouver :
 Les fichiers de configuration du Resolver sont trouvables dans [Resolver](https://github.com/saskia-libotte/admin2-2022-2023/tree/main/reseau_interne/resolver).<br>
 On peut y retrouver :
 
-* un Dockerfile dans lequel nous avons choisi d'utiliser une image ubuntu/bind9 maintenue par [Canonical](https://hub.docker.com/u/ubuntu).
+* un `Dockerfile` dans lequel nous avons choisi d'utiliser une image ubuntu/bind9 maintenue par [Canonical](https://hub.docker.com/u/ubuntu).
 
 > Elle reçoit les mises à jour de sécurité et offre la dernière combinaison de Bind9 et Ubuntu. Dont la derniere le 25 mai 2023 (à date du 25 mai 2023).
 
-* un fichier named.conf dans lequel on renseigne d'abord les options globales du serveur (dossier de travail, le fichier PID, les IP écoutées et les IP autorisées à faire des requêtes). Ensuite, on renseigne les différentes zones que gère le serveur (zone "." qui est la zone racine, zone "localhost" qui donne l'information sur les IP locales et zone "woodytoys.lab" qui est la zone locale avec un serveur DNS de redirection spécifié). Et enfin, on y renseigne les fichiers de données DNS pour chaque zone.
+* un fichier `named.conf` dans lequel on renseigne d'abord les options globales du serveur (dossier de travail, le fichier PID, les IP écoutées et les IP autorisées à faire des requêtes). Ensuite, on renseigne les différentes zones que gère le serveur (zone "." qui est la zone racine, zone "localhost" qui donne l'information sur les IP locales et zone "woodytoys.lab" qui est la zone locale avec un serveur DNS de redirection spécifié). Et enfin, on y renseigne les fichiers de données DNS pour chaque zone.
 
 ## Modification du service
 
