@@ -13,7 +13,8 @@ Pour se faire il suffit :
 * ne pas oublier de redémarrer le service après les modifications afin qu'elles soient effectives.
 
 ## Mise à jour
-
+```
+```
 ## Erreurs fréquentes
 Les erreurs fréquentes proviennent soit 
 * de l’envoi de mail 
