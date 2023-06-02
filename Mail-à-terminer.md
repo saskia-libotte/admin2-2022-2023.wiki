@@ -50,7 +50,7 @@ pop3_ssl_key_file = /etc/ssl/private/ssl-cert-snakeoil.key
 * `sudo service postfix restart`
 * `sudo service dovecot restart`
 
-## smapassassin : 
+## spamassassin : 
 
 Afin de mettre en place un anti-spam au niveau du MX d’un serveur mail Postfix avec Dovecot nous avons prévu d’utiliser SpamAssassin dont les étapes d'installation et de configuration sont les suivantes :
 
