@@ -4,7 +4,7 @@ Les fichiers de configuration du __mail interne__ sont trouvables dans [mail](ht
 <br> On peut y retrouver :
 * un `Dockerfile` qui permet l'installation des services de messagerie Dovecot et Postfix. Permet aussi la création des utilisateurs via la commande `adduser`
 * un fichier `dovecot.conf`qui permet l’activation de `POP3` et `IMAP` ainis que les configurations sur les utilisateurs et leur stockage. 
-* un fichier ` main.cf` qui contient les informations nécessaire à “l’identité” du  serveur et `postfix`.
+* un fichier `main.cf` qui contient les informations nécessaire à “l’identité” du  serveur et `postfix`.
 
 ## Modification du service
 La modification du service consiste à ajouter ou  supprimer un utilisateur ou encore modifier les informations d’un utilisateur existant. <br>
