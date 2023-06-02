@@ -24,7 +24,7 @@
 * [service Mail](https://github.com/saskia-libotte/admin2-2022-2023/wiki/S%C3%A9curisation-Mail)
 
 # implémentations a faire
-* [mail](https://github.com/saskia-libotte/admin2-2022-2023/wiki/mail-a-terminer)
+* [mail](https://github.com/saskia-libotte/admin2-2022-2023/wiki/Mail-%C3%A0-terminer)
 
 # Vidéos 
 * [Vidéos Services Internes](https://github.com/saskia-libotte/admin2-2022-2023/wiki/vidéo-service-interne)
