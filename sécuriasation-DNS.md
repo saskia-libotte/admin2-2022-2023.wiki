@@ -62,9 +62,7 @@ Une mise à jour fréquente du logiciel permet d’installer les nouvelles corre
 * Surveillance du trafic DNS: 
   * Quelque soit l'attaque en détectant et repèrant  les activités suspectes ou malveillantes et permet de prendre des mesures appropriées.
 
-## 5. Documentation des risques résiduels
-
-## 6. Configuration du DNSSEC  [8]()
+## 5. Configuration du DNSSEC  [8]()
 Afin d'empêcher le transfert de zone avec bind, il faut ajouter la ligne suivante dans le fichier `named.conf`
 ```
 allow-transfer { none; };
@@ -92,7 +90,7 @@ dig DNSKEY mmes-2.ephec-ti.be @192.168.0.9 +multiline
 service named restart
 ```
 
-## 7. Sources
+## 6. Sources
 1. [cahier des charge du projet](https://moodle.ephec.be/course/view.php?id=12127) : version du 9 février 2023, consulté le 22 mai
 2. [Synthèse et références pour la théorie](https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=76304) : version de l'année académique 2022-2023, consulté le 22 mai
 3. [Four major DNS attack types and how to mitigate them](https://bluecatnetworks.com/blog/four-major-dns-attack-types-and-how-to-mitigate-them/) : version du 1 mai 2023, consulté le 22 mai
