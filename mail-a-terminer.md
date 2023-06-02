@@ -72,7 +72,7 @@ sudo chmod 400 /etc/opendkim/mail.private
 * Ensuite redémarrer le service OpenDKIM pour appliquer les modifications :
 `sudo service opendkim restart`
 
-## Déployer DMARK 
+## Déployer DMARK :
 
 Dans la console de gestion DNS de notre nom de domaine.
 * Créer un enregistrement DNS de type TXT pour notre domaine. Le nom de l'enregistrement sera "_dmarc.mmes-2.ephec-ti.be"
