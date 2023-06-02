@@ -52,26 +52,34 @@ pop3_ssl_key_file = /etc/ssl/private/ssl-cert-snakeoil.key
 
 ## smapassassin : 
 
+Afin de mettre en place un anti-spam au niveau du MX d’un serveur mail Postfix avec Dovecot nous avons prévu d’utiliser SpamAssassin dont les étapes d'installation et de configuration sont les suivantes :
+
 Commencer d’abord par installer SpamAssassin
+`
 apt-get install spamassassin
+`
 
 Configurer Postfix en allant dans le fichier main.cf
+```
 header_checks = regexp:/etc/postfix/header_checks
 body_checks = regexp:/etc/postfix/body_checks
 mime_header_checks = regexp:/etc/postfix/mime_header_checks
+```
 
-Le préfixe regexp  est là pour signaler que le fichier contiendra des expressions régulières qui définit les règles de filtrages. 
+Le préfixe `regexp`  est là pour signaler que le fichier contiendra des expressions régulières qui définit les règles de filtrages. 
 
-Configurer les règles de filtrage dans les fichiers header_checks, body_checks et mime_header_checks. On peut y ajouter la regex suivante
-/^Subject:.*SPAM/ REJECT ce message est défini comme un  spam.
+Configurer les règles de filtrage dans les fichiers `header_checks`, `body_checks` et `mime_header_checks`. On peut y ajouter la regex suivante
+```/^Subject:.*SPAM/ REJECT ce message est défini comme un  spam.```
 
 Activer ensuite les règles de filtrages.
+```
 postmap /etc/postfix/header_checks
 postmap /etc/postfix/body_checks
 postmap /etc/postfix/mime_header_checks
+```
 
 Redémarrer le service afin d’avoir les modifications.
-service postfix restart
+`service postfix restart`
 
 ## Déployer SPF : 
 
