@@ -9,6 +9,7 @@ Les modifications sur le service comme par exemple changer le mot de passe se fo
 Pour les modifications de la base de données comme par exemple la modification, la création ou la suppression de table ou de l'utilisateur il faut modifier les parties `CREATE USER` ou `CREATE TABLE` et `INSERT INTO`
 
 ## Mise à jour
+Afin de mettre à jour le service il faut utiliser ces deux commandes. Ne pas oublier de redémarrer le service.
 ```
 apt-get update
 apt-get upgrade mysql-server
