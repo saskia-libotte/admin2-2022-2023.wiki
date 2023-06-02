@@ -3,10 +3,10 @@
 ## Modification du service
 
 ## Mise à jour
-* postfix
 ```
-sudo apt update
-
+apt-get updat
+apt-get install --only-upgrade porstfix
+apt-get install --only-upgrade dovecot
 ```
 ## Erreurs fréquentes
 * Faire attention à la syntaxe des fichiers de configuration
