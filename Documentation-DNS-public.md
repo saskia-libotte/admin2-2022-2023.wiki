@@ -15,6 +15,14 @@ toto        IN     A       209.38.227.83
 Pour la suppression d'un site web du SOA, il faut supprimer ses RR dans le fichier `mmes-2.ephec-ti.be`. <br> 
 Et pour avoir les dernières modifications, ne pas oublier de redémarrer le service. 
 ## Mise à jour
+Voici les commandes à utiliser afin de faire une mise à jour de bind9:
+```
+sudo apt-get update 
+sudo apt-get install --only-upgrade bind9
+sudo service bind9 restart
+```
+On va tout d’abord chercher les packages susceptibles d’être mis à jour. Ensuite on va mettre à jour uniquement bind9. Et pour avoir la mise à jour il faut redémarrer le service.
+
 ## Erreurs fréquentes
 * Faire bien attention aux erreurs de syntaxe
 * Faire attention aussi lors de l'utilisation d'un firewall, car ce dernier bloque automatiquement le port 53.
