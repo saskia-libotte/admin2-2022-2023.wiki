@@ -6,11 +6,16 @@ Après avoir passé de nombreuses heures sur le mail, et n'y arrivant toujours p
 
 Le serveur SMTP n’est pas Open Relay : 
 Ces étapes aident à limiter votre serveur SMTP en n'autorisant que les adresses IP de confiance à envoyer des e-mails. Cela évite qu'il soit utilisé comme un Open Relay, qui pourrait permettre à des tiers non autorisés d'envoyer des e-mails via votre serveur.
-Ouvrir le fichier de configuration principal de Postfix (main.cf : )sudo nano /etc/postfix/main.cf
+Ouvrir le fichier de configuration principal de Postfix (main.cf : )`sudo nano /etc/postfix/main.cf`
+
 Y ajouter ceci : 
+```
 smtpd_recipient_restrictions = permit_mynetworks, reject_unauth_destination
 smtpd_relay_restrictions = permit_mynetworks, reject_unauth_destination
+```
 Vérifier que la directive mynetworks est correctement configurée. Cette directive spécifie les réseaux ou les adresses IP qui sont autorisés à envoyer des e-mails via le serveur SMTP
+```
 mynetworks = 127.0.0.0/8 [::ffff:127.0.0.0]/104 [::1]/128
-Sauvegarder les modifications
-Redémarrer le service Postfix pour appliquer les modifications : sudo service postfix restart
+```
+* Sauvegarder les modifications
+* Redémarrer le service Postfix pour appliquer les modifications : `sudo service postfix restart`
