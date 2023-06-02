@@ -85,7 +85,8 @@ Dans la console de gestion DNS de notre nom de domaine.
 Une fois que DMARC est déployé, les serveurs de messagerie recevant des e-mails de notre domaine pourront vérifier si les e-mails sont conformes à la politique DMARC spécifiée. En fonction de la politique DMARC, les actions telles que la mise en quarantaine, le rejet ou la surveillance des e-mails non conformes peuvent être appliquées.
 
 ## sources
- Contributors to Wikimedia projects. (2006, December 7). DMARC - Wikipedia. Wikipedia, the free encyclopedia. https://en.wikipedia.org/wiki/DMARC
- How to use DKIM for email in your custom domain. (n.d.). Microsoft Learn: Build skills that open doors in your career. https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/email-authentication-dkim-configure?view=o365-worldwide 
- Set up SPF to help prevent spoofing. (n.d.). Microsoft Learn: Build skills that open doors in your career. https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/email-authentication-spf-configure?view=o365-worldwide 
- Contributeurs aux projets Wikimedia. (2020, March 5). Open relay — Wikipédia. Wikipédia, l'encyclopédie libre. https://fr.wikipedia.org/wiki/Open_relay 
+*  Contributors to Wikimedia projects. (2006, December 7). DMARC - Wikipedia. Wikipedia, the free encyclopedia. https://en.wikipedia.org/wiki/DMARC
+*  How to use DKIM for email in your custom domain. (n.d.). Microsoft Learn: Build skills that open doors in your career. https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/email-authentication-dkim-configure?view=o365-worldwide 
+*  Set up SPF to help prevent spoofing. (n.d.). Microsoft Learn: Build skills that open doors in your career. https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/email-authentication-spf-configure?view=o365-worldwide 
+*  Contributeurs aux projets Wikimedia. (2020, March 5). Open relay — Wikipédia. Wikipédia, l'encyclopédie libre. https://fr.wikipedia.org/wiki/Open_relay 
+*  Comment chiffrer ses e-mails (Gmail, Outlook, iOS, OSX, Android). (n.d.). Comparitech. https://www.comparitech.com/fr/blog/vpn-confidentialite/comment-chiffrer-ses-e-mails/ 
