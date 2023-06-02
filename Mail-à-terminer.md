@@ -1,10 +1,10 @@
 ## Tentatives
 
-Après avoir passé de nombreuses heures ainsi que de nombreux commit concernant le mail, et n'y arrivant toujours pas, nous avons demandé a chatGPT les différentes erreurs que nous aurions pu avoir.
+Après avoir passé de nombreuses heures ainsi que de nombreux commits concernant le mail, et n'y arrivant toujours pas, nous avons demandé à chatGPT les différentes erreurs que nous aurions pu avoir.
 
 Aucune aide de sa part ne nous a servi hormis quelques problèmes de syntaxe. 
 
-Par la suite nous avons discuté avec d'autres groupes afin de savoir si eux y arrivaient. Ils nous ont donnés des piste qui ne nous ont pas fait avancé non plus. 
+Par la suite, nous avons discuté avec d'autres groupes afin de savoir si eux y arrivaient. Ils nous ont donnés des piste qui ne nous ont pas fait avancé non plus. 
 
 Suite à cela, nous avons décidé de changer d’hébergeur, passant de DigitalOcean à OVH. Ainsi la configuration du pare-feu était plus simple mais surtout le port 25 n'était pas bloqué par défaut sur les nouveaux VPS demandés. 
 
@@ -49,6 +49,29 @@ pop3_ssl_key_file = /etc/ssl/private/ssl-cert-snakeoil.key
 * Redémarrer les services Postfix, Dovecot pour appliquer les modifications :
 * `sudo service postfix restart`
 * `sudo service dovecot restart`
+
+## smapassassin : 
+
+Commencer d’abord par installer SpamAssassin
+apt-get install spamassassin
+
+Configurer Postfix en allant dans le fichier main.cf
+header_checks = regexp:/etc/postfix/header_checks
+body_checks = regexp:/etc/postfix/body_checks
+mime_header_checks = regexp:/etc/postfix/mime_header_checks
+
+Le préfixe regexp  est là pour signaler que le fichier contiendra des expressions régulières qui définit les règles de filtrages. 
+
+Configurer les règles de filtrage dans les fichiers header_checks, body_checks et mime_header_checks. On peut y ajouter la regex suivante
+/^Subject:.*SPAM/ REJECT ce message est défini comme un  spam.
+
+Activer ensuite les règles de filtrages.
+postmap /etc/postfix/header_checks
+postmap /etc/postfix/body_checks
+postmap /etc/postfix/mime_header_checks
+
+Redémarrer le service afin d’avoir les modifications.
+service postfix restart
 
 ## Déployer SPF : 
 
