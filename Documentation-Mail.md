@@ -14,6 +14,7 @@ Pour se faire il suffit :
 
 ## Mise à jour
 ```
+Afin de mettre à jour le service il faut utiliser les commandes suivantes. Et ne pas oublier de redémarrer le service.
 apt-get updat
 apt-get install --only-upgrade porstfix
 apt-get install --only-upgrade dovecot
