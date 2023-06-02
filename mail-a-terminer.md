@@ -71,3 +71,12 @@ sudo chmod 400 /etc/opendkim/mail.private
 ```
 * Ensuite redémarrer le service OpenDKIM pour appliquer les modifications :
 `sudo service opendkim restart`
+
+## Déployer DMARK 
+
+Dans la console de gestion DNS de notre nom de domaine.
+* Créer un enregistrement DNS de type TXT pour notre domaine. Le nom de l'enregistrement sera "_dmarc.mmes-2.ephec-ti.be"
+* Dans la valeur de l'enregistrement TXT, on configure la politique DMARC : `v=DMARC1; p=quarantine; rua=mailto:pauline@mmes-2.ephec-ti.be; ruf=mailto:pauline@ mmes-2.ephec-ti.be; fo=1`
+* Sauvergarder les modifications dans la console de gestion DNS.
+
+Une fois que DMARC est déployé, les serveurs de messagerie recevant des e-mails de notre domaine pourront vérifier si les e-mails sont conformes à la politique DMARC spécifiée. En fonction de la politique DMARC, les actions telles que la mise en quarantaine, le rejet ou la surveillance des e-mails non conformes peuvent être appliquées.
