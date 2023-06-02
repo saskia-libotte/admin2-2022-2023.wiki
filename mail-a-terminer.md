@@ -6,6 +6,7 @@ Après avoir passé de nombreuses heures sur le mail, et n'y arrivant toujours p
 
 Le serveur SMTP n’est pas Open Relay : 
 Ces étapes aident à limiter votre serveur SMTP en n'autorisant que les adresses IP de confiance à envoyer des e-mails. Cela évite qu'il soit utilisé comme un Open Relay, qui pourrait permettre à des tiers non autorisés d'envoyer des e-mails via votre serveur.
+
 Ouvrir le fichier de configuration principal de Postfix (main.cf : )`sudo nano /etc/postfix/main.cf`
 
 Y ajouter ceci : 
