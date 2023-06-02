@@ -50,7 +50,8 @@ Générez une paire de clés DKIM sur notre serveur grâce à un outil où on pe
 * Installer OpenDkim : `sudo apt-get install opendkim opendkim-tools`
 * Générer une paire de clés DKIM : `sudo opendkim-genkey -b 2048 -d mmes-2.ephec-ti.be -s mail`
 Lors de la génération de clés, on obtient deux fichiers : `mail.private` et `mail.txt`. Le fichier `mail.private` contient la clé privée qui doit être conservée en sécurité sur notre serveur. Le fichier mail.txt contient la clé publique DKIM.
-* On copie la clé publique (contenu du fichier mail.txt) dans le gestionnaire DNS de notre domaine. Crée un nouvel enregistrement TXT pour `_domainkey.mmes-2.ephec-ti.be` et on colle la clé publique en tant que valeur.
+* On copie la clé publique (contenu du fichier mail.txt) dans le gestionnaire DNS de notre domaine. 
+* Créer un nouvel enregistrement TXT pour `_domainkey.mmes-2.ephec-ti.be` et on colle la clé publique en tant que valeur.
 Dans le fichier de configuration d'OpenDKIM (`/etc/opendkim.conf`), mettre ces commandes :
 ```
 KeyTable       refile:/etc/opendkim/key.table
