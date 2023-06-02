@@ -14,7 +14,7 @@ De nos jours plus qu’avant la sécurité de l'infrastructure réseau est plus 
 
 ## 2. Identification des failles et menaces qui en découlent [2](), [3](), [6]()
 
-* usurpation d’identité (ID spoofing) : L'attaquant falsifie l'adresse IP source ou d'autres informations d'identification dans une requête DNS pour tromper le serveur DNS et potentiellement rediriger ou intercepter le trafic.
+* Usurpation d’identité (ID spoofing) : L'attaquant falsifie l'adresse IP source ou d'autres informations d'identification dans une requête DNS pour tromper le serveur DNS et potentiellement rediriger ou intercepter le trafic.
 
 * Empoisonnement de cache (Cache Poisoning) : L'attaquant injecte de fausses informations dans le cache DNS d'un serveur, redirigeant ainsi les utilisateurs vers des sites Web malveillants ou manipulant le trafic réseau.
 
