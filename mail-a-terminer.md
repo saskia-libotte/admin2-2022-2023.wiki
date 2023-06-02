@@ -27,7 +27,9 @@ Pour activer le chiffrement SMTP (TLS) pour les connexions sortantes :
 ```
 smtp_tls_security_level = may
 smtp_tls_CAfile = /etc/ssl/certs/ca-certificates.crt
+```
 Pour activer le chiffrement POP/IMAP (TLS) pour les connexions entrantes : 
+```
 imap_ssl_cert_file = /etc/ssl/certs/ssl-cert-snakeoil.pem
 imap_ssl_key_file = /etc/ssl/private/ssl-cert-snakeoil.key
 pop3_ssl_cert_file = /etc/ssl/certs/ssl-cert-snakeoil.pem
