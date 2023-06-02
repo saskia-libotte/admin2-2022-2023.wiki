@@ -1,6 +1,8 @@
+## tentatives
+
 Après avoir passé de nombreuses heures sur le mail, et n'y arrivant toujours pas, nous avons demandé a chatGPT les différentes erreurs que nous aurions pu avoir. Aucune aide de sa part ne nous a servi hormis quelque problème de syntaxe. Par la suite nous avons discuté avec d'autres groupes afin de savoir si eux y arrivaient. Ils nous ont donnés des piste qui ne nous ont pas fait avancé non plus. Suite a cela, nous avons décidé de changer d’hébergeur, passant de DigitalOcean à OVH. Ainsi la configuration du pare-feu était plus simple mais surtout le port 25 n'était pas bloqué par défaut sur les nouveaux VPS demandés. Après notre changement d’hébergeur, nous avons essayé mais, le mail ne fonctionnait toujours pas dans aucun sens. Après avoir épluché en détails nos configurations, nous avons essayé de mettre les mêmes commandes pour la création de user dans le dockerfile du conteneur mail et dans le container d'un user public. Suie a cette modification, nous avons réessayé et nous avons constaté que le mail fonctionnais dans un sens. Après avoir essayé de nombreuses choses après cela, comme des changement de configuration au niveau de postfix et dovecot. Le mail ne fonctionnais toujours pas de l'extérieur vers l’intérieur.
 
-# SMTP
+## SMTP
 
 Le serveur SMTP n’est pas Open Relay : 
 Ces étapes aident à limiter votre serveur SMTP en n'autorisant que les adresses IP de confiance à envoyer des e-mails. Cela évite qu'il soit utilisé comme un Open Relay, qui pourrait permettre à des tiers non autorisés d'envoyer des e-mails via votre serveur.
