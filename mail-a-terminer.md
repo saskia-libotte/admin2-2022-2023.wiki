@@ -37,3 +37,37 @@ pop3_ssl_key_file = /etc/ssl/private/ssl-cert-snakeoil.key
 * Redémarrer les services Postfix, Dovecot pour appliquer les modifications :
 * `sudo service postfix restart`
 * `sudo service dovecot restart`
+
+## Déployer SPF : 
+
+Dans la console de gestion DNS de notre nom de domaine : `v=spf1 include:mmes-2.ephec-ti.be -all`
+
+## Déployer DKIM : 
+
+Générez une paire de clés DKIM sur notre serveur grâce à un outil où on peut générer des clés DKIM ( ex : OpenDkim )
+* Installer OpenDkim : `sudo apt-get install opendkim opendkim-tools`
+* Générer une paire de clés DKIM : `sudo opendkim-genkey -b 2048 -d mmes-2.ephec-ti.be -s mail`
+Lors de la génération de clés, on obtient deux fichiers : `mail.private` et `mail.txt`. Le fichier `mail.private` contient la clé privée qui doit être conservée en sécurité sur notre serveur. Le fichier mail.txt contient la clé publique DKIM.
+* On copie la clé publique (contenu du fichier mail.txt) dans le gestionnaire DNS de notre domaine. Crée un nouvel enregistrement TXT pour `_domainkey.mmes-2.ephec-ti.be` et on colle la clé publique en tant que valeur.
+Dans le fichier de configuration d'OpenDKIM (`/etc/opendkim.conf`), mettre ces commandes :
+```
+KeyTable       refile:/etc/opendkim/key.table
+SigningTable   refile:/etc/opendkim/signing.table 
+```
+
+Créer les fichiers `key.table` et `signing.table` dans le répertoire `/etc/opendkim`/ avec ces configurations:
+```
+sudo touch /etc/opendkim/key.table
+sudo touch /etc/opendkim/signing.table
+sudo nano /etc/opendkim/key.table
+sudo nano /etc/opendkim/signing.table
+```
+Dans `key.table`, ajouter la ligne suivante : ```mail._domainkey.mmes-2.ephec-ti.be mmes-2.ephec-ti.be:mail:/etc/opendkim/mail.private```
+Dans `signing.table`, ajouter la ligne suivante : ```*@mmes-2.ephec-ti.be mail._domainkey. mmes-2.ephec-ti.be```
+* Modifier les permissions des fichiers de clés privées pour garantir leur sécurité :
+```
+sudo chown opendkim:opendkim /etc/opendkim/mail.private
+sudo chmod 400 /etc/opendkim/mail.private
+```
+* Ensuite redémarrer le service OpenDKIM pour appliquer les modifications :
+`sudo service opendkim restart`
