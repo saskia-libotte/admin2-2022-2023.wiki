@@ -4,7 +4,7 @@
 
 ## Mise à jour
 ```
-apt-get updat
+apt-get update
 apt-get install --only-upgrade porstfix
 apt-get install --only-upgrade dovecot
 ```
