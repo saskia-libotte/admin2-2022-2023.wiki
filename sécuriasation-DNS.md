@@ -29,10 +29,10 @@ De nos jours plus qu’avant la sécurité de l'infrastructure réseau est plus 
 |   Menace    |  Probabilité  |    Impact    | Estimation du risque |  Contre-mesure  |
 |-------------|--------------|--------------|----------------------|-----------------|
 | ID spoofing |     Faible à Moyenne  |   Élevé      |       Moyenne        |  DNSSEC  |
-| Cache Poisoning |  Moyenne   |   Élevé     |       Moyenne         |  DNSSEC et filtres de trafic  |
-| Tunnelling DNS |    Faible à Moyenne  |   Moyen      |       Faible à Moyenne        |  surveillance du trafic DNS et pare-feu |
+| Cache Poisoning |  Moyenne   |   Élevé     |       Moyenne         |  DNSSEC et filtre de trafic  |
+| Tunnelling DNS |    Faible à Moyenne  |   Moyen      |       Faible à Moyenne        |  DNS over TLS/HTTPS |
 | DNS hijacking |      Faible à Moyenne  |   Élevé      |      Moyenne        |  DNSSEC    |
-| DoS ou DDoS  |     Élevé   |   Élevé      |       Élevé         | pare-feu et filtres de trafic |
+| DoS ou DDoS  |     Élevé   |   Élevé      |       Élevé         | pare-feu et filtre de trafic |
 
 Cette classification résulte d’un résumé des différentes classifications des attaques que l’on peut retrouver dans les documents disponibles en bibliographie. 
 
